@@ -16,7 +16,17 @@
         "t": 88,
         "drill": "아까 (오늘 오전에) 엄마가 문자 보냈었어.",
         "drillEn": "My mom texted me earlier today.",
-        "match": "earlier today"
+        "match": "earlier today",
+        "examples": [
+          {
+            "en": "I saw your message earlier today, but I forgot to reply.",
+            "ko": "아까 네 메시지 봤는데 답장하는 걸 깜빡했어."
+          },
+          {
+            "en": "Did you call me earlier today?",
+            "ko": "아까 나한테 전화했어?"
+          }
+        ]
       },
       {
         "en": "I got a phone call (from ~)",
@@ -25,7 +35,17 @@
         "t": 132,
         "drill": "어제 회사에서 전화 왔었어.",
         "drillEn": "I got a call from work yesterday.",
-        "match": "got a (phone )?call"
+        "match": "got a (phone )?call",
+        "examples": [
+          {
+            "en": "I got a call from the dentist about my appointment.",
+            "ko": "치과에서 예약 때문에 전화 왔었어."
+          },
+          {
+            "en": "I got a phone call from my sister while I was cooking.",
+            "ko": "요리하고 있는데 동생한테 전화가 왔어."
+          }
+        ]
       },
       {
         "en": "I was in the middle of something",
@@ -34,7 +54,17 @@
         "t": 155,
         "drill": "미안, 나 지금 뭐 하는 중이라 이따 얘기하자.",
         "drillEn": "Sorry, I'm in the middle of something. Can we talk later?",
-        "match": "in the middle of"
+        "match": "in the middle of",
+        "examples": [
+          {
+            "en": "Can I call you back? I'm in the middle of something.",
+            "ko": "내가 다시 전화해도 돼? 지금 뭐 좀 하는 중이라."
+          },
+          {
+            "en": "Sorry, I was in the middle of a meeting when you called.",
+            "ko": "미안, 네가 전화했을 때 회의 중이었어."
+          }
+        ]
       },
       {
         "en": "answer (a call)",
@@ -43,7 +73,17 @@
         "t": 193,
         "drill": "운전 중이어서 전화를 못 받았어.",
         "drillEn": "I couldn't answer the phone because I was driving.",
-        "match": "answer"
+        "match": "answer",
+        "examples": [
+          {
+            "en": "I called her twice, but she didn't answer.",
+            "ko": "두 번이나 전화했는데 안 받더라."
+          },
+          {
+            "en": "Can you answer the phone? My hands are wet.",
+            "ko": "전화 좀 받아줄래? 나 손이 젖어서."
+          }
+        ]
       },
       {
         "en": "call ~ back",
@@ -52,7 +92,17 @@
         "t": 255,
         "drill": "회의 끝나고 다시 전화할게.",
         "drillEn": "I'll call you back after the meeting.",
-        "match": "call( \\w+)? back"
+        "match": "call( \\w+)? back",
+        "examples": [
+          {
+            "en": "I'm driving right now. I'll call you back in ten minutes.",
+            "ko": "지금 운전 중이야. 10분 뒤에 다시 전화할게."
+          },
+          {
+            "en": "Did he call you back yet?",
+            "ko": "그 사람 아직 다시 전화 안 왔어?"
+          }
+        ]
       },
       {
         "en": "later tonight",
@@ -61,7 +111,17 @@
         "t": 275,
         "drill": "이따 밤에 영화 볼 거야.",
         "drillEn": "I'm going to watch a movie later tonight.",
-        "match": "later tonight"
+        "match": "later tonight",
+        "examples": [
+          {
+            "en": "Let's talk about it later tonight.",
+            "ko": "그건 이따 밤에 얘기하자."
+          },
+          {
+            "en": "It's supposed to rain later tonight, so take an umbrella.",
+            "ko": "이따 밤에 비 온대, 우산 챙겨."
+          }
+        ]
       }
     ],
     "sourceNote": "영어 문장은 영상 2:35 화면 자막으로 확인함.",
