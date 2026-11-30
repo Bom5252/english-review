@@ -1065,5 +1065,153 @@
         ]
       }
     ]
+  },
+  {
+    "id": "008",
+    "title": "[ #008 ] 일상을 영어로 말하기 - 집 바로 근처에 셀프빨래방이 새로 생겼어요!",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "Vk5CdfuTb90",
+    "durationSec": 625,
+    "sentences": [
+      {
+        "ko": "우리 집 바로 근처에 셀프 빨래방이 새로 생겼어요.",
+        "en": "A new laundromat opened right by my place."
+      },
+      {
+        "ko": "완전 편리해요.",
+        "en": "It's so convenient."
+      },
+      {
+        "ko": "걸어서 갈 수 있는 거리이고 신용카드로 결제할 수 있어서 현금 챙기는 걸 신경 쓰지 않아도 돼요.",
+        "en": "It's within walking distance and you can pay with your credit card so you don't have to worry about having cash with you."
+      }
+    ],
+    "korean": "우리 집 바로 근처에 셀프 빨래방이 새로 생겼어요. 완전 편리해요. 걸어서 갈 수 있는 거리이고 신용카드로 결제할 수 있어서 현금 챙기는 걸 신경 쓰지 않아도 돼요.",
+    "english": "A new laundromat opened right by my place. It's so convenient. It's within walking distance and you can pay with your credit card so you don't have to worry about having cash with you.",
+    "teacherTip": "within walking distance는 통째로 외워서 한 단어처럼 쓰자. you don't have to worry about ~ing는 '아예 신경 쓸 필요 없다'는 느낌.",
+    "sourceNote": "영어 문장은 영상 9:28 화면 자막으로 확인. 영상 0:00~2:28은 지난 강의 응용 문장 답안이라 제외. 표현 시간은 한국어 자동 자막 기준.",
+    "expressions": [
+      {
+        "en": "A new ~ opened",
+        "ko": "새로운 ~가 생겼어",
+        "t": 199,
+        "match": "\\bnew [\\w ]+? (just )?opened\\b",
+        "note": "가게나 식당이 '생겼다'는 opened로. laundromat은 셀프 빨래방(장소), coin laundry도 다 알아들음(2:48).",
+        "examples": [
+          {
+            "en": "A new coffee shop opened across the street.",
+            "ko": "길 건너에 카페가 새로 생겼어."
+          },
+          {
+            "en": "Did you hear a new gym just opened downtown?",
+            "ko": "시내에 헬스장 새로 생긴 거 들었어?"
+          }
+        ]
+      },
+      {
+        "en": "right by my place",
+        "ko": "우리 집 바로 근처에",
+        "t": 219,
+        "match": "\\bright by\\b",
+        "note": "my place = 우리 집. by는 '옆에, 근처에', right를 붙이면 '바로'.",
+        "examples": [
+          {
+            "en": "There's a bus stop right by my place.",
+            "ko": "우리 집 바로 앞에 버스 정류장이 있어."
+          },
+          {
+            "en": "Let's meet at the café right by the station.",
+            "ko": "역 바로 옆 카페에서 만나자."
+          }
+        ]
+      },
+      {
+        "en": "It's so convenient",
+        "ko": "완전 편리해",
+        "t": 243,
+        "match": "\\bconvenient\\b",
+        "note": "편리하다는 convenient. 이어지는 문장에서 왜 편한지 풀어서 설명함.",
+        "examples": [
+          {
+            "en": "Online shopping is so convenient.",
+            "ko": "온라인 쇼핑은 너무 편해."
+          },
+          {
+            "en": "Is 3 o'clock convenient for you?",
+            "ko": "3시 괜찮아? (너한테 편해?)"
+          }
+        ]
+      },
+      {
+        "en": "within walking distance (from ~)",
+        "ko": "(~에서) 걸어갈 수 있는 거리에",
+        "t": 250,
+        "match": "\\bwithin walking distance\\b",
+        "note": "한 단어처럼 통째로 외워서 쓰기. 기준점을 말하려면 뒤에 from ~을 붙임(4:51).",
+        "examples": [
+          {
+            "en": "It's within walking distance from my place.",
+            "ko": "우리 집에서 걸어갈 수 있는 거리야.",
+            "src": "teacher-based"
+          },
+          {
+            "en": "The hotel is within walking distance from the subway station.",
+            "ko": "호텔은 지하철역에서 걸어갈 수 있는 거리에 있어.",
+            "src": "teacher-based"
+          }
+        ]
+      },
+      {
+        "en": "pay with your credit card",
+        "ko": "신용카드로 결제하다",
+        "t": 318,
+        "match": "\\bpay(s|ing)? with\\b",
+        "note": "pay with + 결제 수단. 여기서 you / your는 '당신'이 아니라 '누구나'를 대표하는 말(5:46).",
+        "examples": [
+          {
+            "en": "Can I pay with my phone?",
+            "ko": "폰으로 결제해도 돼요?"
+          },
+          {
+            "en": "You can't pay with cash at this store.",
+            "ko": "이 가게는 현금 결제가 안 돼."
+          }
+        ]
+      },
+      {
+        "en": "you don't have to worry about ~ing",
+        "ko": "~하는 건 신경 안 써도 돼",
+        "t": 405,
+        "match": "\\b(don't|doesn't|won't) have to worry about\\b",
+        "note": "결국 '~안 해도 돼'와 비슷하지만, 아예 신경 쓸 필요가 없다는 느낌을 줌.",
+        "examples": [
+          {
+            "en": "You don't have to worry about parking. There's a big lot.",
+            "ko": "주차는 걱정 안 해도 돼. 주차장이 커."
+          },
+          {
+            "en": "With this app, you don't have to worry about forgetting appointments.",
+            "ko": "이 앱 쓰면 약속 잊어버릴 걱정 안 해도 돼."
+          }
+        ]
+      },
+      {
+        "en": "have ~ with you",
+        "ko": "~를 챙기다 / 갖고 다니다",
+        "t": 490,
+        "match": "\\b(have|having|has|had) [\\w ]+ with (you|me)\\b",
+        "note": "have ~ with you = 소지하고 있다 → 챙긴다. 여기서도 you는 '누구나'.",
+        "examples": [
+          {
+            "en": "Do you have your ID with you?",
+            "ko": "신분증 챙겼어?"
+          },
+          {
+            "en": "I always have an umbrella with me in the summer.",
+            "ko": "여름엔 항상 우산을 갖고 다녀."
+          }
+        ]
+      }
+    ]
   }
 ]
