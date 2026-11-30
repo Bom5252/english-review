@@ -1635,5 +1635,164 @@
         ]
       }
     ]
+  },
+  {
+    "id": "012",
+    "title": "[ #012 ] 일상을 영어로 말하기 - \"완전 잊고 있었다\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "1TAqYWqHcow",
+    "durationSec": 568,
+    "sentences": [
+      {
+        "ko": "어제 누구를 데리러 아침 일찍 공항에 가야 했었어.",
+        "en": "Yesterday, I had to pick up someone at the airport early in the morning."
+      },
+      {
+        "ko": "왜 그랬는지 모르겠는데, 일요일이라는 걸 완전 잊고 너무 일찍 출발했어.",
+        "en": "I totally forgot (that) it was Sunday, for some reason, and I left way too early."
+      },
+      {
+        "ko": "길에 차가 거의 없었어.",
+        "en": "There was almost no traffic on the road."
+      },
+      {
+        "ko": "8시까지 가기로 했었는데 6시쯤에 도착해 버렸어.",
+        "en": "I was supposed to be there by 8 o'clock but I was there at about 6."
+      }
+    ],
+    "korean": "어제 누구를 데리러 아침 일찍 공항에 가야 했었어. 왜 그랬는지 모르겠는데, 일요일이라는 걸 완전 잊고 너무 일찍 출발했어. 길에 차가 거의 없었어. 8시까지 가기로 했었는데 6시쯤에 도착해 버렸어.",
+    "english": "Yesterday, I had to pick up someone at the airport early in the morning. I totally forgot (that) it was Sunday, for some reason, and I left way too early. There was almost no traffic on the road. I was supposed to be there by 8 o'clock but I was there at about 6.",
+    "teacherTip": "'완전 잊었다'는 I totally forgot (that) ~, '~하기로 했었는데'는 I was supposed to ~. pick up은 사람이면 데리러 가는 것.",
+    "sourceNote": "영어 문장은 영상 설명란의 영문 스크립트와 영상 8:15 화면 자막으로 확인. 브라우저 창이 숨겨져 있어 자동 자막을 못 불러와서 표현별 영상 시간은 넣지 못함 (3번 연속 듣기 8:15).",
+    "expressions": [
+      {
+        "en": "pick up + 누구 + at 어디",
+        "ko": "(어디에서) ~를 데리러 가다 / 데려오다",
+        "match": "\\bpick(ed|ing|s)? (\\w+ )?up\\b",
+        "note": "pick up 누구 at 어디. #002의 pick up(들러서 사다)과 같은 말이지만 사람이면 '데리러 가다'.",
+        "examples": [
+          {
+            "en": "Can you pick me up at the station?",
+            "ko": "역으로 나 데리러 올 수 있어?"
+          },
+          {
+            "en": "I have to pick up my son from school at 3.",
+            "ko": "3시에 아들 학교에서 데려와야 해."
+          }
+        ]
+      },
+      {
+        "en": "had to ~",
+        "ko": "~해야 했다",
+        "match": "\\bhad to\\b",
+        "note": "have to(~해야 한다)의 과거.",
+        "examples": [
+          {
+            "en": "I had to work late last night.",
+            "ko": "어젯밤 늦게까지 일해야 했어."
+          },
+          {
+            "en": "We had to wait for an hour.",
+            "ko": "한 시간이나 기다려야 했어."
+          }
+        ]
+      },
+      {
+        "en": "I totally forgot (that) ~",
+        "ko": "~라는 걸 완전 잊었어",
+        "match": "\\bforgot\\b",
+        "note": "totally = 완전히. that은 빼도 됨. 일이나 약속을 잊었으면 forgot about ~.",
+        "examples": [
+          {
+            "en": "I totally forgot that it was her birthday.",
+            "ko": "걔 생일인 걸 완전 잊었어."
+          },
+          {
+            "en": "Sorry, I totally forgot about our meeting.",
+            "ko": "미안, 우리 회의를 완전 잊고 있었어."
+          }
+        ]
+      },
+      {
+        "en": "for some reason",
+        "ko": "왜 그런지 (모르겠지만) / 왠지",
+        "match": "\\bfor some reason\\b",
+        "note": "이유를 모르겠을 때 문장 앞이나 중간, 끝에 끼워 넣음.",
+        "examples": [
+          {
+            "en": "For some reason, my phone keeps turning off.",
+            "ko": "왠지 폰이 계속 꺼져."
+          },
+          {
+            "en": "I couldn't sleep last night for some reason.",
+            "ko": "어젯밤 왠지 잠이 안 왔어."
+          }
+        ]
+      },
+      {
+        "en": "way too early",
+        "ko": "너무 일찍 (훨씬)",
+        "match": "\\bway too\\b",
+        "note": "way는 too를 강조해서 '훨씬, 너무'.",
+        "examples": [
+          {
+            "en": "This coffee is way too sweet.",
+            "ko": "이 커피 너무 달아."
+          },
+          {
+            "en": "I ate way too much at dinner.",
+            "ko": "저녁에 너무 많이 먹었어."
+          }
+        ]
+      },
+      {
+        "en": "There was almost no traffic",
+        "ko": "(길에) 차가 거의 없었어",
+        "match": "\\b(traffic|almost no)\\b",
+        "note": "traffic = 길에 다니는 차들(교통량). there was no ~ = ~가 없었다. 차가 막히면 there was so much traffic.",
+        "examples": [
+          {
+            "en": "There was so much traffic on the way home.",
+            "ko": "집에 오는 길에 차가 엄청 막혔어."
+          },
+          {
+            "en": "There was almost no one at the gym this morning.",
+            "ko": "오늘 아침 헬스장에 사람이 거의 없었어."
+          }
+        ]
+      },
+      {
+        "en": "I was supposed to ~",
+        "ko": "~하기로 했었는데",
+        "match": "\\bsupposed to\\b",
+        "note": "be supposed to = ~하기로 되어 있다. 과거로 말하면 '원래 ~하기로 했었는데(그렇게 안 됐다)'.",
+        "examples": [
+          {
+            "en": "I was supposed to meet her at 7, but she was late.",
+            "ko": "7시에 만나기로 했는데 걔가 늦었어."
+          },
+          {
+            "en": "You're supposed to take this medicine after meals.",
+            "ko": "이 약은 식후에 먹어야 해."
+          }
+        ]
+      },
+      {
+        "en": "by 8 o'clock",
+        "ko": "8시까지",
+        "match": "\\bby (\\d+|noon|tomorrow|Monday|Friday)\\b",
+        "note": "by = 그 시간까지(늦어도 그때까지). 계속 이어지는 '~까지'는 until.",
+        "examples": [
+          {
+            "en": "Please send it to me by Friday.",
+            "ko": "금요일까지 보내 주세요."
+          },
+          {
+            "en": "I need to be home by 10.",
+            "ko": "10시까지 집에 가야 돼."
+          }
+        ]
+      }
+    ]
   }
 ]
