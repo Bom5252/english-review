@@ -64,6 +64,16 @@
         "match": "later tonight"
       }
     ],
-    "sourceNote": "영어 문장은 영상 2:35 화면 자막으로 확인함."
+    "sourceNote": "영어 문장은 영상 2:35 화면 자막으로 확인함.",
+    "sentences": [
+      {
+        "ko": "아까 친구한테 전화가 왔었는데 내가 뭘 좀 하고 있어서 못 받았어.",
+        "en": "Earlier today, I got a phone call from a friend, but I was in the middle of something, so I couldn't answer it."
+      },
+      {
+        "ko": "이따 밤에 내가 다시 전화하려고.",
+        "en": "I'm going to try to call him back later tonight."
+      }
+    ]
   }
 ]

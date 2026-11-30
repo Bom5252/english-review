@@ -100,13 +100,7 @@ details[open] summary{color:var(--ink)}
 <main id="main"></main>
 <script>
 {
-const SEED=[{"id":"001","title":"[ #001 ] 일상을 영어로 말하기","channel":"라이브 아카데미 토들러","youtubeId":"KS7iUgPliOI","durationSec":381,"korean":"아까 친구한테 전화가 왔었는데 내가 뭘 좀 하고 있어서 못 받았어. 이따 밤에 내가 다시 전화하려고.","english":"Earlier today, I got a phone call from a friend, but I was in the middle of something, so I couldn't answer it. I'm going to try to call him back later tonight.","teacherTip":"정해진 순서대로 배울 필요는 없다. 일상에서 하는 말과 생각을 영어로 어떻게 할지 늘 고민하는 습관이 가장 중요하다.","expressions":[
-{"en":"earlier today","ko":"아까 (오늘이긴 한데 몇 시간 전)","note":"그냥 earlier도 '아까'지만, today를 붙이면 '오늘 일인데 꽤 전'이라는 느낌이 분명해짐. later tonight과 짝.","t":88,"drill":"아까 (오늘 오전에) 엄마가 문자 보냈었어.","drillEn":"My mom texted me earlier today.","match":"earlier today"},
-{"en":"I got a phone call (from ~)","ko":"(~한테서) 전화가 왔었어","note":"전화가 왔다는 사실만 말함. 받았는지는 이 말에 안 들어 있음.","t":132,"drill":"어제 회사에서 전화 왔었어.","drillEn":"I got a call from work yesterday.","match":"got a (phone )?call"},
-{"en":"I was in the middle of something","ko":"뭘 좀 하는 중이었어","note":"직역하면 '뭔가의 중간에 있었다'. 하던 일이 있어서 바빴다는 뜻으로 아주 자주 씀.","t":155,"drill":"미안, 나 지금 뭐 하는 중이라 이따 얘기하자.","drillEn":"Sorry, I'm in the middle of something. Can we talk later?","match":"in the middle of"},
-{"en":"answer (a call)","ko":"(전화를) 받다","note":"수락 버튼을 누르는 순간처럼 '받는다'가 명확한 동사. 상황에 따라 take a call도 가능.","t":193,"drill":"운전 중이어서 전화를 못 받았어.","drillEn":"I couldn't answer the phone because I was driving.","match":"answer"},
-{"en":"call ~ back","ko":"다시 전화하다","note":"back 없이도 통하지만, 못 받은 전화에 되돌려 건다는 느낌을 살려줌.","t":255,"drill":"회의 끝나고 다시 전화할게.","drillEn":"I'll call you back after the meeting.","match":"call( \\w+)? back"},
-{"en":"later tonight","ko":"이따 밤에 (오늘 밤 안에)","note":"지금이 아침이어도 씀. 오늘을 넘기지 않는 '이따가'.","t":275,"drill":"이따 밤에 영화 볼 거야.","drillEn":"I'm going to watch a movie later tonight.","match":"later tonight"}]}];
+const SEED=[{"id": "001", "title": "[ #001 ] 일상을 영어로 말하기", "channel": "라이브 아카데미 토들러", "youtubeId": "KS7iUgPliOI", "durationSec": 381, "korean": "아까 친구한테 전화가 왔었는데 내가 뭘 좀 하고 있어서 못 받았어. 이따 밤에 내가 다시 전화하려고.", "english": "I'm going to try to call him back later tonight.", "teacherTip": "정해진 순서대로 배울 필요는 없다. 일상에서 하는 말과 생각을 영어로 어떻게 할지 늘 고민하는 습관이 가장 중요하다.", "expressions": [{"en": "earlier today", "ko": "아까 (오늘이긴 한데 몇 시간 전)", "note": "그냥 earlier도 '아까'지만, today를 붙이면 '오늘 일인데 꽤 전'이라는 느낌이 분명해짐. later tonight과 짝.", "t": 88, "drill": "아까 (오늘 오전에) 엄마가 문자 보냈었어.", "drillEn": "My mom texted me earlier today.", "match": "earlier today"}, {"en": "I got a phone call (from ~)", "ko": "(~한테서) 전화가 왔었어", "note": "전화가 왔다는 사실만 말함. 받았는지는 이 말에 안 들어 있음.", "t": 132, "drill": "어제 회사에서 전화 왔었어.", "drillEn": "I got a call from work yesterday.", "match": "got a (phone )?call"}, {"en": "I was in the middle of something", "ko": "뭘 좀 하는 중이었어", "note": "직역하면 '뭔가의 중간에 있었다'. 하던 일이 있어서 바빴다는 뜻으로 아주 자주 씀.", "t": 155, "drill": "미안, 나 지금 뭐 하는 중이라 이따 얘기하자.", "drillEn": "Sorry, I'm in the middle of something. Can we talk later?", "match": "in the middle of"}, {"en": "answer (a call)", "ko": "(전화를) 받다", "note": "수락 버튼을 누르는 순간처럼 '받는다'가 명확한 동사. 상황에 따라 take a call도 가능.", "t": 193, "drill": "운전 중이어서 전화를 못 받았어.", "drillEn": "I couldn't answer the phone because I was driving.", "match": "answer"}, {"en": "call ~ back", "ko": "다시 전화하다", "note": "back 없이도 통하지만, 못 받은 전화에 되돌려 건다는 느낌을 살려줌.", "t": 255, "drill": "회의 끝나고 다시 전화할게.", "drillEn": "I'll call you back after the meeting.", "match": "call( \\w+)? back"}, {"en": "later tonight", "ko": "이따 밤에 (오늘 밤 안에)", "note": "지금이 아침이어도 씀. 오늘을 넘기지 않는 '이따가'.", "t": 275, "drill": "이따 밤에 영화 볼 거야.", "drillEn": "I'm going to watch a movie later tonight.", "match": "later tonight"}], "sourceNote": "영어 문장은 영상 2:35 화면 자막으로 확인함.", "sentences": [{"ko": "아까 친구한테 전화가 왔었는데 내가 뭘 좀 하고 있어서 못 받았어.", "en": "Earlier today, I got a phone call from a friend, but I was in the middle of something, so I couldn't answer it."}, {"ko": "이따 밤에 내가 다시 전화하려고.", "en": "I'm going to try to call him back later tonight."}]}];
 const TOPICS=["오늘 하루 중 있었던 일 하나를 30초 동안 말해보세요.","친구에게 음성 메시지를 남긴다고 생각하고 말해보세요.","동료에게 답장이 늦은 이유를 설명해보세요.","어제 저녁에 뭐 했는지 친구한테 얘기해보세요.","내일 계획을 가족에게 말해보세요."];
 const INTERVAL=[0,1,3,7,14,30];
 const DAY=864e5;
@@ -122,7 +116,9 @@ let drill=null, speak=null, micTarget=null, micOn=false;
 const chains={};
 const write=(path,body)=>{if(!db)return;chains[path]=(chains[path]||Promise.resolve()).then(()=>db.doc(path).set(body)).catch(e=>{status="저장 실패: "+(e&&e.code||"오류")})};
 
-function cards(){return lessons.flatMap(l=>[{id:l.id+":s",l,ko:l.korean,en:l.english,hint:"오늘의 문장 전체",note:""},...(l.expressions||[]).map((e,i)=>({id:l.id+":"+i,l,ko:e.drill,en:e.drillEn,hint:e.en,note:e.note}))])}
+function sentencesOf(l){return Array.isArray(l.sentences)&&l.sentences.length?l.sentences:[{ko:l.korean,en:l.english}]}
+function exprIn(l,en){return (l.expressions||[]).filter(e=>{try{return new RegExp(e.match||e.en,"i").test(en)}catch(x){return false}}).map(e=>e.en)}
+function cards(){return lessons.flatMap(l=>sentencesOf(l).map((x,i)=>({id:l.id+":s"+i,l,ko:x.ko,en:x.en,hint:String(x.en).split(/\s+/).slice(0,2).join(" ")+" …",exprs:exprIn(l,x.en)})))}
 function dueCards(){const now=Date.now();return cards().filter(c=>{const s=srs.cards[c.id];return !s||s.due<=now})}
 function saveSrs(){LS.set("srs",srs);write("app/srs",srs)}
 function addLog(entry){const d=ymd(Date.now());const day=logs[d]||{date:d,entries:[]};day.entries=[...day.entries,{at:new Date().toISOString(),...entry}].slice(-200);logs[d]=day;LS.set("logs",logs);write("logs/"+d,day)}
@@ -135,20 +131,20 @@ const speakBtn=t=>tts?`<button data-act="tts" data-text="${esc(t)}">🔊 듣기<
 
 function vHome(){const due=dueCards().length,total=cards().length;const days=[];for(let i=20;i>=0;i--){const d=ymd(Date.now()-i*DAY);const n=logs[d]?.entries?.length||0;days.push(`<span class="${n>=5?"d2":n?"d1":""}${i===0?" today":""}" title="${d}: ${n}회">${+d.slice(8)}</span>`)}
 return `<div class="grid2"><div class="deck"><div class="card"><div class="rings"><i></i><i></i><i></i></div>
-<p class="mute">오늘 복습할 카드</p><div class="big">${due}<span style="font-size:.32em;color:var(--mute);letter-spacing:-.01em;font-weight:600"> / ${total}장</span></div>
-<p style="margin-top:14px">한국어를 보고 영어로 바로 말해보는 연습이에요. 맞힐수록 다음 복습이 1일, 3일, 7일, 14일 뒤로 밀려요.</p>
+<p class="mute">오늘 복습할 문장</p><div class="big">${due}<span style="font-size:.32em;color:var(--mute);letter-spacing:-.01em;font-weight:600"> / ${total}문장</span></div>
+<p style="margin-top:14px">영상에 나온 문장을 한국어 뜻만 보고 영어로 떠올려 말해보세요. 맞힐수록 다음 복습이 1일, 3일, 7일, 14일 뒤로 밀려요.</p>
 <div class="btns"><a class="btn pri" href="#drill">인출 연습 시작</a><a class="btn" href="#speak">표현 써서 말해보기</a></div></div></div>
 <div><h2 style="margin-top:0">최근 3주 연습</h2><div class="days">${days.join("")}</div><p class="small mute" style="margin-top:8px">진한 칸은 5번 이상 연습한 날이에요.</p>
 <h2>레슨</h2><div class="list">${lessons.map(l=>`<a class="card row" style="text-decoration:none;color:inherit;padding:16px" href="#lesson-${esc(l.id)}"><div style="flex:1"><b>${esc(l.title)}</b><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></div><span class="small mute">익힘 ${Math.round(mastery(l)*100)}%</span></a>`).join("")||`<div class="empty">아직 레슨이 없어요.</div>`}</div></div></div>${status?`<p class="small mute">${esc(status)}</p>`:""}`}
 
 function vDrill(){if(!drill||drill.done){const q=shuffle(dueCards());drill={q,i:0,phase:"ask",said:"",fb:null,done:false};if(!q.length)drill.done=true}
-if(drill.done)return `<h1>오늘 복습 끝!</h1><p class="mute">복습할 카드가 없어요. 내일 다시 오거나, 배운 표현으로 말해보기를 해보세요.</p><div class="btns" style="justify-content:flex-start"><a class="btn say" href="#speak">말해보기 하러 가기</a><button data-act="drill-all">전체 카드 한 번 더 돌리기</button></div>`;
+if(drill.done)return `<h1>오늘 복습 끝!</h1><p class="mute">복습할 카드가 없어요. 내일 다시 오거나, 배운 표현으로 말해보기를 해보세요.</p><div class="btns" style="justify-content:flex-start"><a class="btn say" href="#speak">말해보기 하러 가기</a><button data-act="drill-all">전체 문장 한 번 더 돌리기</button></div>`;
 const c=drill.q[drill.i];
 return `<p class="mute small">${drill.i+1} / ${drill.q.length} · ${esc(c.l.title)}</p><div class="deck" style="max-width:760px"><div class="card"><div class="rings"><i></i><i></i><i></i></div>
-<span class="tag">영어로 말해보세요</span><div class="ko">${esc(c.ko)}</div>
+<span class="tag">영상 속 문장을 영어로 말해보세요</span><div class="ko">${esc(c.ko)}</div>
 <textarea id="said" placeholder="말하기 버튼을 누르거나 직접 입력하세요" aria-label="내 답">${esc(drill.said)}</textarea><div id="partial" class="mute small"></div>
 ${drill.phase==="ask"?`<div class="btns">${micBtn("said")}<button data-act="hint">힌트</button><button class="pri" data-act="reveal">정답 보기</button></div><p id="hint" class="mute small" hidden>힌트: <span class="en">${esc(c.hint)}</span></p>`:
-`<div style="margin-top:16px"><span class="tag">모범 답안</span><div class="answer en" style="margin-top:6px">${esc(c.en)}</div>${c.note?`<p class="small mute" style="margin-top:6px">${esc(c.hint)} · ${esc(c.note)}</p>`:""}
+`<div style="margin-top:16px"><span class="tag">모범 답안</span><div class="answer en" style="margin-top:6px">${esc(c.en)}</div>${c.exprs.length?`<div class="chips" style="margin:10px 0 0">${c.exprs.map(x=>`<span class="chip en">${esc(x)}</span>`).join("")}</div>`:""}
 <div class="btns" style="padding-top:8px">${speakBtn(c.en)}${sample&&drill.said.trim()?`<button data-act="fb-drill">내 답 괜찮아?</button>`:""}</div><div id="fb">${fbHtml(drill.fb)}</div>
 <div class="grade"><button data-act="g" data-g="0">다시<small>오늘 또</small></button><button data-act="g" data-g="1">헷갈림<small>조금 뒤</small></button><button data-act="g" data-g="2" class="pri">쉬움<small>간격 늘리기</small></button></div></div>`}
 </div></div>`}
@@ -163,7 +159,7 @@ return `<h1>배운 표현으로 말해보기</h1><p class="mute">아래 표현�
 <textarea id="speakText" style="min-height:140px" placeholder="말하기 버튼을 누르고 이야기해보세요" aria-label="내가 말한 내용">${esc(speak.text)}</textarea><div id="partial" class="mute small"></div>
 <div class="btns">${micBtn("speakText")}<button data-act="check">표현 체크</button>${sample?`<button class="pri" data-act="fb-speak">Claude 피드백</button>`:""}<button data-act="new-speak">새 주제</button></div>
 ${speak.checked?`<p class="small" style="margin-top:10px">${h.filter(Boolean).length} / ${h.length}개 표현을 썼어요.${speak.saved?" 기록에 저장했어요.":""}</p>`:""}<div id="fb">${fbHtml(speak.fb)}</div></div>
-<div><h2 style="margin-top:0">표현 다시 보기</h2>${speak.targets.map(e=>`<div class="expr"><div><b class="en">${esc(e.en)}</b><div class="mute small">${esc(e.ko)}</div></div>${speakBtn(e.drillEn)}</div>`).join("")}
+<div><h2 style="margin-top:0">표현 다시 보기</h2>${speak.targets.map(e=>`<div class="expr"><div><b class="en">${esc(e.en)}</b><div class="mute small">${esc(e.ko)}</div></div>${speakBtn(e.en.replace(/\s*\(.*?\)\s*/g," ").replace(/~/g,"someone").trim())}</div>`).join("")}
 ${dict?"":`<p class="small mute note">이 브라우저는 음성 입력을 지원하지 않아요. 크롬이나 엣지에서 열면 마이크 버튼이 생겨요. 그 전엔 소리 내어 말한 뒤 입력해 주세요.</p>`}</div></div>`}
 
 function fbHtml(f){if(!f)return "";if(f.loading)return `<div class="fb mute">Claude가 보는 중…</div>`;if(f.error)return `<div class="fb">${esc(f.error)}</div>`;
@@ -213,7 +209,7 @@ if(a==="hint"){const p=$("#hint");if(p)p.hidden=false;return}
 if(a==="reveal"){if(micOn)await dict.stop().catch(()=>{});drill.phase="show";render();return}
 if(a==="g"){const c=drill.q[drill.i];const g=+b.dataset.g;grade(c,g);addLog({type:"drill",prompt:c.ko,said:drill.said,answer:c.en,result:["다시","헷갈림","쉬움"][g]});if(g===0)drill.q.push(c);drill.i++;drill.phase="ask";drill.said="";drill.fb=null;if(drill.i>=drill.q.length)drill.done=true;render();return}
 if(a==="drill-all"){const q=shuffle(cards());drill={q,i:0,phase:"ask",said:"",fb:null,done:!q.length};render();return}
-if(a==="fb-drill"){const c=drill.q[drill.i];drill.fb={loading:true};render();try{drill.fb=await askClaude("이 한국어를 영어로: "+c.ko,drill.said,[c.hint])}catch(x){drill.fb={error:x&&x.code==="rate_limited"?"잠시 후 다시 시도해 주세요.":"지금은 피드백을 받을 수 없어요."}}render();return}
+if(a==="fb-drill"){const c=drill.q[drill.i];drill.fb={loading:true};render();try{drill.fb=await askClaude("이 한국어를 영어로: "+c.ko,drill.said,c.exprs)}catch(x){drill.fb={error:x&&x.code==="rate_limited"?"잠시 후 다시 시도해 주세요.":"지금은 피드백을 받을 수 없어요."}}render();return}
 if(a==="check"){speak.checked=true;const h=hits(speak.text);if(!speak.saved&&speak.text.trim()){addLog({type:"speak",prompt:speak.topic,said:speak.text,result:"사용한 표현: "+(speak.targets.filter((x,i)=>h[i]).map(x=>x.en).join(", ")||"없음")});speak.saved=true}render();return}
 if(a==="fb-speak"){if(!speak.text.trim())return;speak.checked=true;speak.fb={loading:true};render();try{speak.fb=await askClaude(speak.topic,speak.text,speak.targets.map(x=>x.en));if(!speak.saved){addLog({type:"speak",prompt:speak.topic,said:speak.text,result:"Claude: "+speak.fb.better});speak.saved=true}}catch(x){speak.fb={error:x&&x.code==="rate_limited"?"잠시 후 다시 시도해 주세요.":"지금은 피드백을 받을 수 없어요."}}render();return}
 if(a==="new-speak"){newSpeak();render();return}
