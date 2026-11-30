@@ -306,5 +306,124 @@
         ]
       }
     ]
+  },
+  {
+    "id": "003",
+    "title": "[ #003 ] 일상을 영어로 말하기 - 오랜만에 친구를 만났어. 별거 한건 없고 그냥 술 한잔 하고 얘기했어",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "YgWR30qGSZ4",
+    "durationSec": 485,
+    "sentences": [
+      {
+        "ko": "어제 친구를 만나서 놀았어요.",
+        "en": "I hung out with a friend yesterday."
+      },
+      {
+        "ko": "한동안 서로 못 봤었거든요. (= 오랜만에)",
+        "en": "We hadn't seen each other in a while."
+      },
+      {
+        "ko": "별거 안 했어요.",
+        "en": "We didn't do much."
+      },
+      {
+        "ko": "그냥 (어디 가서) 술 한잔하면서 몇 시간 동안 얘기했어요.",
+        "en": "We just went out for some drinks and talked for a couple of hours."
+      }
+    ],
+    "korean": "어제 친구를 만나서 놀았어요. 한동안 서로 못 봤었거든요. (= 오랜만에) 별거 안 했어요. 그냥 (어디 가서) 술 한잔하면서 몇 시간 동안 얘기했어요.",
+    "english": "I hung out with a friend yesterday. We hadn't seen each other in a while. We didn't do much. We just went out for some drinks and talked for a couple of hours.",
+    "teacherTip": "'오랜만에'처럼 영어에 딱 맞는 한 단어가 없는 말은 '한동안 못 봤었다'처럼 상황을 만들어서 말하자. 인사로 '오랜만이야'는 Long time no see. / I haven't seen you in a while. / It's been a while.",
+    "sourceNote": "영어 문장은 영상 7:04 화면 자막과 영어 자막으로 확인. 추가 설명은 채널 고정 댓글. 화면의 '어제 오랜만에 친구를 만났어요'는 영어 두 문장(1, 2)에 해당해 나눠 적음.",
+    "expressions": [
+      {
+        "en": "hang out with ~",
+        "ko": "~와 만나서 놀다 / 시간을 보내다",
+        "t": 28,
+        "match": "\\b(hang|hung|hanging|hangs) out",
+        "note": "친구와 어울려 시간을 보내는 것. meet은 '만나다' 자체, hang out은 같이 노는 것. a friend는 친구 중 한 명, my friend는 상대도 아는 특정 친구 느낌(1:20).",
+        "examples": [
+          {
+            "en": "Do you want to hang out this weekend?",
+            "ko": "이번 주말에 같이 놀래?"
+          },
+          {
+            "en": "I usually hang out with my coworkers after work on Fridays.",
+            "ko": "금요일엔 보통 퇴근하고 회사 동료들이랑 놀아."
+          }
+        ]
+      },
+      {
+        "en": "haven't / hadn't seen each other in a while",
+        "ko": "한동안 서로 못 봤다 (= 오랜만에)",
+        "t": 108,
+        "match": "(in|been) a while",
+        "note": "'오랜만에'는 한 단어로 옮기기보다 '한동안 못 봤다'는 문맥으로 표현함. 만난 때(어제)보다 더 전부터라 hadn't, 지금 기준이면 haven't. 부정문에는 for a while보다 in a while이 잘 어울림.",
+        "examples": [
+          {
+            "en": "I haven't seen you in a while.",
+            "ko": "오랜만이야. (한동안 못 봤네.)",
+            "src": "teacher"
+          },
+          {
+            "en": "It's been a while! How have you been?",
+            "ko": "오랜만이야! 어떻게 지냈어?",
+            "src": "teacher-based"
+          }
+        ]
+      },
+      {
+        "en": "didn't do much",
+        "ko": "별거 안 했어",
+        "t": 306,
+        "match": "\\bdo much\\b",
+        "note": "뭐 했냐는 질문에 '별거 없었어'라고 할 때. much는 '많은 것'.",
+        "examples": [
+          {
+            "en": "I didn't do much today. I just stayed home and rested.",
+            "ko": "오늘은 별거 안 했어. 그냥 집에서 쉬었어."
+          },
+          {
+            "en": "We didn't do much on our trip because it rained every day.",
+            "ko": "매일 비가 와서 여행 가서 별거 못 했어."
+          }
+        ]
+      },
+      {
+        "en": "go out for (some drinks)",
+        "ko": "(어디 가서) 술 한잔하다 / ~하러 나가다",
+        "t": 340,
+        "match": "\\b(go|went|going|goes) out for\\b",
+        "note": "go out for + 명사 = ~하러 나가다. a drink는 '한 잔', some drinks는 '가볍게 몇 잔'(6:21).",
+        "examples": [
+          {
+            "en": "Do you want to go out for a drink after work?",
+            "ko": "퇴근하고 한잔하러 갈래?",
+            "src": "teacher-based"
+          },
+          {
+            "en": "We went out for dinner to celebrate her promotion.",
+            "ko": "그녀 승진 축하하러 저녁 먹으러 나갔어."
+          }
+        ]
+      },
+      {
+        "en": "for a couple of hours",
+        "ko": "몇 시간 동안 (두어 시간)",
+        "t": 389,
+        "match": "\\ba couple of\\b",
+        "note": "a couple of = 두어 개, 몇 개. 정확히 2가 아니어도 '조금, 몇'이라는 느낌으로 씀.",
+        "examples": [
+          {
+            "en": "I'll be back in a couple of minutes.",
+            "ko": "금방(몇 분 안에) 올게."
+          },
+          {
+            "en": "I've been to Japan a couple of times.",
+            "ko": "일본은 두어 번 가봤어."
+          }
+        ]
+      }
+    ]
   }
 ]
