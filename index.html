@@ -90,6 +90,9 @@ details[open] summary{color:var(--ink)}
 .ts{background:none;border:0;min-height:44px;padding:0 4px;cursor:pointer}
 .ts:hover{background:none;text-decoration:underline}
 .ts.now{color:var(--coral)}
+.sent{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:18px 0;border-top:1px solid var(--line)}
+.tag+.sent{border-top:0;padding-top:14px}
+.num{width:26px;height:26px;border-radius:50%;background:var(--soft);color:var(--mute);font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:2px}
 </style>
 </head>
 <body>
@@ -181,9 +184,10 @@ function vLessons(){return `<h1>레슨</h1><p class="mute">라이브아카데미
 
 function vLesson(id){const l=lessons.find(x=>x.id===id);if(!l)return `<p>레슨을 찾을 수 없어요. <a href="#lessons">레슨 목록</a></p>`;
 return `<p><a href="#lessons" class="small">← 레슨 목록</a></p><span class="tag">#${esc(l.id)}</span><h1 style="margin-top:8px">${esc(cleanTitle(l))}</h1><p class="mute small">${esc(l.channel||"")}</p><div class="player"><div id="yt" data-vid="${esc(l.youtubeId)}"></div></div><p class="small mute">표현 옆의 시간을 누르면 영상이 그 부분부터 재생돼요.</p>
-<div class="grid2" style="margin-top:18px"><div class="deck"><div class="card"><div class="rings"><i></i><i></i><i></i></div><span class="tag">오늘의 문장</span><div class="ko">${esc(fullKo(l))}</div>
-<details><summary>영어 문장 보기</summary><p class="answer en" style="margin-top:8px">${esc(fullEn(l))}</p></details>
-<div class="btns">${speakBtn(fullEn(l))}<button data-act="seek" data-t="0">▶ 처음부터 재생</button></div></div></div>
+<div class="grid2" style="margin-top:18px"><div class="deck"><div class="card"><div class="rings"><i></i><i></i><i></i></div><span class="tag">오늘의 문장</span>
+${sentencesOf(l).map((x,i)=>`<div class="sent"><span class="num">${i+1}</span><div><div class="ko" style="font-size:clamp(19px,2.3vw,22px);margin:0 0 8px">${esc(x.ko)}</div>
+<details><summary>영어 문장 보기</summary><p class="answer en" style="margin:8px 0 4px">${esc(x.en)}</p>${tts?`<button data-act="tts" data-text="${esc(x.en)}" style="min-height:36px;padding:0 12px;font-size:14px">🔊 듣기</button>`:""}</details></div></div>`).join("")}
+<div class="btns"><button data-act="seek" data-t="0">▶ 처음부터 재생</button></div></div></div>
 <div><h2 style="margin-top:0">핵심 표현</h2>${(l.expressions||[]).map(e=>`<div class="expr"><div><b class="en">${esc(e.en)}</b><div>${esc(e.ko)}</div><div class="small mute">${esc(e.note)}</div></div>${e.t!=null?`<button class="ts" data-act="seek" data-t="${+e.t||0}">▶ ${mmss(+e.t||0)}</button>`:"<span></span>"}</div>`).join("")}
 ${l.teacherTip?`<p class="note">${esc(l.teacherTip)}</p>`:""}</div></div>`}
 
