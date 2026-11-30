@@ -123,7 +123,7 @@ const chains={};
 const write=(path,body)=>{if(!db)return;chains[path]=(chains[path]||Promise.resolve()).then(()=>db.doc(path).set(body)).catch(e=>{status="저장 실패: "+(e&&e.code||"오류")})};
 
 function sentencesOf(l){return Array.isArray(l.sentences)&&l.sentences.length?l.sentences:[{ko:l.korean,en:l.english}]}
-function cleanTitle(l){return String(l.title||"").replace(/^\s*\[\s*#?\s*\d+\s*\]\s*/,"")||"레슨 "+l.id}
+function cleanTitle(l){return String(l.title||"").replace(/^\s*\[\s*#?\s*\d+\s*\]\s*/,"").replace(/\s+-\s+.*$/,"").trim()||"레슨 "+l.id}
 function fullEn(l){return sentencesOf(l).map(x=>x.en).join(" ")}
 function fullKo(l){return sentencesOf(l).map(x=>x.ko).join(" ")}
 function exprIn(l,en){return (l.expressions||[]).filter(e=>{try{return new RegExp(e.match||e.en,"i").test(en)}catch(x){return false}}).map(e=>e.en)}

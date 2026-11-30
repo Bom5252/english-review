@@ -8,7 +8,7 @@ GitHub Pages 앱: https://bom5252.github.io/english-review/
    - 영어 문장은 영상 화면에 뜨는 자막 등으로 반드시 확인한다. 확인하지 못한 부분은 사용자에게 알린다.
    - 영상을 재생해서 확인했다면 끝나고 반드시 정지하거나 탭을 닫는다 (소리가 계속 남).
 2. `lessons.json`에 레슨 객체를 하나 추가한다. 형식은 #001을 따른다:
-   - `id`: "002"처럼 세 자리 번호, `title`: 영상 제목 그대로, `youtubeId`, `channel`, `teacherTip`
+   - `id`: "002"처럼 세 자리 번호, `title`: 영상 제목 그대로 (화면에는 번호와 " - 부제"를 뺀 "일상을 영어로 말하기"로 표시됨. 지금 올리는 영상은 모두 '일상을 영어로 말하기' 시리즈), `youtubeId`, `channel`, `teacherTip`
    - `sentences`: 영상 속 문장을 **한 문장씩** `{ko, en}`으로. 복습 카드와 레슨 화면이 이것만 사용한다.
    - `korean` / `english`: `sentences`를 이어 붙인 값 (화면은 sentences에서 만들지만 맞춰 둔다)
    - `expressions`: 핵심 표현마다 `en`, `ko`, `note`(한국어 설명), `t`(영상에서 설명하는 초), `match`(문장에서 표현을 찾는 정규식)
