@@ -1953,5 +1953,208 @@
         ]
       }
     ]
+  },
+  {
+    "id": "014",
+    "title": "[ #014 ] 일상을 영어로 말하기 - 스마트폰으로 인한 수면장애",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "2w8GqQzhYmQ",
+    "durationSec": 554,
+    "sentences": [
+      {
+        "ko": "저는 밤 12시나 새벽 1시쯤에는 잠자리에 들려고 해요.",
+        "en": "I try to go to bed around midnight or 1 AM."
+      },
+      {
+        "ko": "문제는, 보통 2시나 3시까지 잠이 안 든다는 거예요.",
+        "en": "The problem is, I usually don't fall asleep until 2 or 3 AM."
+      },
+      {
+        "ko": "단순히 잠을 잘 못 자서 그러는 건 아니에요.",
+        "en": "It's not because I just have trouble sleeping."
+      },
+      {
+        "ko": "사실 제 핸드폰 때문이에요.",
+        "en": "It's actually because of my phone."
+      },
+      {
+        "ko": "잠자리에 들 때 보통 핸드폰을 가지고 있거든요.",
+        "en": "I usually have my phone with me when I go to bed."
+      },
+      {
+        "ko": "아마 많은 사람들이 그렇게 할걸요.",
+        "en": "I'm pretty sure a lot of people do the same."
+      },
+      {
+        "ko": "정말 안 좋은 습관이에요.",
+        "en": "It's really a bad habit."
+      }
+    ],
+    "korean": "저는 밤 12시나 새벽 1시쯤에는 잠자리에 들려고 해요. 문제는, 보통 2시나 3시까지 잠이 안 든다는 거예요. 단순히 잠을 잘 못 자서 그러는 건 아니에요. 사실 제 핸드폰 때문이에요. 잠자리에 들 때 보통 핸드폰을 가지고 있거든요. 아마 많은 사람들이 그렇게 할걸요. 정말 안 좋은 습관이에요.",
+    "english": "I try to go to bed around midnight or 1 AM. The problem is, I usually don't fall asleep until 2 or 3 AM. It's not because I just have trouble sleeping. It's actually because of my phone. I usually have my phone with me when I go to bed. I'm pretty sure a lot of people do the same. It's really a bad habit.",
+    "teacherTip": "go to bed(자러 눕다)와 fall asleep(잠들다)을 구분하자. It's not because ~. It's because of ~로 진짜 이유를 짚는다. have ~ with me는 #008의 have ~ with you와 같은 표현.",
+    "sourceNote": "영어 문장은 영상 설명란의 영문 스크립트로 확인(7번은 It's a really bad habit도 가능). 브라우저 창이 숨겨져 있어 표현별 영상 시간은 넣지 못함 (설명 시작 0:45, 3번 연속 듣기 7:43).",
+    "expressions": [
+      {
+        "en": "go to bed",
+        "ko": "잠자리에 들다",
+        "match": "\\b(go|goes|went|going) to bed\\b",
+        "note": "go to bed는 자려고 눕는 것, fall asleep은 실제로 잠드는 것.",
+        "examples": [
+          {
+            "en": "I usually go to bed at 11 on weekdays.",
+            "ko": "평일엔 보통 11시에 자."
+          },
+          {
+            "en": "What time did you go to bed last night?",
+            "ko": "어젯밤 몇 시에 잤어?"
+          }
+        ]
+      },
+      {
+        "en": "I try to ~",
+        "ko": "~하려고 해",
+        "match": "\\btry (not )?to\\b",
+        "note": "노력하는 습관을 말할 때. 안 하려고 하면 try not to.",
+        "examples": [
+          {
+            "en": "I try to drink two liters of water a day.",
+            "ko": "하루에 물 2리터 마시려고 해."
+          },
+          {
+            "en": "I try not to eat late at night.",
+            "ko": "밤늦게는 안 먹으려고 해."
+          }
+        ]
+      },
+      {
+        "en": "around midnight",
+        "ko": "자정쯤 / 밤 12시쯤",
+        "match": "\\baround (midnight|noon|\\d)",
+        "note": "around + 시간 = ~쯤. midnight = 밤 12시, noon = 낮 12시.",
+        "examples": [
+          {
+            "en": "Let's meet around 3.",
+            "ko": "3시쯤 만나자."
+          },
+          {
+            "en": "The party ended around midnight.",
+            "ko": "파티는 자정쯤 끝났어."
+          }
+        ]
+      },
+      {
+        "en": "The problem is, ~",
+        "ko": "문제는 ~라는 거야",
+        "match": "\\bthe problem is\\b",
+        "note": "말을 꺼내 놓고 진짜 문제를 짚을 때.",
+        "examples": [
+          {
+            "en": "I want to travel. The problem is, I don't have time.",
+            "ko": "여행 가고 싶어. 문제는 시간이 없다는 거야."
+          },
+          {
+            "en": "The problem is, nobody told me about it.",
+            "ko": "문제는 아무도 그걸 나한테 말 안 해줬다는 거야."
+          }
+        ]
+      },
+      {
+        "en": "don't fall asleep until ~",
+        "ko": "~가 돼서야 잠들다",
+        "match": "\\b(fall|falls|fell|falling) asleep\\b",
+        "note": "not ~ until = ~까지는 안 하다 → ~가 돼서야 하다.",
+        "examples": [
+          {
+            "en": "I fell asleep on the couch watching TV.",
+            "ko": "TV 보다가 소파에서 잠들었어."
+          },
+          {
+            "en": "The baby didn't fall asleep until midnight.",
+            "ko": "아기가 자정이 돼서야 잠들었어."
+          }
+        ]
+      },
+      {
+        "en": "have trouble ~ing",
+        "ko": "~하는 게 어렵다 / 잘 안 된다",
+        "match": "\\b(have|has|had|having) trouble\\b",
+        "note": "have trouble sleeping = 잠을 잘 못 자다. trouble 뒤에 ~ing.",
+        "examples": [
+          {
+            "en": "I have trouble remembering names.",
+            "ko": "이름 기억하는 게 어려워."
+          },
+          {
+            "en": "Are you having trouble finding the place?",
+            "ko": "거기 찾는 데 어려움 있어?"
+          }
+        ]
+      },
+      {
+        "en": "It's (actually) because of ~",
+        "ko": "(사실) ~ 때문이야",
+        "match": "\\bbecause of\\b",
+        "note": "because + 문장, because of + 명사. It's not because ~. It's because of ~ 로 이유를 바로잡음.",
+        "examples": [
+          {
+            "en": "The flight was delayed because of the snow.",
+            "ko": "눈 때문에 비행기가 지연됐어."
+          },
+          {
+            "en": "I'm late because of the traffic.",
+            "ko": "차가 막혀서 늦었어."
+          }
+        ]
+      },
+      {
+        "en": "I'm pretty sure ~",
+        "ko": "분명 ~일걸",
+        "match": "\\bpretty sure\\b",
+        "note": "pretty = 꽤. 확실하진 않아도 거의 그렇다고 생각할 때.",
+        "examples": [
+          {
+            "en": "I'm pretty sure I locked the door.",
+            "ko": "문 잠근 거 거의 확실해."
+          },
+          {
+            "en": "I'm pretty sure she's coming tonight.",
+            "ko": "걔 오늘 밤에 분명 올걸."
+          }
+        ]
+      },
+      {
+        "en": "do the same",
+        "ko": "똑같이 하다 / 그렇게 하다",
+        "match": "\\b(do|did|does|doing) the same\\b",
+        "note": "앞에서 말한 행동을 다시 말하지 않고 '그렇게 한다'.",
+        "examples": [
+          {
+            "en": "If you're leaving, I'll do the same.",
+            "ko": "너 가면 나도 갈래."
+          },
+          {
+            "en": "My brother quit his job, and I did the same.",
+            "ko": "형이 회사를 그만뒀는데 나도 그랬어."
+          }
+        ]
+      },
+      {
+        "en": "a bad habit",
+        "ko": "나쁜 습관",
+        "match": "\\bhabit\\b",
+        "note": "It's really a bad habit. / It's a really bad habit. 둘 다 됨(설명란).",
+        "examples": [
+          {
+            "en": "Biting your nails is a bad habit.",
+            "ko": "손톱 물어뜯는 건 나쁜 습관이야."
+          },
+          {
+            "en": "I'm trying to break the habit of snacking at night.",
+            "ko": "밤에 군것질하는 습관을 고치려고 해."
+          }
+        ]
+      }
+    ]
   }
 ]
