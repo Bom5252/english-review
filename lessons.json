@@ -135,5 +135,172 @@
         "en": "I'm going to try to call him back later tonight."
       }
     ]
+  },
+  {
+    "id": "002",
+    "title": "[ #002 ] 일상을 영어로 말하기 - \"돌아오는 길에 (무엇)이 생각나서 잠깐 어디에 좀 들렀어.\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "dgAixv95nUw",
+    "durationSec": 708,
+    "sentences": [
+      {
+        "ko": "오늘 강아지들을 공원에 데리고 나갔었어요.",
+        "en": "I took my dogs out to the park today."
+      },
+      {
+        "ko": "거기에 한 시간 정도 있었어요.",
+        "en": "We were there for about an hour."
+      },
+      {
+        "ko": "돌아오는 길에, 강아지 사료가 거의 떨어졌다는 게 생각났어요.",
+        "en": "On our way back, I remembered that we were almost out of dog food."
+      },
+      {
+        "ko": "그래서 가게에 들러서 강아지 사료랑 간식을 좀 샀어요.",
+        "en": "So we stopped by the store to pick up some dog food and some snacks."
+      }
+    ],
+    "korean": "오늘 강아지들을 공원에 데리고 나갔었어요. 거기에 한 시간 정도 있었어요. 돌아오는 길에, 강아지 사료가 거의 떨어졌다는 게 생각났어요. 그래서 가게에 들러서 강아지 사료랑 간식을 좀 샀어요.",
+    "english": "I took my dogs out to the park today. We were there for about an hour. On our way back, I remembered that we were almost out of dog food. So we stopped by the store to pick up some dog food and some snacks.",
+    "teacherTip": "for about an hour, on our way back, I remembered that 같은 말은 단어 외우듯 덩어리째 외워서 입에 붙이자.",
+    "sourceNote": "영어 문장은 영상 10:20 화면 자막과 영어 자막으로 확인함. 한국어는 화면 번역을 문장 단위로 나눔.",
+    "expressions": [
+      {
+        "en": "take ~ (out) to 장소",
+        "ko": "~를 (어디에) 데리고 가다 / 데리고 나가다",
+        "t": 28,
+        "match": "t(ook|ake|aking)\\b.*\\bto\\b",
+        "note": "사람이나 동물을 어디에 데려갈 때. out을 넣으면 '밖으로 데리고 나가는' 느낌이 더해짐.",
+        "examples": [
+          {
+            "en": "I took my mom out to dinner for her birthday.",
+            "ko": "엄마 생신이라 모시고 저녁 먹으러 나갔어."
+          },
+          {
+            "en": "Can you take me to the station tomorrow morning?",
+            "ko": "내일 아침에 역까지 데려다줄 수 있어?"
+          }
+        ]
+      },
+      {
+        "en": "the park / the store (일상 장소엔 the)",
+        "ko": "공원, 가게, 병원처럼 늘 가는 곳",
+        "t": 86,
+        "match": "\\bthe (park|store|hospital|bank|airport|police station|barber shop|salon|gym|supermarket)\\b",
+        "note": "공원, 가게, 병원, 공항, 이발소처럼 생활 속에서 무언가를 하러 가는 곳은 특정한 곳이 아니어도 보통 the를 붙여 말함. go to the park, go to the hospital.",
+        "examples": [
+          {
+            "en": "I have to go to the bank before it closes.",
+            "ko": "문 닫기 전에 은행 가야 돼."
+          },
+          {
+            "en": "She went to the hospital to visit her grandma.",
+            "ko": "할머니 병문안하러 병원에 갔어."
+          }
+        ]
+      },
+      {
+        "en": "for about an hour",
+        "ko": "한 시간 정도",
+        "t": 181,
+        "match": "for about",
+        "note": "for + 기간, about은 '대략'. 하나의 덩어리로 외워두면 시간 말할 때 바로 나옴.",
+        "examples": [
+          {
+            "en": "I waited for about twenty minutes, but the bus didn't come.",
+            "ko": "20분 정도 기다렸는데 버스가 안 왔어."
+          },
+          {
+            "en": "We talked on the phone for about an hour last night.",
+            "ko": "어젯밤에 한 시간쯤 통화했어."
+          }
+        ]
+      },
+      {
+        "en": "on our way back",
+        "ko": "돌아오는 길에",
+        "t": 260,
+        "match": "on (my|our|your|his|her|their) way",
+        "note": "our 자리에 my, your, his 등을 주어에 맞춰 바꿔 씀. 집에 오는 길은 on my way home.",
+        "examples": [
+          {
+            "en": "Can you buy some milk on your way back?",
+            "ko": "돌아오는 길에 우유 좀 사 올래?"
+          },
+          {
+            "en": "I ran into an old friend on my way home.",
+            "ko": "집에 오는 길에 옛 친구를 우연히 만났어."
+          }
+        ]
+      },
+      {
+        "en": "I remembered that ~",
+        "ko": "~라는 게 생각났어 (기억났어)",
+        "t": 283,
+        "match": "remember(ed)? that",
+        "note": "'생각났다'를 think로 말하기 쉽지만, 잊고 있던 게 떠오를 때는 remember를 씀.",
+        "examples": [
+          {
+            "en": "I remembered that I left my phone at the café.",
+            "ko": "카페에 폰을 두고 온 게 생각났어."
+          },
+          {
+            "en": "Halfway to work, I remembered that I didn't lock the door.",
+            "ko": "출근하다가 문을 안 잠근 게 생각났어."
+          }
+        ]
+      },
+      {
+        "en": "be (almost) out of ~",
+        "ko": "~가 (거의) 다 떨어지다",
+        "t": 366,
+        "match": "out of",
+        "note": "다 써서 남은 게 없을 때. almost를 넣으면 '거의 다'. I'm almost out of battery처럼 배터리에도 씀.",
+        "examples": [
+          {
+            "en": "We're out of coffee, so I'll grab some on the way.",
+            "ko": "커피 다 떨어졌어. 오는 길에 좀 사 올게."
+          },
+          {
+            "en": "My phone is almost out of battery.",
+            "ko": "폰 배터리가 거의 없어."
+          }
+        ]
+      },
+      {
+        "en": "stop by ~",
+        "ko": "(가는 길에) ~에 잠깐 들르다",
+        "t": 441,
+        "match": "stop(ped|s)? by",
+        "note": "어디 가는 길에 잠깐 들르는 것. drop by, come by도 비슷한 뜻.",
+        "examples": [
+          {
+            "en": "I'll stop by your office after lunch.",
+            "ko": "점심 먹고 사무실에 잠깐 들를게."
+          },
+          {
+            "en": "Let's stop by the bakery on the way home.",
+            "ko": "집에 가는 길에 빵집 잠깐 들르자."
+          }
+        ]
+      },
+      {
+        "en": "pick up ~",
+        "ko": "(들러서) ~를 사다 / 챙겨 오다",
+        "t": 530,
+        "match": "pick(ed|s)? up",
+        "note": "어디 가는 중에 들러서 사서 계속 갈 때는 buy보다 pick up을 많이 씀. to pick up은 in order to pick up(~하려고)의 줄임.",
+        "examples": [
+          {
+            "en": "Can you pick up some bread on your way home?",
+            "ko": "집에 오는 길에 빵 좀 사다 줄래?"
+          },
+          {
+            "en": "I need to pick up a few things at the supermarket.",
+            "ko": "마트에서 몇 가지 좀 사야 돼."
+          }
+        ]
+      }
+    ]
   }
 ]
