@@ -187,15 +187,17 @@
         "ko": "공원, 가게, 병원처럼 늘 가는 곳",
         "t": 86,
         "match": "\\bthe (park|store|hospital|bank|airport|police station|barber shop|salon|gym|supermarket)\\b",
-        "note": "공원, 가게, 병원, 공항, 이발소처럼 생활 속에서 무언가를 하러 가는 곳은 특정한 곳이 아니어도 보통 the를 붙여 말함. go to the park, go to the hospital.",
+        "note": "공원, 가게, 병원, 경찰서, 공항, 이발소, 미용실처럼 생활 속에서 무언가를 하러 가는 곳은 특정한 곳이 아니어도 보통 the를 붙여 말함.",
         "examples": [
           {
-            "en": "I have to go to the bank before it closes.",
-            "ko": "문 닫기 전에 은행 가야 돼."
+            "en": "I need to go to the barber shop this weekend.",
+            "ko": "이번 주말에 이발소 가야 돼.",
+            "src": "teacher-based"
           },
           {
             "en": "She went to the hospital to visit her grandma.",
-            "ko": "할머니 병문안하러 병원에 갔어."
+            "ko": "할머니 병문안하러 병원에 갔어.",
+            "src": "teacher-based"
           }
         ]
       },
@@ -255,15 +257,16 @@
         "ko": "~가 (거의) 다 떨어지다",
         "t": 366,
         "match": "out of",
-        "note": "다 써서 남은 게 없을 때. almost를 넣으면 '거의 다'. I'm almost out of battery처럼 배터리에도 씀.",
+        "note": "다 써서 남은 게 없을 때. almost를 넣으면 '거의 다'.",
         "examples": [
+          {
+            "en": "I'm almost out of battery.",
+            "ko": "나 배터리가 거의 없어.",
+            "src": "teacher"
+          },
           {
             "en": "We're out of coffee, so I'll grab some on the way.",
             "ko": "커피 다 떨어졌어. 오는 길에 좀 사 올게."
-          },
-          {
-            "en": "My phone is almost out of battery.",
-            "ko": "폰 배터리가 거의 없어."
           }
         ]
       },
@@ -289,15 +292,16 @@
         "ko": "(들러서) ~를 사다 / 챙겨 오다",
         "t": 530,
         "match": "pick(ed|s)? up",
-        "note": "어디 가는 중에 들러서 사서 계속 갈 때는 buy보다 pick up을 많이 씀. to pick up은 in order to pick up(~하려고)의 줄임.",
+        "note": "buy도 되지만, 어디 가는 중에 들러서 사서 계속 갈 때는 pick up을 더 많이 씀(영상 9:20에서 buy와 비교). to pick up은 in order to pick up(~하려고)의 줄임.",
         "examples": [
           {
             "en": "Can you pick up some bread on your way home?",
             "ko": "집에 오는 길에 빵 좀 사다 줄래?"
           },
           {
-            "en": "I need to pick up a few things at the supermarket.",
-            "ko": "마트에서 몇 가지 좀 사야 돼."
+            "en": "I stopped by the pharmacy to pick up some medicine.",
+            "ko": "약국에 들러서 약 좀 사 왔어.",
+            "src": "teacher-based"
           }
         ]
       }
