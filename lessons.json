@@ -1487,5 +1487,153 @@
         ]
       }
     ]
+  },
+  {
+    "id": "011",
+    "title": "[ # 11 ] 일상을 영어로 말하기 - \"우리 동네에 새로 생긴 스시집..\" , \"궁금해서 조만간에 한번 가보고 싶다\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "ZO2EPWvoHF4",
+    "durationSec": 553,
+    "sentences": [
+      {
+        "ko": "우리 동네에 새로 생긴 스시집이 있는데 항상 사람이 많아요.",
+        "en": "There's a new sushi place in my neighborhood that is always packed with people."
+      },
+      {
+        "ko": "제가 거의 매일 차로 거기를 지나가서 알아요.",
+        "en": "I know because I drive past it almost every day."
+      },
+      {
+        "ko": "궁금해서 조만간 한번 가보고 싶어요.",
+        "en": "I'm really curious to try it one of these days."
+      }
+    ],
+    "korean": "우리 동네에 새로 생긴 스시집이 있는데 항상 사람이 많아요. 제가 거의 매일 차로 거기를 지나가서 알아요. 궁금해서 조만간 한번 가보고 싶어요.",
+    "english": "There's a new sushi place in my neighborhood that is always packed with people. I know because I drive past it almost every day. I'm really curious to try it one of these days.",
+    "teacherTip": "one of these days(조만간)는 통째로 외워 쓰자. 식당에 대해 try it이라고 하면 가서 먹어보는 것.",
+    "sourceNote": "영어 문장은 영상 설명란의 영문 스크립트와 영어 자막으로 확인. 한국어 '항상 지나가서'는 영어 almost every day에 맞춰 '거의 매일'로 적음. 표현 시간은 자동 자막 기준.",
+    "expressions": [
+      {
+        "en": "in my neighborhood",
+        "ko": "우리 동네에",
+        "t": 46,
+        "match": "\\bin (my|our|your|this|the) neighborhood\\b",
+        "note": "neighbor는 이웃(사람), neighborhood는 동네. 도시든 시골이든 '동네' 크기의 지역.",
+        "examples": [
+          {
+            "en": "Is there a good gym in your neighborhood?",
+            "ko": "너희 동네에 괜찮은 헬스장 있어?"
+          },
+          {
+            "en": "I grew up in this neighborhood.",
+            "ko": "나 이 동네에서 자랐어."
+          }
+        ]
+      },
+      {
+        "en": "be always packed (with people)",
+        "ko": "(사람들로) 항상 붐비다 / 사람이 많다",
+        "t": 151,
+        "match": "\\bpacked\\b",
+        "note": "packed = 꽉 찬. with people은 없어도 됨(2:31). 앞의 that is ~는 관계절로 스시집을 설명하는 것.",
+        "examples": [
+          {
+            "en": "The sushi place is always packed.",
+            "ko": "그 스시집은 항상 사람이 많아.",
+            "src": "teacher"
+          },
+          {
+            "en": "The train was packed with tourists this morning.",
+            "ko": "오늘 아침 기차가 관광객으로 꽉 찼어."
+          }
+        ]
+      },
+      {
+        "en": "I know because ~",
+        "ko": "~해서 알아",
+        "t": 249,
+        "match": "\\bI know because\\b",
+        "note": "내가 어떻게 아는지 이유를 덧붙일 때.",
+        "examples": [
+          {
+            "en": "It's a good school. I know because my sister went there.",
+            "ko": "거기 좋은 학교야. 우리 언니가 다녀서 알아."
+          },
+          {
+            "en": "He's not home. I know because his car is gone.",
+            "ko": "걔 집에 없어. 차가 없어서 알아."
+          }
+        ]
+      },
+      {
+        "en": "drive past ~",
+        "ko": "차로 ~를 지나가다",
+        "t": 257,
+        "match": "\\b(drive|drove|driving|walk|walked|walking) past\\b",
+        "note": "past = ~를 지나서. 걸어서 지나가면 walk past. 늘 지나다니는 길에 있다는 느낌.",
+        "examples": [
+          {
+            "en": "I drive past that café on my way to work.",
+            "ko": "출근길에 그 카페를 차로 지나가."
+          },
+          {
+            "en": "We walked past your house yesterday.",
+            "ko": "어제 너희 집 앞을 걸어서 지나갔어."
+          }
+        ]
+      },
+      {
+        "en": "almost every day",
+        "ko": "거의 매일",
+        "t": 266,
+        "match": "\\balmost every\\b",
+        "note": "almost every + 시간 = 거의 매 ~마다.",
+        "examples": [
+          {
+            "en": "I go for a walk almost every evening.",
+            "ko": "거의 매일 저녁 산책해."
+          },
+          {
+            "en": "It rained almost every day last week.",
+            "ko": "지난주에 거의 매일 비 왔어."
+          }
+        ]
+      },
+      {
+        "en": "one of these days",
+        "ko": "조만간 (가까운 미래에)",
+        "t": 332,
+        "match": "\\bone of these days\\b",
+        "note": "직역하면 '요즘 날들 중 하루' → 조만간. 통째로 외워 쓰는 표현.",
+        "examples": [
+          {
+            "en": "Let's grab coffee one of these days.",
+            "ko": "조만간 커피 한잔하자."
+          },
+          {
+            "en": "I'm going to visit Jeju one of these days.",
+            "ko": "조만간 제주도 가볼 거야."
+          }
+        ]
+      },
+      {
+        "en": "I'm curious to try ~",
+        "ko": "궁금해서 한번 ~해보고 싶어",
+        "t": 373,
+        "match": "\\bcurious to\\b",
+        "note": "식당을 try하면 가서 먹어보는 것. 다른 문맥에선 새 폰을 써보거나 방법을 시도해보는 데도 씀(7:24).",
+        "examples": [
+          {
+            "en": "I'm curious to try the new smartphone.",
+            "ko": "새로 나온 스마트폰 한번 써보고 싶어.",
+            "src": "teacher-based"
+          },
+          {
+            "en": "I'm curious to see how the movie ends.",
+            "ko": "영화가 어떻게 끝나는지 궁금해."
+          }
+        ]
+      }
+    ]
   }
 ]
