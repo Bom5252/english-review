@@ -595,5 +595,146 @@
         ]
       }
     ]
+  },
+  {
+    "id": "005",
+    "title": "[ #005 ] 일상을 영어로 말하기 - \"오늘 비온대, 오후부터 하루종일.\" -- \"어쩐지 어둡더라\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "a3QtrqBERis",
+    "durationSec": 541,
+    "sentences": [
+      {
+        "ko": "A: 오늘 비 온대. 오후부터 하루 종일.",
+        "en": "The forecast says it's going to rain today, starting in the afternoon throughout the rest of the day."
+      },
+      {
+        "ko": "B: 아, 어쩐지 밖이 어둡더라.",
+        "en": "Oh, no wonder it's so dark outside."
+      },
+      {
+        "ko": "B: 오늘 세차하려고 했는데 비 그치고 나서 해야겠다.",
+        "en": "I was going to get my car washed today but I guess I should wait until after the rain."
+      }
+    ],
+    "korean": "A: 오늘 비 온대. 오후부터 하루 종일. B: 아, 어쩐지 밖이 어둡더라. B: 오늘 세차하려고 했는데 비 그치고 나서 해야겠다.",
+    "english": "The forecast says it's going to rain today, starting in the afternoon throughout the rest of the day. Oh, no wonder it's so dark outside. I was going to get my car washed today but I guess I should wait until after the rain.",
+    "teacherTip": "'오후부터 하루 종일'은 starting in the afternoon throughout the rest of the day를 덩어리로. 오후 늦게부터면 starting late in the afternoon.",
+    "sourceNote": "A와 B의 짧은 대화. 영어 문장은 영상 화면 자막으로 확인. 화면 자막에 빠진 today는 채널 고정 댓글(자막 오류 정정)에 따라 넣음. 이 영상은 자동 자막이 없어 표현별 영상 시간은 넣지 못함 (설명 시작 0:21, 3번 연속 듣기 7:52).",
+    "expressions": [
+      {
+        "en": "The forecast says ~",
+        "ko": "(일기예보에서) ~래",
+        "match": "(forecast says|according to)",
+        "note": "예보가 말하길 = ~래. 뉴스면 The news says ~. 설명란에 같이 소개된 according to ~(~에 따르면)로도 말할 수 있음.",
+        "examples": [
+          {
+            "en": "The forecast says it's going to snow tomorrow.",
+            "ko": "내일 눈 온대."
+          },
+          {
+            "en": "According to the forecast, it's going to be sunny this weekend.",
+            "ko": "일기예보에 따르면 이번 주말엔 맑대.",
+            "src": "teacher-based"
+          }
+        ]
+      },
+      {
+        "en": "starting ~ throughout ~",
+        "ko": "~부터 ...내내",
+        "match": "\\bthroughout\\b",
+        "note": "starting in the afternoon throughout the rest of the day = 오후부터 하루 종일. 오후 늦게부터면 starting late in the afternoon (고정 댓글).",
+        "examples": [
+          {
+            "en": "It's going to rain starting late in the afternoon throughout the rest of the day.",
+            "ko": "오후 늦게부터 하루 종일 비 온대.",
+            "src": "teacher"
+          },
+          {
+            "en": "The store will be closed starting Monday throughout the rest of the week.",
+            "ko": "그 가게는 월요일부터 이번 주 내내 문을 닫아."
+          }
+        ]
+      },
+      {
+        "en": "No wonder ~",
+        "ko": "어쩐지 ~하더라",
+        "match": "\\bno wonder\\b",
+        "note": "이유를 듣고 '아, 그래서 그랬구나' 할 때.",
+        "examples": [
+          {
+            "en": "You didn't sleep last night? No wonder you look tired.",
+            "ko": "어젯밤에 못 잤어? 어쩐지 피곤해 보이더라."
+          },
+          {
+            "en": "No wonder it's so quiet. Everyone went home early.",
+            "ko": "어쩐지 조용하더라. 다들 일찍 갔구나."
+          }
+        ]
+      },
+      {
+        "en": "I was going to ~",
+        "ko": "~하려고 했었는데",
+        "match": "\\bwas going to\\b",
+        "note": "하려던 계획이 있었지만 바뀌었을 때. 뒤에 but이 자주 따라옴.",
+        "examples": [
+          {
+            "en": "I was going to call you, but I fell asleep.",
+            "ko": "전화하려고 했는데 잠들어 버렸어."
+          },
+          {
+            "en": "I was going to go to the gym today, but I'm too tired.",
+            "ko": "오늘 헬스장 가려고 했는데 너무 피곤해."
+          }
+        ]
+      },
+      {
+        "en": "get my car washed",
+        "ko": "세차하다 (맡겨서)",
+        "match": "\\bget (my|your|the|his|her) \\w+ (washed|cut|fixed|done|cleaned)\\b",
+        "note": "get + 물건 + p.p. = 남에게 맡겨서 ~되게 하다. 세차장에 맡기면 get my car washed, 직접 닦으면 wash my car.",
+        "examples": [
+          {
+            "en": "I need to get my hair cut this weekend.",
+            "ko": "이번 주말에 머리 잘라야 돼."
+          },
+          {
+            "en": "Where did you get your phone fixed?",
+            "ko": "폰 어디서 고쳤어?"
+          }
+        ]
+      },
+      {
+        "en": "I guess I should ~",
+        "ko": "~해야겠다",
+        "match": "\\bI guess I should\\b",
+        "note": "상황을 보고 '그럼 ~해야겠네' 하고 혼잣말처럼 정할 때.",
+        "examples": [
+          {
+            "en": "It's getting late. I guess I should go home.",
+            "ko": "늦었네. 집에 가야겠다."
+          },
+          {
+            "en": "I guess I should start studying for the exam.",
+            "ko": "이제 시험공부 시작해야겠다."
+          }
+        ]
+      },
+      {
+        "en": "wait until after ~",
+        "ko": "~가 끝난 뒤까지 기다리다",
+        "match": "\\buntil after\\b",
+        "note": "until after = ~가 지나고 나서까지. wait until after the rain = 비 그치고 나서 하다.",
+        "examples": [
+          {
+            "en": "Let's wait until after lunch to talk about it.",
+            "ko": "그 얘기는 점심 먹고 나서 하자."
+          },
+          {
+            "en": "I'll wait until after the holidays to buy a new laptop.",
+            "ko": "새 노트북은 연휴 지나고 살래."
+          }
+        ]
+      }
+    ]
   }
 ]
