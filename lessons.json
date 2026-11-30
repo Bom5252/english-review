@@ -909,5 +909,161 @@
         ]
       }
     ]
+  },
+  {
+    "id": "007",
+    "title": "[ #007 ] 일상을 영어로 말하기 - \"뭘 먹을지 정하는게 너무 피곤해.\", \"너도 그래?\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "bN3-F2cOvu4",
+    "durationSec": 346,
+    "sentences": [
+      {
+        "ko": "A: 어쩔 때는 뭘 먹을지 정하는 게 너무 피곤해.",
+        "en": "Sometimes, it's so exhausting trying to decide what to eat."
+      },
+      {
+        "ko": "A: 너도 그래? (그렇게 느껴?)",
+        "en": "Do you feel like that, too?"
+      },
+      {
+        "ko": "B: 응, 뭔지 알아.",
+        "en": "Yeah, I know what you mean."
+      },
+      {
+        "ko": "B: 어쩔 때는 그냥 (나 대신) 정해져 있었으면 좋겠어.",
+        "en": "Sometimes, I wish it was just decided for me."
+      },
+      {
+        "ko": "B: 있잖아, 학교 급식처럼.",
+        "en": "You know, like a school cafeteria."
+      }
+    ],
+    "korean": "A: 어쩔 때는 뭘 먹을지 정하는 게 너무 피곤해. A: 너도 그래? (그렇게 느껴?) B: 응, 뭔지 알아. B: 어쩔 때는 그냥 (나 대신) 정해져 있었으면 좋겠어. B: 있잖아, 학교 급식처럼.",
+    "english": "Sometimes, it's so exhausting trying to decide what to eat. Do you feel like that, too? Yeah, I know what you mean. Sometimes, I wish it was just decided for me. You know, like a school cafeteria.",
+    "teacherTip": "Do you feel like that, too?(너도 그래?)와 I know what you mean(뭔지 알아)은 외워두면 대화에서 정말 자주 쓴다. I wish it was ~는 집중해서 외우자.",
+    "sourceNote": "A와 B의 대화. 영어 문장은 영상 4:46 화면 자막과 영어 자막으로 확인.",
+    "expressions": [
+      {
+        "en": "It's so exhausting ~ing",
+        "ko": "~하는 게 너무 지쳐 / 피곤해",
+        "t": 20,
+        "match": "\\bexhausting\\b",
+        "note": "exhausting 뒤에 ~ing를 붙여서 '~하는 게 너무 힘들다'.",
+        "examples": [
+          {
+            "en": "It's so exhausting commuting two hours every day.",
+            "ko": "매일 두 시간씩 출퇴근하는 거 너무 지쳐."
+          },
+          {
+            "en": "Taking care of a puppy is exhausting but fun.",
+            "ko": "강아지 돌보는 거 힘들지만 재밌어."
+          }
+        ]
+      },
+      {
+        "en": "decide what to eat",
+        "ko": "뭘 먹을지 정하다",
+        "t": 36,
+        "match": "\\bwhat to (eat|wear|do|say|buy|order)\\b",
+        "note": "what to eat = what I'm going to eat을 한 번 더 줄인 형태(설명란). what to wear, what to say처럼 바꿔 쓰기 좋음.",
+        "examples": [
+          {
+            "en": "I can't decide what to wear today.",
+            "ko": "오늘 뭐 입을지 못 정하겠어."
+          },
+          {
+            "en": "I didn't know what to say, so I just smiled.",
+            "ko": "뭐라고 해야 할지 몰라서 그냥 웃었어."
+          }
+        ]
+      },
+      {
+        "en": "Do you feel like that, too?",
+        "ko": "너도 그래? (그렇게 느껴?)",
+        "t": 67,
+        "match": "\\bfeel like that\\b",
+        "note": "내 생각이나 느낌을 먼저 말하고 나서 붙이는 말. 외워두면 정말 유용함(1:18).",
+        "examples": [
+          {
+            "en": "Mondays are always so long. Do you feel like that, too?",
+            "ko": "월요일은 늘 너무 길어. 너도 그래?"
+          },
+          {
+            "en": "I sometimes feel like that, too.",
+            "ko": "나도 가끔 그래."
+          }
+        ]
+      },
+      {
+        "en": "I know what you mean",
+        "ko": "뭔지 알아 / 무슨 말인지 알아",
+        "t": 95,
+        "match": "\\bknow what (you|I) mean\\b",
+        "note": "what you mean = 네가 하려는 말. 공감할 때 아주 많이 씀.",
+        "examples": [
+          {
+            "en": "I know what you mean. I get nervous before interviews, too.",
+            "ko": "무슨 말인지 알아. 나도 면접 전엔 긴장돼."
+          },
+          {
+            "en": "Do you know what I mean?",
+            "ko": "내 말 무슨 뜻인지 알지?"
+          }
+        ]
+      },
+      {
+        "en": "I wish it was ~",
+        "ko": "~였으면 좋겠다",
+        "t": 133,
+        "match": "\\bI wish it (was|were)\\b",
+        "note": "실제로는 아니라는 걸 알지만 '이랬으면 좋겠다'고 할 때. 뒤에 형용사, 명사, p.p.(decided 등)가 올 수 있음.",
+        "examples": [
+          {
+            "en": "I wish it was a little bigger.",
+            "ko": "좀 더 컸으면 좋겠다.",
+            "src": "teacher"
+          },
+          {
+            "en": "I wish it was sunny outside.",
+            "ko": "밖이 맑았으면 좋겠다.",
+            "src": "teacher"
+          }
+        ]
+      },
+      {
+        "en": "~ for me",
+        "ko": "나 대신 ~",
+        "t": 202,
+        "match": "\\bfor me\\b",
+        "note": "여기서 for me는 '나를 위해'보다 '내가 하기 전에, 나 대신'이라는 느낌(3:27).",
+        "examples": [
+          {
+            "en": "Can you order for me? I can't read the menu.",
+            "ko": "나 대신 주문해 줄래? 메뉴를 못 읽겠어."
+          },
+          {
+            "en": "My sister booked the hotel for me.",
+            "ko": "언니가 나 대신 호텔을 예약해 줬어."
+          }
+        ]
+      },
+      {
+        "en": "You know, like ~",
+        "ko": "있잖아, ~처럼 / ~ 같은 거",
+        "t": 243,
+        "match": "\\b(you know|like a)\\b",
+        "note": "말을 덧붙여 예를 들 때. you know는 '있잖아'.",
+        "examples": [
+          {
+            "en": "I want a quiet weekend. You know, like a camping trip.",
+            "ko": "조용한 주말을 보내고 싶어. 있잖아, 캠핑 같은 거."
+          },
+          {
+            "en": "I need a break, like a short trip somewhere.",
+            "ko": "좀 쉬고 싶어. 어디 짧게 여행 같은 거."
+          }
+        ]
+      }
+    ]
   }
 ]
