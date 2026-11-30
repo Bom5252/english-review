@@ -1213,5 +1213,144 @@
         ]
       }
     ]
+  },
+  {
+    "id": "009",
+    "title": "[ #009 ] 일상을 영어로 말하기 - 살게 많다 / 30만원어치를 샀다",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "YgaM-aeiRjk",
+    "durationSec": 651,
+    "sentences": [
+      {
+        "ko": "오늘 장 보러 갔었어요.",
+        "en": "I went grocery shopping today."
+      },
+      {
+        "ko": "너무 오랜만이어서 살 게 진짜 많았어요.",
+        "en": "It was long overdue, so I had so many things to buy."
+      },
+      {
+        "ko": "거의 30만 원어치 장을 본 것 같아요.",
+        "en": "I think I bought almost three hundred thousand won worth of groceries."
+      },
+      {
+        "ko": "시간도 오래 걸렸어요.",
+        "en": "It took long (a lot of time), too."
+      },
+      {
+        "ko": "보통은 1시간도 안 걸리는데 거의 2시간 걸렸어요.",
+        "en": "Normally, it takes less than an hour but it took almost two hours."
+      }
+    ],
+    "korean": "오늘 장 보러 갔었어요. 너무 오랜만이어서 살 게 진짜 많았어요. 거의 30만 원어치 장을 본 것 같아요. 시간도 오래 걸렸어요. 보통은 1시간도 안 걸리는데 거의 2시간 걸렸어요.",
+    "english": "I went grocery shopping today. It was long overdue, so I had so many things to buy. I think I bought almost three hundred thousand won worth of groceries. It took long (a lot of time), too. Normally, it takes less than an hour but it took almost two hours.",
+    "teacherTip": "go grocery shopping은 하나의 동사처럼 기억하자. '~할 게 많다'는 have so many things to ~, '1시간도 안 걸린다'는 it takes less than an hour.",
+    "sourceNote": "영어 문장은 영상 9:39 화면 자막과 채널 고정 댓글의 영어 스크립트로 확인(화면의 grocercies 오타는 groceries로). 표현 시간은 한국어 자동 자막 기준.",
+    "expressions": [
+      {
+        "en": "go grocery shopping",
+        "ko": "장 보러 가다",
+        "t": 10,
+        "match": "\\b(go|went|going|goes) grocery shopping\\b",
+        "note": "go shopping(쇼핑하러 가다)에 grocery(식료품)를 넣어 '장 보러 가다'. 하나의 동사처럼 통째로 기억하기.",
+        "examples": [
+          {
+            "en": "I usually go grocery shopping on Saturday mornings.",
+            "ko": "보통 토요일 아침에 장 보러 가."
+          },
+          {
+            "en": "We need to go grocery shopping. The fridge is empty.",
+            "ko": "장 보러 가야 돼. 냉장고가 텅 비었어."
+          }
+        ]
+      },
+      {
+        "en": "It was long overdue",
+        "ko": "(해야 했는데) 너무 오랜만이었어 / 한참 밀려 있었어",
+        "t": 78,
+        "match": "\\boverdue\\b",
+        "note": "overdue = 제때 안 하고 늦어진. long을 붙이면 '한참 늦어진'. 그리웠던 걸 오랜만에 하는 게 아니라, 해야 할 일이 많이 밀렸다는 느낌.",
+        "examples": [
+          {
+            "en": "This haircut was long overdue.",
+            "ko": "머리 자를 때가 한참 지났었어."
+          },
+          {
+            "en": "My library book is overdue. I need to return it today.",
+            "ko": "도서관 책 반납 기한이 지났어. 오늘 반납해야 돼."
+          }
+        ]
+      },
+      {
+        "en": "have so many things to buy",
+        "ko": "살 게 진짜 많다",
+        "t": 153,
+        "match": "\\b(have|had|has) (so many|a lot of|many) things to\\b",
+        "note": "'~할 게 많다'는 영어로 '해야 할 것들을 많이 가지고 있다'로 말함. have a lot of things to ~도 같은 뜻.",
+        "examples": [
+          {
+            "en": "I have so many things to do today.",
+            "ko": "오늘 할 게 진짜 많아."
+          },
+          {
+            "en": "We had a lot of things to talk about.",
+            "ko": "우리 얘기할 게 많았어."
+          }
+        ]
+      },
+      {
+        "en": "three hundred thousand won worth of ~",
+        "ko": "30만 원어치의 ~",
+        "t": 282,
+        "match": "\\bworth of\\b",
+        "note": "영어엔 '만' 단위가 없어서 30만 = 300 thousand(삼백 천). [금액] worth of [무엇] = [금액]어치의 [무엇].",
+        "examples": [
+          {
+            "en": "I bought three hundred thousand won worth of apples.",
+            "ko": "사과를 30만 원어치 샀어.",
+            "src": "teacher-based"
+          },
+          {
+            "en": "She ordered fifty dollars worth of pizza for the party.",
+            "ko": "걔가 파티용으로 피자를 50달러어치 주문했어."
+          }
+        ]
+      },
+      {
+        "en": "It took long, too",
+        "ko": "시간도 오래 걸렸어",
+        "t": 430,
+        "match": "\\b(took|takes|take) (long|a lot of time)\\b",
+        "note": "It took a lot of time이라고도 함. 앞에서 돈 얘기를 했으니 '시간도'라는 의미로 too를 붙임.",
+        "examples": [
+          {
+            "en": "The line was really long, so it took a lot of time.",
+            "ko": "줄이 엄청 길어서 시간이 오래 걸렸어.",
+            "src": "teacher-based"
+          },
+          {
+            "en": "Did it take long to get here?",
+            "ko": "여기 오는 데 오래 걸렸어?"
+          }
+        ]
+      },
+      {
+        "en": "it takes less than an hour",
+        "ko": "1시간도 안 걸려",
+        "t": 461,
+        "match": "\\bless than\\b",
+        "note": "'1시간도 안 걸린다'를 '1시간보다 덜 걸린다'로 말함. 선생님이 추천하는 방식.",
+        "examples": [
+          {
+            "en": "It takes less than ten minutes to get to the station.",
+            "ko": "역까지 10분도 안 걸려."
+          },
+          {
+            "en": "The whole trip cost less than a hundred dollars.",
+            "ko": "여행 전체에 100달러도 안 들었어."
+          }
+        ]
+      }
+    ]
   }
 ]
