@@ -117,6 +117,7 @@ const chains={};
 const write=(path,body)=>{if(!db)return;chains[path]=(chains[path]||Promise.resolve()).then(()=>db.doc(path).set(body)).catch(e=>{status="저장 실패: "+(e&&e.code||"오류")})};
 
 function sentencesOf(l){return Array.isArray(l.sentences)&&l.sentences.length?l.sentences:[{ko:l.korean,en:l.english}]}
+function cleanTitle(l){return String(l.title||"").replace(/^\s*\[\s*#?\s*\d+\s*\]\s*/,"")||"레슨 "+l.id}
 function fullEn(l){return sentencesOf(l).map(x=>x.en).join(" ")}
 function fullKo(l){return sentencesOf(l).map(x=>x.ko).join(" ")}
 function exprIn(l,en){return (l.expressions||[]).filter(e=>{try{return new RegExp(e.match||e.en,"i").test(en)}catch(x){return false}}).map(e=>e.en)}
@@ -137,12 +138,12 @@ return `<div class="grid2"><div class="deck"><div class="card"><div class="rings
 <p style="margin-top:14px">영상에 나온 문장을 한국어 뜻만 보고 영어로 떠올려 말해보세요. 맞힐수록 다음 복습이 1일, 3일, 7일, 14일 뒤로 밀려요.</p>
 <div class="btns"><a class="btn pri" href="#drill">인출 연습 시작</a><a class="btn" href="#speak">표현 써서 말해보기</a></div></div></div>
 <div><h2 style="margin-top:0">최근 3주 연습</h2><div class="days">${days.join("")}</div><p class="small mute" style="margin-top:8px">진한 칸은 5번 이상 연습한 날이에요.</p>
-<h2>레슨</h2><div class="list">${lessons.map(l=>`<a class="card row" style="text-decoration:none;color:inherit;padding:16px" href="#lesson-${esc(l.id)}"><div style="flex:1"><b>${esc(l.title)}</b><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></div><span class="small mute">익힘 ${Math.round(mastery(l)*100)}%</span></a>`).join("")||`<div class="empty">아직 레슨이 없어요.</div>`}</div></div></div>${status?`<p class="small mute">${esc(status)}</p>`:""}`}
+<h2>레슨</h2><div class="list">${lessons.map(l=>`<a class="card row" style="text-decoration:none;color:inherit;padding:16px" href="#lesson-${esc(l.id)}"><div style="flex:1"><span class="tag">#${esc(l.id)}</span> <b>${esc(cleanTitle(l))}</b><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></div><span class="small mute">익힘 ${Math.round(mastery(l)*100)}%</span></a>`).join("")||`<div class="empty">아직 레슨이 없어요.</div>`}</div></div></div>${status?`<p class="small mute">${esc(status)}</p>`:""}`}
 
 function vDrill(){if(!drill||drill.done){const q=shuffle(dueCards());drill={q,i:0,phase:"ask",said:"",fb:null,done:false};if(!q.length)drill.done=true}
 if(drill.done)return `<h1>오늘 복습 끝!</h1><p class="mute">복습할 카드가 없어요. 내일 다시 오거나, 배운 표현으로 말해보기를 해보세요.</p><div class="btns" style="justify-content:flex-start"><a class="btn say" href="#speak">말해보기 하러 가기</a><button data-act="drill-all">전체 문장 한 번 더 돌리기</button></div>`;
 const c=drill.q[drill.i];
-return `<p class="mute small">${drill.i+1} / ${drill.q.length} · ${esc(c.l.title)}</p><div class="deck" style="max-width:760px"><div class="card"><div class="rings"><i></i><i></i><i></i></div>
+return `<p class="mute small">${drill.i+1} / ${drill.q.length} · #${esc(c.l.id)} ${esc(cleanTitle(c.l))}</p><div class="deck" style="max-width:760px"><div class="card"><div class="rings"><i></i><i></i><i></i></div>
 <span class="tag">영상 속 문장을 영어로 말해보세요</span><div class="ko">${esc(c.ko)}</div>
 <textarea id="said" placeholder="말하기 버튼을 누르거나 직접 입력하세요" aria-label="내 답">${esc(drill.said)}</textarea><div id="partial" class="mute small"></div>
 ${drill.phase==="ask"?`<div class="btns">${micBtn("said")}<button data-act="hint">힌트</button><button class="pri" data-act="reveal">정답 보기</button></div><p id="hint" class="mute small" hidden>힌트: <span class="en">${esc(c.hint)}</span></p>`:
@@ -175,11 +176,11 @@ Learner said: """${said}"""
 Reply ONLY with JSON: {"verdict": one short Korean sentence judging naturalness, "better": one natural spoken English version keeping their meaning (use the target expressions where natural), "fixes": up to 3 items {"from": exact learner words, "to": better words, "why": short Korean reason}, "tip": one short Korean tip}. If it was already natural, fixes can be empty.`;
 const v=await sample.json(prompt,{modelTier:"quick"});return {verdict:String(v?.verdict||""),better:String(v?.better||""),fixes:Array.isArray(v?.fixes)?v.fixes.slice(0,3).map(x=>({from:String(x?.from||""),to:String(x?.to||""),why:String(x?.why||"")})):[],tip:String(v?.tip||"")}}
 
-function vLessons(){return `<h1>레슨</h1><p class="mute">라이브아카데미 영상에서 정리한 문장과 표현이에요.</p><div class="list" style="margin-top:18px">${lessons.map(l=>`<a class="card" style="text-decoration:none;color:inherit" href="#lesson-${esc(l.id)}"><span class="tag">#${esc(l.id)}</span><div class="ko" style="font-size:20px;margin:8px 0">${esc(fullKo(l))}</div><p class="en mute">${esc(fullEn(l))}</p><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></a>`).join("")}
+function vLessons(){return `<h1>레슨</h1><p class="mute">라이브아카데미 영상에서 정리한 문장과 표현이에요.</p><div class="list" style="margin-top:18px">${lessons.map(l=>`<a class="card" style="text-decoration:none;color:inherit" href="#lesson-${esc(l.id)}"><div class="row" style="align-items:center;gap:10px"><span class="tag">#${esc(l.id)}</span><b style="font-size:19px;letter-spacing:-.02em">${esc(cleanTitle(l))}</b><span class="small mute" style="margin-left:auto">익힘 ${Math.round(mastery(l)*100)}%</span></div><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></a>`).join("")}
 <div class="empty"><b>새 레슨 추가</b><p class="mute small" style="margin:6px 0 0">채팅에서 Claude에게 유튜브 링크를 보내면 정리해서 lessons.json에 넣어줘요.</p></div></div>`}
 
 function vLesson(id){const l=lessons.find(x=>x.id===id);if(!l)return `<p>레슨을 찾을 수 없어요. <a href="#lessons">레슨 목록</a></p>`;
-return `<p><a href="#lessons" class="small">← 레슨 목록</a></p><h1>${esc(l.title)}</h1><p class="mute small">${esc(l.channel||"")}</p><div class="player"><div id="yt" data-vid="${esc(l.youtubeId)}"></div></div><p class="small mute">표현 옆의 시간을 누르면 영상이 그 부분부터 재생돼요.</p>
+return `<p><a href="#lessons" class="small">← 레슨 목록</a></p><span class="tag">#${esc(l.id)}</span><h1 style="margin-top:8px">${esc(cleanTitle(l))}</h1><p class="mute small">${esc(l.channel||"")}</p><div class="player"><div id="yt" data-vid="${esc(l.youtubeId)}"></div></div><p class="small mute">표현 옆의 시간을 누르면 영상이 그 부분부터 재생돼요.</p>
 <div class="grid2" style="margin-top:18px"><div class="deck"><div class="card"><div class="rings"><i></i><i></i><i></i></div><span class="tag">오늘의 문장</span><div class="ko">${esc(fullKo(l))}</div>
 <details><summary>영어 문장 보기</summary><p class="answer en" style="margin-top:8px">${esc(fullEn(l))}</p></details>
 <div class="btns">${speakBtn(fullEn(l))}<button data-act="seek" data-t="0">▶ 처음부터 재생</button></div></div></div>
