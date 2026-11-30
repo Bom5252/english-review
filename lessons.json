@@ -1794,5 +1794,164 @@
         ]
       }
     ]
+  },
+  {
+    "id": "013",
+    "title": "[ #013 ] 일상을 영어로 말하기 - 아침식사",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "3EFG79LJDLM",
+    "durationSec": 493,
+    "sentences": [
+      {
+        "ko": "A: 아침 먹어요?",
+        "en": "Do you eat breakfast?"
+      },
+      {
+        "ko": "B: 아니요, 딱히 그렇진 않아요.",
+        "en": "No, not really."
+      },
+      {
+        "ko": "B: 예전에 부모님이랑 살았을 때는 먹었어요.",
+        "en": "I used to when I was living with my parents."
+      },
+      {
+        "ko": "B: 근데 지금은 출근길에 그래놀라 바랑 커피 한 잔은 먹을 때도 있는데, 집에 앉아서 제대로 된 아침 식사를 하진 않아요. 물어보시는 게 그거라면요.",
+        "en": "But now, I might have a granola bar and a cup of coffee on my way to work but I don't really sit at home and have a proper breakfast meal, if that's what you're asking."
+      }
+    ],
+    "korean": "A: 아침 먹어요? B: 아니요, 딱히 그렇진 않아요. B: 예전에 부모님이랑 살았을 때는 먹었어요. B: 근데 지금은 출근길에 그래놀라 바랑 커피 한 잔은 먹을 때도 있는데, 집에 앉아서 제대로 된 아침 식사를 하진 않아요. 물어보시는 게 그거라면요.",
+    "english": "Do you eat breakfast? No, not really. I used to when I was living with my parents. But now, I might have a granola bar and a cup of coffee on my way to work but I don't really sit at home and have a proper breakfast meal, if that's what you're asking.",
+    "teacherTip": "No, not really처럼 부드럽게 대답하고, used to로 예전 얘기, might have로 '가끔 ~할 때도 있다'를 덧붙이면 자연스러운 대답이 된다.",
+    "sourceNote": "A와 B의 대화. 영어 문장은 영상 설명란의 영문 스크립트로 확인. 설명란 한국어에 없는 1번 질문과 4번 끝(if that's what you're asking)은 영어에 맞춰 한국어를 보탬. 브라우저 창이 숨겨져 있어 표현별 영상 시간은 넣지 못함 (설명 시작 0:32, 3번 연속 듣기 7:00).",
+    "expressions": [
+      {
+        "en": "Do you eat breakfast?",
+        "ko": "아침 먹어요? (평소에)",
+        "match": "\\bdo you (eat|have|usually)\\b",
+        "note": "현재형으로 물으면 평소 습관을 묻는 것. eat 대신 have도 많이 씀.",
+        "examples": [
+          {
+            "en": "Do you have breakfast every day?",
+            "ko": "매일 아침 먹어?"
+          },
+          {
+            "en": "Do you usually eat lunch at your desk?",
+            "ko": "점심은 보통 자리에서 먹어?"
+          }
+        ]
+      },
+      {
+        "en": "No, not really.",
+        "ko": "아니, 딱히 / 별로",
+        "match": "\\bnot really\\b",
+        "note": "딱 잘라 No라고 하기보다 부드럽게 '딱히 그렇진 않아'.",
+        "examples": [
+          {
+            "en": "Are you hungry? — Not really. I just ate.",
+            "ko": "배고파? — 아니 별로. 방금 먹었어."
+          },
+          {
+            "en": "I'm not really into sports.",
+            "ko": "난 스포츠엔 별 관심 없어."
+          }
+        ]
+      },
+      {
+        "en": "I used to (when ~)",
+        "ko": "예전엔 그랬어",
+        "match": "\\bused to\\b",
+        "note": "used to = 예전엔 ~했다(지금은 아님). 앞에서 말한 동사는 생략 가능: I used to (eat breakfast).",
+        "examples": [
+          {
+            "en": "I used to live in Busan.",
+            "ko": "예전에 부산 살았어."
+          },
+          {
+            "en": "Do you still play the guitar? — I used to.",
+            "ko": "아직 기타 쳐? — 예전엔 쳤지."
+          }
+        ]
+      },
+      {
+        "en": "when I was living with my parents",
+        "ko": "부모님이랑 살았을 때",
+        "match": "\\bwhen I was \\w+ing\\b",
+        "note": "when I was ~ing = ~하던 시절에, ~하고 있었을 때.",
+        "examples": [
+          {
+            "en": "When I was living in Seoul, I took the subway every day.",
+            "ko": "서울 살 때는 매일 지하철을 탔어."
+          },
+          {
+            "en": "I met him when I was working at a café.",
+            "ko": "카페에서 일할 때 그 사람을 만났어."
+          }
+        ]
+      },
+      {
+        "en": "I might have ~",
+        "ko": "~를 먹을 때도 있어",
+        "match": "\\bmight have\\b",
+        "note": "have = 먹다/마시다. might는 '그럴 수도 있다'라서 늘 그런 건 아니고 가끔 그렇다는 느낌.",
+        "examples": [
+          {
+            "en": "I might have a sandwich for lunch.",
+            "ko": "점심으로 샌드위치 먹을 수도 있어."
+          },
+          {
+            "en": "On weekends, I might have a glass of wine.",
+            "ko": "주말엔 와인 한 잔 할 때도 있어."
+          }
+        ]
+      },
+      {
+        "en": "on my way to work",
+        "ko": "출근길에",
+        "match": "\\bon (my|your|his|her|our|the) way\\b",
+        "note": "#002의 on our way back(돌아오는 길에)과 같은 패턴. to work = 일하러 가는.",
+        "examples": [
+          {
+            "en": "I listen to podcasts on my way to work.",
+            "ko": "출근길에 팟캐스트 들어."
+          },
+          {
+            "en": "I usually grab a coffee on my way to school.",
+            "ko": "학교 가는 길에 보통 커피 사."
+          }
+        ]
+      },
+      {
+        "en": "a proper breakfast meal",
+        "ko": "제대로 된 아침 식사",
+        "match": "\\bproper\\b",
+        "note": "proper = 제대로 된, 격식 갖춘. 대충 때우는 것과 반대.",
+        "examples": [
+          {
+            "en": "I haven't had a proper meal all day.",
+            "ko": "하루 종일 제대로 된 밥을 못 먹었어."
+          },
+          {
+            "en": "You need a proper winter coat in Canada.",
+            "ko": "캐나다에선 제대로 된 겨울 코트가 필요해."
+          }
+        ]
+      },
+      {
+        "en": "if that's what you're asking",
+        "ko": "물어보는 게 그거라면",
+        "match": "\\bif that's what you\\b",
+        "note": "상대 질문의 뜻을 확인하듯 덧붙이는 말. what you mean, what you're worried about처럼 바꿔 씀.",
+        "examples": [
+          {
+            "en": "I'm not angry, if that's what you're worried about.",
+            "ko": "화 안 났어, 그게 걱정이라면."
+          },
+          {
+            "en": "Yes, I can drive, if that's what you mean.",
+            "ko": "응, 운전할 줄 알아, 그 말이라면."
+          }
+        ]
+      }
+    ]
   }
 ]
