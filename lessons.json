@@ -425,5 +425,175 @@
         ]
       }
     ]
+  },
+  {
+    "id": "004",
+    "title": "[ #004 ] 일상을 영어로 말하기 - 겨우 ~했다, ~할 줄은 정말 몰랐다",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "0QNXm0-WSok",
+    "durationSec": 456,
+    "sentences": [
+      {
+        "ko": "어제 스타벅스에 갔었어요, 밤 꽤 늦게, 9시쯤에요. 근데 사람이 엄청 많았어요!",
+        "en": "I went to Starbucks yesterday, quite late at night, around 9 o'clock and there were so many people!"
+      },
+      {
+        "ko": "저 앉을 자리 하나 겨우 찾았어요.",
+        "en": "I barely found a seat for myself."
+      },
+      {
+        "ko": "꽤 놀라웠어요.",
+        "en": "It was quite surprising."
+      },
+      {
+        "ko": "일요일 밤 시간에 그렇게 사람이 많을 줄은 정말 몰랐어요.",
+        "en": "I really didn't expect it to be so crowded on a Sunday night."
+      }
+    ],
+    "korean": "어제 스타벅스에 갔었어요, 밤 꽤 늦게, 9시쯤에요. 근데 사람이 엄청 많았어요! 저 앉을 자리 하나 겨우 찾았어요. 꽤 놀라웠어요. 일요일 밤 시간에 그렇게 사람이 많을 줄은 정말 몰랐어요.",
+    "english": "I went to Starbucks yesterday, quite late at night, around 9 o'clock and there were so many people! I barely found a seat for myself. It was quite surprising. I really didn't expect it to be so crowded on a Sunday night.",
+    "teacherTip": "quite late at night처럼 자주 쓰는 말은 소리까지 한 덩어리로 이어서 연습하자. 예상 못 한 일은 '~할 줄 몰랐다' = I didn't expect it to be ~.",
+    "sourceNote": "영어 문장은 영상 화면 자막과 영어 자막으로 확인. 영어 첫 문장은 한국어 두 문장(갔었어요 + 사람이 많았어요)에 해당.",
+    "expressions": [
+      {
+        "en": "quite late at night",
+        "ko": "밤 꽤 늦게",
+        "t": 44,
+        "match": "late at night",
+        "note": "quite = 꽤. 소리는 '콰잇-레이렛-나잇'처럼 이어서 한 덩어리로.",
+        "examples": [
+          {
+            "en": "I don't like walking alone late at night.",
+            "ko": "밤늦게 혼자 걷는 거 안 좋아해."
+          },
+          {
+            "en": "He called me quite late at night to say sorry.",
+            "ko": "걔가 꽤 늦은 밤에 사과하려고 전화했어."
+          }
+        ]
+      },
+      {
+        "en": "there were so many people",
+        "ko": "사람이 엄청 많았어",
+        "t": 94,
+        "match": "\\bthere('s| is| are| was| were) so (many|much)\\b",
+        "note": "there is / there are로 '~가 있다'. 셀 수 있는 것은 many, 셀 수 없는 것은 much.",
+        "examples": [
+          {
+            "en": "There were so many cars on the road this morning.",
+            "ko": "오늘 아침에 길에 차가 엄청 많았어."
+          },
+          {
+            "en": "There was so much snow that the school was closed.",
+            "ko": "눈이 너무 많이 와서 학교가 쉬었어.",
+            "src": "teacher-based"
+          }
+        ]
+      },
+      {
+        "en": "barely ~",
+        "ko": "겨우 / 간신히 ~하다",
+        "t": 105,
+        "match": "\\bbarely\\b",
+        "note": "못 할 뻔했지만 간신히 했다는 뜻. 이미 부정의 느낌이 있어서 not과 같이 쓰지 않음.",
+        "examples": [
+          {
+            "en": "There was so much food. We barely finished it.",
+            "ko": "음식이 너무 많아서 겨우 다 먹었어.",
+            "src": "teacher"
+          },
+          {
+            "en": "I barely made it to the meeting on time.",
+            "ko": "회의에 겨우 시간 맞춰 갔어."
+          }
+        ]
+      },
+      {
+        "en": "a seat for myself",
+        "ko": "내가 앉을 자리",
+        "t": 116,
+        "match": "\\bfor myself\\b",
+        "note": "for myself = 나를 위한, 내가 쓸.",
+        "examples": [
+          {
+            "en": "I bought a new jacket for myself.",
+            "ko": "나를 위해 새 재킷을 하나 샀어."
+          },
+          {
+            "en": "I made a cup of coffee for myself.",
+            "ko": "내가 마실 커피 한 잔 탔어."
+          }
+        ]
+      },
+      {
+        "en": "It was quite surprising.",
+        "ko": "꽤 놀라웠어",
+        "t": 187,
+        "match": "\\bsurpris(ing|ed)\\b",
+        "note": "상황이 놀라웠으면 surprising, 내가 놀랐으면 I was surprised.",
+        "examples": [
+          {
+            "en": "The ending of the movie was quite surprising.",
+            "ko": "영화 결말이 꽤 놀라웠어."
+          },
+          {
+            "en": "I was surprised that she remembered my birthday.",
+            "ko": "걔가 내 생일을 기억해서 놀랐어."
+          }
+        ]
+      },
+      {
+        "en": "I didn't expect it to be ~",
+        "ko": "~할 줄은 몰랐어",
+        "t": 194,
+        "match": "\\b(didn't|did not) expect\\b",
+        "note": "expect A to B = A가 B할 거라고 예상하다. '~할 줄 몰랐다'를 didn't know로 하기 쉽지만, 예상 못 했다는 뜻이면 didn't expect.",
+        "examples": [
+          {
+            "en": "I didn't expect it to be this cold today.",
+            "ko": "오늘 이렇게 추울 줄 몰랐어."
+          },
+          {
+            "en": "I didn't expect the test to be so easy.",
+            "ko": "시험이 그렇게 쉬울 줄 몰랐어."
+          }
+        ]
+      },
+      {
+        "en": "crowded",
+        "ko": "(사람이 많아서) 붐비는",
+        "t": 260,
+        "match": "\\bcrowded\\b",
+        "note": "there were so many people을 한 단어로 하면 crowded.",
+        "examples": [
+          {
+            "en": "The subway is always crowded in the morning.",
+            "ko": "아침엔 지하철이 늘 붐벼."
+          },
+          {
+            "en": "Let's go early before it gets crowded.",
+            "ko": "붐비기 전에 일찍 가자."
+          }
+        ]
+      },
+      {
+        "en": "on a Sunday night",
+        "ko": "일요일 밤에",
+        "t": 281,
+        "match": "\\bon (a )?(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+        "note": "요일 앞에는 on. a Sunday는 '(평범한) 일요일'이라는 느낌.",
+        "examples": [
+          {
+            "en": "What do you usually do on a Friday night?",
+            "ko": "금요일 밤엔 보통 뭐 해?",
+            "src": "teacher-based"
+          },
+          {
+            "en": "The store is closed on Sundays.",
+            "ko": "그 가게는 일요일마다 닫아."
+          }
+        ]
+      }
+    ]
   }
 ]
