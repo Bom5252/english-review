@@ -90,6 +90,9 @@ details[open] summary{color:var(--ink)}
 .ts{background:none;border:0;min-height:44px;padding:0 4px;cursor:pointer}
 .ts:hover{background:none;text-decoration:underline}
 .ts.now{color:var(--coral)}
+.star{min-height:32px;min-width:32px;padding:0 6px;border:0;background:none;font-size:20px;line-height:1;color:var(--mute);cursor:pointer}
+.star:hover{background:none;color:var(--blue)}
+.star.on{color:#e8a317}
 .ex{list-style:none;margin:10px 0 0;padding:0 0 0 12px;border-left:2px solid var(--line);display:grid;gap:8px}
 .ex .en{font-weight:500}
 .src{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:6px;background:var(--blueSoft);color:var(--blue);vertical-align:2px}
@@ -102,7 +105,7 @@ details[open] summary{color:var(--ink)}
 <body>
 <header class="top"><nav id="nav">
 <a class="brand" href="#home">라이브 아카데미 복습</a>
-<a href="#home" data-v="home">오늘</a><a href="#lessons" data-v="lessons">레슨</a><a href="#drill" data-v="drill">인출 연습</a><a href="#speak" data-v="speak">말해보기</a><a href="#log" data-v="log">기록</a>
+<a href="#home" data-v="home">오늘</a><a href="#lessons" data-v="lessons">레슨</a><a href="#drill" data-v="drill">인출 연습</a><a href="#speak" data-v="speak">말해보기</a><a href="#bookmarks" data-v="bookmarks">북마크</a><a href="#log" data-v="log">기록</a>
 </nav></header>
 <main id="main"></main>
 <script>
@@ -118,6 +121,7 @@ const ymd=d=>{const x=new Date(d);return x.getFullYear()+"-"+String(x.getMonth()
 const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
+let bm=LS.get("bookmarks",[]);
 let lessons=SEED, srs=LS.get("srs",{cards:{}}), logs=LS.get("logs",{}), db=null, tts=null, dict=null, sample=null, status=""; // db/sample stay null on GitHub Pages
 let drill=null, speak=null, micTarget=null, micOn=false;
 const chains={};
@@ -186,13 +190,18 @@ const v=await sample.json(prompt,{modelTier:"quick"});return {verdict:String(v?.
 function vLessons(){return `<h1>레슨</h1><p class="mute">라이브아카데미 영상에서 정리한 문장과 표현이에요.</p><div class="list" style="margin-top:18px">${lessons.map(l=>`<a class="card" style="text-decoration:none;color:inherit" href="#lesson-${esc(l.id)}"><div class="row" style="align-items:center;gap:10px"><span class="tag">#${esc(l.id)}</span><b style="font-size:19px;letter-spacing:-.02em">${esc(cleanTitle(l))}</b><span class="small mute" style="margin-left:auto">익힘 ${Math.round(mastery(l)*100)}%</span></div><p style="margin:12px 0 0;font-size:16px;line-height:1.6">${esc(fullKo(l))}</p><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></a>`).join("")}
 <div class="empty"><b>새 레슨 추가</b><p class="mute small" style="margin:6px 0 0">채팅에서 Claude에게 유튜브 링크를 보내면 정리해서 lessons.json에 넣어줘요.</p></div></div>`}
 
+function exHtml(e){return (e.examples||[]).length?`<ul class="ex">${e.examples.map(x=>`<li><div class="en">${x.src==="teacher"?`<span class="src">영상</span> `:x.src==="teacher-based"?`<span class="src">영상 응용</span> `:""}${esc(x.en)}${tts?` <button class="say-sm" data-act="tts" data-text="${esc(x.en)}" aria-label="듣기">🔊</button>`:""}</div><div class="small mute">${esc(x.ko)}</div></li>`).join("")}</ul>`:""}
+const bmKey=(l,e)=>l.id+"|"+e.en;
+function starBtn(l,e){const k=bmKey(l,e),on=bm.includes(k);return `<button class="star${on?" on":""}" data-act="bm" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?"북마크 해제":"북마크"}" title="${on?"북마크 해제":"북마크에 저장"}">${on?"★":"☆"}</button>`}
+function vBookmarks(){const items=bm.map(k=>{const i=k.indexOf("|");const l=lessons.find(x=>x.id===k.slice(0,i));const e=l&&(l.expressions||[]).find(x=>x.en===k.slice(i+1));return l&&e?{l,e}:null}).filter(Boolean);
+return `<h1>북마크</h1><p class="mute">입에 잘 안 붙는 표현을 모아 두는 곳이에요. 레슨 화면의 핵심 표현 옆 ☆를 누르면 여기에 저장돼요.</p>${items.length?`<p class="small mute" style="margin-top:6px">${items.length}개 표현</p>`:""}<div class="list" style="margin-top:14px">${items.map(({l,e})=>`<div class="card"><div class="row" style="gap:8px;align-items:center"><span class="tag">#${esc(l.id)}</span><b class="en" style="font-size:19px">${esc(e.en)}</b>${starBtn(l,e)}<a class="small" style="margin-left:auto" href="#lesson-${esc(l.id)}">레슨 보기${e.t!=null?` · ▶ ${mmss(+e.t||0)}`:""}</a></div><div style="margin-top:6px">${esc(e.ko)}</div><div class="small mute">${esc(e.note)}</div>${exHtml(e)}</div>`).join("")||`<div class="empty"><b>아직 북마크한 표현이 없어요</b><p class="small" style="margin:6px 0 0">레슨에 들어가서 핵심 표현 옆 ☆를 눌러 보세요.</p></div>`}</div>`}
 function vLesson(id){const l=lessons.find(x=>x.id===id);if(!l)return `<p>레슨을 찾을 수 없어요. <a href="#lessons">레슨 목록</a></p>`;
 return `<p><a href="#lessons" class="small">← 레슨 목록</a></p><span class="tag">#${esc(l.id)}</span><h1 style="margin-top:8px">${esc(cleanTitle(l))}</h1><p class="mute small">${esc(l.channel||"")}</p><div class="player"><div id="yt" data-vid="${esc(l.youtubeId)}"></div></div><p class="small mute">표현 옆의 시간을 누르면 영상이 그 부분부터 재생돼요.</p>
 <div class="grid2" style="margin-top:18px"><div class="deck"><div class="card"><div class="rings"><i></i><i></i><i></i></div><span class="tag">오늘의 문장</span>
 ${sentencesOf(l).map((x,i)=>`<div class="sent"><span class="num">${i+1}</span><div><div class="ko" style="font-size:clamp(19px,2.3vw,22px);margin:0 0 8px">${esc(x.ko)}</div>
 <details><summary>영어 문장 보기</summary><p class="answer en" style="margin:8px 0 4px">${esc(x.en)}</p>${tts?`<button data-act="tts" data-text="${esc(x.en)}" style="min-height:36px;padding:0 12px;font-size:14px">🔊 듣기</button>`:""}</details></div></div>`).join("")}
 <div class="btns"><button data-act="seek" data-t="0">▶ 처음부터 재생</button></div></div></div>
-<div><h2 style="margin-top:0">핵심 표현</h2>${(l.expressions||[]).map(e=>`<div class="expr"><div><b class="en">${esc(e.en)}</b><div>${esc(e.ko)}</div><div class="small mute">${esc(e.note)}</div>${(e.examples||[]).length?`<ul class="ex">${e.examples.map(x=>`<li><div class="en">${x.src==="teacher"?`<span class="src">영상</span> `:x.src==="teacher-based"?`<span class="src">영상 응용</span> `:""}${esc(x.en)}${tts?` <button class="say-sm" data-act="tts" data-text="${esc(x.en)}" aria-label="듣기">🔊</button>`:""}</div><div class="small mute">${esc(x.ko)}</div></li>`).join("")}</ul>`:""}</div>${e.t!=null?`<button class="ts" data-act="seek" data-t="${+e.t||0}">▶ ${mmss(+e.t||0)}</button>`:"<span></span>"}</div>`).join("")}
+<div><h2 style="margin-top:0">핵심 표현</h2>${(l.expressions||[]).map(e=>`<div class="expr"><div><div class="row" style="gap:6px;align-items:center"><b class="en">${esc(e.en)}</b>${starBtn(l,e)}</div><div>${esc(e.ko)}</div><div class="small mute">${esc(e.note)}</div>${exHtml(e)}</div>${e.t!=null?`<button class="ts" data-act="seek" data-t="${+e.t||0}">▶ ${mmss(+e.t||0)}</button>`:"<span></span>"}</div>`).join("")}
 ${l.teacherTip?`<p class="note">${esc(l.teacherTip)}</p>`:""}</div></div>`}
 
 function vLog(){const ds=Object.keys(logs).sort().reverse();
@@ -202,7 +211,7 @@ return `<h1>연습 기록</h1><p class="mute">기록은 이 브라우저에만 �
 
 function render(){const h=(location.hash||"#home").slice(1);const v=h.startsWith("lesson-")?"lessons":h;
 document.querySelectorAll("#nav a[data-v]").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
-const m=$("#main");m.innerHTML=h==="drill"?vDrill():h==="speak"?vSpeak():h==="lessons"?vLessons():h==="log"?vLog():h.startsWith("lesson-")?vLesson(h.slice(7)):vHome();mountPlayer()}
+const m=$("#main");m.innerHTML=h==="drill"?vDrill():h==="speak"?vSpeak():h==="lessons"?vLessons():h==="log"?vLog():h==="bookmarks"?vBookmarks():h.startsWith("lesson-")?vLesson(h.slice(7)):vHome();mountPlayer()}
 let player=null,ytReady=false,ytLoading=false;
 function mountPlayer(){player=null;const el=$("#yt");if(!el)return;if(!ytReady){if(!ytLoading){ytLoading=true;window.onYouTubeIframeAPIReady=()=>{ytReady=true;mountPlayer()};const t=document.createElement("script");t.src="https://www.youtube.com/iframe_api";t.onerror=()=>{el.outerHTML=`<p style="color:#fff;padding:20px">영상을 불러오지 못했어요.</p>`};document.head.appendChild(t)}return}
 player=new YT.Player(el,{videoId:el.dataset.vid,playerVars:{rel:0,modestbranding:1,playsinline:1}})}
@@ -214,7 +223,8 @@ document.addEventListener("input",e=>{if(e.target.id==="said"&&drill)drill.said=
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
 if(a==="mic"){micClick(b.dataset.id);return}
 if(a==="seek"){seek(+b.dataset.t||0);return}
-if(a==="backup"){const blob=new Blob([JSON.stringify({srs,logs},null,1)],{type:"application/json"});const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download="english-review-backup-"+ymd(Date.now())+".json";x.click();setTimeout(()=>URL.revokeObjectURL(u),1000);return}
+if(a==="bm"){const k=b.dataset.k;bm=bm.includes(k)?bm.filter(x=>x!==k):[k,...bm];LS.set("bookmarks",bm);if((location.hash||"")==="#bookmarks"){render();return}const on=bm.includes(k);b.classList.toggle("on",on);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",on?"북마크 해제":"북마크");b.title=on?"북마크 해제":"북마크에 저장";return}
+if(a==="backup"){const blob=new Blob([JSON.stringify({srs,logs,bookmarks:bm},null,1)],{type:"application/json"});const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download="english-review-backup-"+ymd(Date.now())+".json";x.click();setTimeout(()=>URL.revokeObjectURL(u),1000);return}
 if(a==="tts"){if(!tts)return;tts.speak(b.dataset.text,{language:"en"}).catch(()=>{});return}
 if(a==="hint"){const p=$("#hint");if(p)p.hidden=false;return}
 if(a==="reveal"){if(micOn)await dict.stop().catch(()=>{});drill.phase="show";render();return}
@@ -227,7 +237,7 @@ if(a==="new-speak"){newSpeak();render();return}
 if(a==="copy-week"){const out=[];for(let i=6;i>=0;i--){const d=ymd(Date.now()-i*DAY);(logs[d]?.entries||[]).forEach(x=>out.push(`[${d}] ${x.type==="speak"?"말해보기":"인출"} | ${x.prompt} | 내 답: ${x.said||"-"} | ${x.result||""}`))}
 try{await navigator.clipboard.writeText(out.join("\n")||"기록 없음");$("#copied").textContent="복사했어요. 채팅에 붙여넣으세요."}catch(x){$("#copied").textContent="복사가 막혀 있어요. 기록을 직접 선택해 복사해 주세요."}return}
 });
-document.addEventListener("change",async e=>{if(e.target.id!=="restore"||!e.target.files[0])return;try{const v=JSON.parse(await e.target.files[0].text());if(v.srs&&v.srs.cards)srs=v.srs;if(v.logs)logs=v.logs;LS.set("srs",srs);LS.set("logs",logs);render();$("#copied").textContent="백업을 불러왔어요."}catch(x){$("#copied").textContent="백업 파일을 읽지 못했어요."}});
+document.addEventListener("change",async e=>{if(e.target.id!=="restore"||!e.target.files[0])return;try{const v=JSON.parse(await e.target.files[0].text());if(v.srs&&v.srs.cards)srs=v.srs;if(v.logs)logs=v.logs;if(Array.isArray(v.bookmarks)){bm=v.bookmarks;LS.set("bookmarks",bm)}LS.set("srs",srs);LS.set("logs",logs);render();$("#copied").textContent="백업을 불러왔어요."}catch(x){$("#copied").textContent="백업 파일을 읽지 못했어요."}});
 addEventListener("hashchange",render);
 
 function makeDict(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return null;let r=null;const h={final(){},partial(){},state(){}};
