@@ -51,3 +51,6 @@ GitHub Pages 앱: https://bom5252.github.io/english-review/
 - notes[id].fb = {at, good(잘한 점·쓴 레슨 표현), fixes:[{from,to,why}], better(자연스러운 전체 문장), tip}. 한국어 설명, 원문 의도와 배운 표현은 최대한 살림.
 - 같이 n.u = fb.at 으로 올려야 앱 병합에서 이김. 푸시 직전에 다시 pull해서 다른 기기 변경과 합칠 것.
 - 앱은 원격 문서의 모르는 최상위 키를 보존하지만, 옛 버전 앱(캐시)은 notes를 지울 수 있음 → git 이력에서 복구.
+
+## 들은 날 (회독 기록)
+- localStorage/progress.json의 studied = {레슨id: {dates:["YYYY-MM-DD",...], u}}. 병합은 u가 큰 쪽. 레슨 화면 상단에서 날짜 선택 후 추가/삭제, 레슨 목록에 "N회독 · 처음 날짜" 표시.

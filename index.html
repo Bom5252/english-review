@@ -42,7 +42,8 @@ a{color:var(--blue)}
 .rings{display:none}
 .big{font-size:clamp(56px,9vw,84px);font-weight:700;line-height:1;letter-spacing:-.05em;color:var(--ink);margin:6px 0 4px;font-variant-numeric:tabular-nums}
 .ko{font-size:clamp(21px,2.6vw,25px);font-weight:700;line-height:1.45;letter-spacing:-.025em;margin:10px 0 16px}
-.fb{margin-top:14px;margin-left:clamp(8px,3vw,28px);padding:14px 16px;border-left:3px solid var(--blue);background:var(--blueSoft);border-radius:0 12px 12px 0}
+.nfb{margin-top:14px;margin-left:clamp(8px,3vw,28px);padding:14px 16px;border-left:3px solid var(--blue);background:var(--blueSoft);border-radius:0 12px 12px 0}
+.study{margin:14px 0 16px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}.study-chip{display:inline-flex;align-items:center;gap:6px;font-size:14px;padding:4px 6px 4px 10px}.study-chip .x{border:0;background:none;color:var(--mute);min-height:0;padding:0 4px;font-size:16px;cursor:pointer}
 .fb-av{width:24px;height:24px;border-radius:50%;background:var(--blue);color:var(--surface);display:inline-grid;place-items:center;font-size:12px;font-weight:700}
 .fb-fixes{display:grid;gap:8px;margin-top:10px}.fb-fix s{color:var(--mute);text-decoration-color:var(--coral)}
 .answer{font-size:clamp(19px,2.3vw,22px);font-weight:600;line-height:1.45;color:var(--blue)}
@@ -133,6 +134,13 @@ let bmMeta=LS.get("bmMeta",null);
 if(!bmMeta){bmMeta={};const old=LS.get("bookmarks",[]);old.forEach((k,i)=>{bmMeta[k]={on:true,t:Date.now()-i*1000}});LS.set("bmMeta",bmMeta)}
 let bm=[];
 let notes=LS.get("notes",{});
+let studied=LS.get("studied",{});
+const fmtD=d=>{const [y,m,dd]=d.split("-").map(Number);return m+". "+dd+" ("+"일월화수목금토"[new Date(y,m-1,dd).getDay()]+")"};
+const studyDates=id=>((studied[id]||{}).dates||[]).slice().sort();
+function setStudy(id,dates){studied[id]={dates:[...new Set(dates)].sort(),u:Date.now()};LS.set("studied",studied);schedulePush()}
+function studyBox(l){const ds=studyDates(l.id);
+ return `<div class="study"><div class="row" style="align-items:center;gap:8px;flex-wrap:wrap"><b style="font-size:15px">들은 날</b>${ds.length?ds.map((d,i)=>`<span class="chip study-chip"><b>${i+1}회독</b> ${esc(fmtD(d))}<button class="x" data-act="study-del" data-id="${esc(l.id)}" data-d="${esc(d)}" aria-label="${esc(fmtD(d))} 기록 지우기">×</button></span>`).join(""):`<span class="small mute">아직 기록이 없어요</span>`}</div>
+ <div class="row" style="align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap"><input type="date" id="studyDate" class="field" style="width:auto;margin:0;padding:6px 10px" value="${ymd(Date.now())}" max="${ymd(Date.now())}" aria-label="들은 날짜"><button class="pri" data-act="study-add" data-id="${esc(l.id)}" style="min-height:38px">${ds.length?(ds.length+1)+"회독 기록":"들었어요"}</button></div></div>`}
 let noteDraft=LS.get("noteDraft",""),noteEdit=null,noteDel=null,noteSuggest=null;
 function rebuildBm(){bm=Object.keys(bmMeta).filter(k=>bmMeta[k].on).sort((a,b)=>bmMeta[b].t-bmMeta[a].t);LS.set("bookmarks",bm)}
 rebuildBm();
@@ -159,13 +167,14 @@ function mergeIn(r){if(!r)return;
  const a=srs.cards,bc=(r.srs&&r.srs.cards)||{};for(const k in bc){const x=a[k],y=bc[k];if(!x||(y.seen||0)>(x.seen||0)||((y.seen||0)===(x.seen||0)&&(y.due||0)>(x.due||0)))a[k]=y}
  const rl=r.logs||{};for(const d in rl){const mine=logs[d]?logs[d].entries:[];const seen=new Set(mine.map(e=>e.at+"|"+e.prompt));const add=(rl[d].entries||[]).filter(e=>!seen.has(e.at+"|"+e.prompt));if(add.length||!logs[d])logs[d]={date:d,entries:[...mine,...add].sort((p,q)=>p.at<q.at?-1:1).slice(-200)}}
  const rn=r.notes||{};for(const id in rn){if(!notes[id]||(rn[id].u||0)>(notes[id].u||0))notes[id]=rn[id]}LS.set("notes",notes);
+ const rs=r.studied||{};for(const id in rs){if(!studied[id]||(rs[id].u||0)>(studied[id].u||0))studied[id]=rs[id]}LS.set("studied",studied);
  const rm=r.bmMeta||{};for(const k in rm){if(!bmMeta[k]||rm[k].t>bmMeta[k].t)bmMeta[k]=rm[k]}
  LS.set("srs",srs);LS.set("logs",logs);LS.set("bmMeta",bmMeta);rebuildBm()}
 let remoteDoc=null;
 async function pull(){const res=await gh(SYNC_FILE);if(res.status===404){remoteSha=null;return null}
  if(res.status===401||res.status===403)throw new Error("토큰이 맞지 않거나 권한이 없어요. 토큰과 저장소 이름을 확인해 주세요.");
  if(!res.ok)throw new Error("불러오기 실패 ("+res.status+")");const j=await res.json();remoteSha=j.sha;remoteDoc=JSON.parse(b64d(j.content));return remoteDoc}
-async function push(){const body={message:"sync "+new Date().toISOString(),content:b64e(JSON.stringify({...(remoteDoc||{}),version:1,updatedAt:new Date().toISOString(),srs,logs,bmMeta,bookmarks:bm,notes},null,1))};if(remoteSha)body.sha=remoteSha;
+async function push(){const body={message:"sync "+new Date().toISOString(),content:b64e(JSON.stringify({...(remoteDoc||{}),version:1,updatedAt:new Date().toISOString(),srs,logs,bmMeta,bookmarks:bm,notes,studied},null,1))};if(remoteSha)body.sha=remoteSha;
  const res=await gh(SYNC_FILE,{method:"PUT",body:JSON.stringify(body)});if(res.status===409||res.status===422)return false;
  if(!res.ok)throw new Error("저장 실패 ("+res.status+")");const j=await res.json();remoteSha=j.content&&j.content.sha;return true}
 function syncLabel(){if(!sync.token)return "꺼져 있음";if(syncBusy)return "동기화 중…";return syncMsg||(sync.last?"마지막 동기화 "+new Date(sync.last).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}):"연결됨")}
@@ -239,7 +248,7 @@ Learner said: """${said}"""
 Reply ONLY with JSON: {"verdict": one short Korean sentence judging naturalness, "better": one natural spoken English version keeping their meaning (use the target expressions where natural), "fixes": up to 3 items {"from": exact learner words, "to": better words, "why": short Korean reason}, "tip": one short Korean tip}. If it was already natural, fixes can be empty.`;
 const v=await sample.json(prompt,{modelTier:"quick"});return {verdict:String(v?.verdict||""),better:String(v?.better||""),fixes:Array.isArray(v?.fixes)?v.fixes.slice(0,3).map(x=>({from:String(x?.from||""),to:String(x?.to||""),why:String(x?.why||"")})):[],tip:String(v?.tip||"")}}
 
-function vLessons(){return `<h1>레슨</h1><p class="mute">라이브아카데미 영상에서 정리한 문장과 표현이에요.</p><div class="list" style="margin-top:18px">${lessons.map(l=>`<a class="card" style="text-decoration:none;color:inherit" href="#lesson-${esc(l.id)}"><div class="row" style="align-items:center;gap:10px"><span class="tag">#${esc(l.id)}</span><b style="font-size:19px;letter-spacing:-.02em">${esc(cleanTitle(l))}</b><span class="small mute" style="margin-left:auto">익힘 ${Math.round(mastery(l)*100)}%</span></div><p style="margin:12px 0 0;font-size:16px;line-height:1.6">${esc(fullKo(l))}</p><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></a>`).join("")}
+function vLessons(){return `<h1>레슨</h1><p class="mute">라이브아카데미 영상에서 정리한 문장과 표현이에요.</p><div class="list" style="margin-top:18px">${lessons.map(l=>`<a class="card" style="text-decoration:none;color:inherit" href="#lesson-${esc(l.id)}"><div class="row" style="align-items:center;gap:10px"><span class="tag">#${esc(l.id)}</span><b style="font-size:19px;letter-spacing:-.02em">${esc(cleanTitle(l))}</b><span class="small mute" style="margin-left:auto">${(()=>{const ds=studyDates(l.id);return ds.length?`${ds.length}회독 · 처음 ${esc(fmtD(ds[0]))}`:"아직 안 들음"})()} · 익힘 ${Math.round(mastery(l)*100)}%</span></div><p style="margin:12px 0 0;font-size:16px;line-height:1.6">${esc(fullKo(l))}</p><div class="meter"><i style="width:${Math.round(mastery(l)*100)}%"></i></div></a>`).join("")}
 <div class="empty"><b>새 레슨 추가</b><p class="mute small" style="margin:6px 0 0">채팅에서 Claude에게 유튜브 링크를 보내면 정리해서 lessons.json에 넣어줘요.</p></div></div>`}
 
 function exHtml(e){return (e.examples||[]).length?`<ul class="ex">${e.examples.map(x=>`<li><div class="en">${x.src==="teacher"?`<span class="src">영상</span> `:x.src==="teacher-based"?`<span class="src">영상 응용</span> `:""}${esc(x.en)}${tts?` <button class="say-sm" data-act="tts" data-text="${esc(x.en)}" aria-label="듣기">🔊</button>`:""}</div><div class="small mute">${esc(x.ko)}</div></li>`).join("")}</ul>`:""}
@@ -254,7 +263,7 @@ function noteCard(n){const used=usedExprs(n.text);const editing=noteEdit===n.id;
  ${editing?`<textarea id="noteEditText" style="min-height:90px;margin-top:8px">${esc(n.text)}</textarea><div class="btns" style="justify-content:flex-start;padding-top:10px"><button class="pri" data-act="note-save" data-id="${esc(n.id)}">저장</button><button data-act="note-cancel">취소</button></div>`
  :`<p class="en" style="font-size:17px;line-height:1.6;margin:8px 0 0;white-space:pre-wrap">${esc(n.text)}</p>${used.length?`<div class="chips" style="margin:10px 0 0">${used.map(x=>`<a class="chip en hitlink" href="#lesson-${esc(x.l.id)}" title="${esc(x.e.ko)}">#${esc(x.l.id)} ${esc(x.e.en)}</a>`).join("")}</div>`:""}`}${fbHtml(n)}</div>`}
 function fbHtml(n){const f=n.fb;if(!f||n.del)return "";
- return `<div class="fb"><div class="row" style="align-items:center;gap:8px"><span class="fb-av">C</span><b style="font-size:14px">Claude 교정</b><span class="small mute">${esc(fmtT(f.at))}</span></div>
+ return `<div class="nfb"><div class="row" style="align-items:center;gap:8px"><span class="fb-av">C</span><b style="font-size:14px">Claude 교정</b><span class="small mute">${esc(fmtT(f.at))}</span></div>
  ${n.ed&&n.ed>f.at?`<p class="small mute" style="margin:6px 0 0">글을 고치기 전 버전에 단 답글이에요.</p>`:""}
  ${f.good?`<p style="margin:10px 0 0">${esc(f.good)}</p>`:""}
  ${(f.fixes||[]).length?`<div class="fb-fixes">${f.fixes.map(x=>`<div class="fb-fix"><div class="en"><s>${esc(x.from)}</s> → <b>${esc(x.to)}</b></div><div class="small mute">${esc(x.why)}</div></div>`).join("")}</div>`:""}
@@ -270,7 +279,7 @@ return `<h1>끄적이기</h1><p class="mute">생각날 때마다 배운 표현�
 function vBookmarks(){const items=bm.map(k=>{const i=k.indexOf("|");const l=lessons.find(x=>x.id===k.slice(0,i));const e=l&&(l.expressions||[]).find(x=>x.en===k.slice(i+1));return l&&e?{l,e}:null}).filter(Boolean);
 return `<h1>북마크</h1><p class="mute">입에 잘 안 붙는 표현을 모아 두는 곳이에요. 레슨 화면의 핵심 표현 옆 ☆를 누르면 여기에 저장돼요.</p>${items.length?`<p class="small mute" style="margin-top:6px">${items.length}개 표현</p>`:""}<div class="list" style="margin-top:14px">${items.map(({l,e})=>`<div class="card"><div class="row" style="gap:8px;align-items:center"><span class="tag">#${esc(l.id)}</span><b class="en" style="font-size:19px">${esc(e.en)}</b>${starBtn(l,e)}<a class="small" style="margin-left:auto" href="#lesson-${esc(l.id)}">레슨 보기${e.t!=null?` · ▶ ${mmss(+e.t||0)}`:""}</a></div><div style="margin-top:6px">${esc(e.ko)}</div><div class="small mute">${esc(e.note)}</div>${exHtml(e)}</div>`).join("")||`<div class="empty"><b>아직 북마크한 표현이 없어요</b><p class="small" style="margin:6px 0 0">레슨에 들어가서 핵심 표현 옆 ☆를 눌러 보세요.</p></div>`}</div>`}
 function vLesson(id){const l=lessons.find(x=>x.id===id);if(!l)return `<p>레슨을 찾을 수 없어요. <a href="#lessons">레슨 목록</a></p>`;
-return `<p><a href="#lessons" class="small">← 레슨 목록</a></p><span class="tag">#${esc(l.id)}</span><h1 style="margin-top:8px">${esc(cleanTitle(l))}</h1><p class="mute small">${esc(l.channel||"")}</p><div class="player"><div id="yt" data-vid="${esc(l.youtubeId)}"></div></div><p class="small mute">표현 옆의 시간을 누르면 영상이 그 부분부터 재생돼요.</p>
+return `<p><a href="#lessons" class="small">← 레슨 목록</a></p><span class="tag">#${esc(l.id)}</span><h1 style="margin-top:8px">${esc(cleanTitle(l))}</h1><p class="mute small">${esc(l.channel||"")}</p><div id="studyBox">${studyBox(l)}</div><div class="player"><div id="yt" data-vid="${esc(l.youtubeId)}"></div></div><p class="small mute">표현 옆의 시간을 누르면 영상이 그 부분부터 재생돼요.</p>
 <div class="grid2" style="margin-top:18px"><div class="deck"><div class="card"><div class="rings"><i></i><i></i><i></i></div><span class="tag">오늘의 문장</span>
 ${sentencesOf(l).map((x,i)=>`<div class="sent"><span class="num">${i+1}</span><div><div class="ko" style="font-size:clamp(19px,2.3vw,22px);margin:0 0 8px">${esc(x.ko)}</div>
 <details><summary>영어 문장 보기</summary><p class="answer en" style="margin:8px 0 4px">${esc(x.en)}</p>${tts?`<button data-act="tts" data-text="${esc(x.en)}" style="min-height:36px;padding:0 12px;font-size:14px">🔊 듣기</button>`:""}</details></div></div>`).join("")}
@@ -298,7 +307,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]
 if(a==="mic"){micClick(b.dataset.id);return}
 if(a==="seek"){seek(+b.dataset.t||0);return}
 if(a==="bm"){const k=b.dataset.k;bmMeta[k]={on:!bm.includes(k),t:Date.now()};LS.set("bmMeta",bmMeta);rebuildBm();schedulePush();if((location.hash||"")==="#bookmarks"){render();return}const on=bm.includes(k);b.classList.toggle("on",on);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",on?"북마크 해제":"북마크");b.title=on?"북마크 해제":"북마크에 저장";return}
-if(a==="backup"){const blob=new Blob([JSON.stringify({srs,logs,bookmarks:bm,bmMeta,notes},null,1)],{type:"application/json"});const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download="english-review-backup-"+ymd(Date.now())+".json";x.click();setTimeout(()=>URL.revokeObjectURL(u),1000);return}
+if(a==="backup"){const blob=new Blob([JSON.stringify({srs,logs,bookmarks:bm,bmMeta,notes,studied},null,1)],{type:"application/json"});const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download="english-review-backup-"+ymd(Date.now())+".json";x.click();setTimeout(()=>URL.revokeObjectURL(u),1000);return}
 if(a==="tts"){if(!tts)return;tts.speak(b.dataset.text,{language:"en"}).catch(()=>{});return}
 if(a==="hint"){const p=$("#hint");if(p)p.hidden=false;return}
 if(a==="reveal"){if(micOn)await dict.stop().catch(()=>{});drill.phase="show";render();return}
@@ -306,6 +315,8 @@ if(a==="g"){const c=drill.q[drill.i];const g=+b.dataset.g;grade(c,g);addLog({typ
 if(a==="drill-all"){const q=shuffle(cards());drill={q,i:0,phase:"ask",said:"",fb:null,done:!q.length};render();return}
 if(a==="fb-drill"){const c=drill.q[drill.i];drill.fb={loading:true};render();try{drill.fb=await askClaude("이 한국어를 영어로: "+c.ko,drill.said,c.exprs)}catch(x){drill.fb={error:x&&x.code==="rate_limited"?"잠시 후 다시 시도해 주세요.":"지금은 피드백을 받을 수 없어요."}}render();return}
 if(a==="new-speak"){if(micOn)await dict.stop().catch(()=>{});newSpeak();render();window.scrollTo(0,0);return}
+if(a==="study-add"){const id=b.dataset.id,v=($("#studyDate")||{}).value||ymd(Date.now());setStudy(id,[...studyDates(id),v]);$("#studyBox").innerHTML=studyBox(lessons.find(x=>x.id===id));return}
+if(a==="study-del"){const id=b.dataset.id;setStudy(id,studyDates(id).filter(d=>d!==b.dataset.d));$("#studyBox").innerHTML=studyBox(lessons.find(x=>x.id===id));return}
 if(a==="note-post"){if(micOn)await dict.stop().catch(()=>{});const t=(noteDraft||"").trim();if(!t)return;const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);notes[id]={id,t:Date.now(),u:Date.now(),text:t};noteDraft="";LS.set("noteDraft","");LS.set("notes",notes);pickSuggest();schedulePush();render();return}
 if(a==="note-suggest"){pickSuggest();render();return}
 if(a==="note-edit"){noteEdit=b.dataset.id;noteDel=null;render();return}
@@ -321,7 +332,7 @@ if(a==="copy-week"){const out=[];for(let i=6;i>=0;i--){const d=ymd(Date.now()-i*
 try{await navigator.clipboard.writeText(out.join("\n")||"기록 없음");$("#copied").textContent="복사했어요. 채팅에 붙여넣으세요."}catch(x){$("#copied").textContent="복사가 막혀 있어요. 기록을 직접 선택해 복사해 주세요."}return}
 });
 document.addEventListener("change",e=>{if(e.target.id==="speakFilter"){speakFilter=e.target.value;LS.set("speakFilter",speakFilter);newSpeak();render()}});
-document.addEventListener("change",async e=>{if(e.target.id!=="restore"||!e.target.files[0])return;try{const v=JSON.parse(await e.target.files[0].text());if(v.srs&&v.srs.cards)srs=v.srs;if(v.logs)logs=v.logs;if(v.notes){notes=v.notes;LS.set("notes",notes)}if(v.bmMeta)bmMeta=v.bmMeta;else if(Array.isArray(v.bookmarks)){v.bookmarks.forEach((k,i)=>{bmMeta[k]={on:true,t:Date.now()-i*1000}})}LS.set("bmMeta",bmMeta);rebuildBm();schedulePush();LS.set("srs",srs);LS.set("logs",logs);render();$("#copied").textContent="백업을 불러왔어요."}catch(x){$("#copied").textContent="백업 파일을 읽지 못했어요."}});
+document.addEventListener("change",async e=>{if(e.target.id!=="restore"||!e.target.files[0])return;try{const v=JSON.parse(await e.target.files[0].text());if(v.srs&&v.srs.cards)srs=v.srs;if(v.logs)logs=v.logs;if(v.notes){notes=v.notes;LS.set("notes",notes)}if(v.studied){studied=v.studied;LS.set("studied",studied)}if(v.bmMeta)bmMeta=v.bmMeta;else if(Array.isArray(v.bookmarks)){v.bookmarks.forEach((k,i)=>{bmMeta[k]={on:true,t:Date.now()-i*1000}})}LS.set("bmMeta",bmMeta);rebuildBm();schedulePush();LS.set("srs",srs);LS.set("logs",logs);render();$("#copied").textContent="백업을 불러왔어요."}catch(x){$("#copied").textContent="백업 파일을 읽지 못했어요."}});
 addEventListener("hashchange",render);
 
 function makeDict(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return null;let r=null;const h={final(){},partial(){},state(){}};
