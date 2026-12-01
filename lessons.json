@@ -134,6 +134,19 @@
         "ko": "이따 밤에 내가 다시 전화하려고.",
         "en": "I'm going to try to call him back later tonight."
       }
+    ],
+    "speak": [
+      {
+        "ko": "아까 회사에서 전화가 왔었는데 운전 중이라 못 받았어. 이따 밤에 다시 전화해 봐야겠어.",
+        "en": "I got a call from work earlier today, but I was driving, so I couldn't answer it. I'll call them back later tonight.",
+        "uses": [
+          "001|earlier today",
+          "001|I got a phone call (from ~)",
+          "001|answer (a call)",
+          "001|call ~ back",
+          "001|later tonight"
+        ]
+      }
     ]
   },
   {
@@ -305,6 +318,19 @@
           }
         ]
       }
+    ],
+    "speak": [
+      {
+        "ko": "오늘 아침에 아이들을 공원에 데리고 나갔다가, 돌아오는 길에 우유가 거의 떨어졌다는 게 생각나서 마트에 잠깐 들렀어.",
+        "en": "I took my kids out to the park this morning, and on our way back, I remembered that we were almost out of milk, so we stopped by the supermarket.",
+        "uses": [
+          "002|take ~ (out) to 장소",
+          "002|on our way back",
+          "002|I remembered that ~",
+          "002|be (almost) out of ~",
+          "002|stop by ~"
+        ]
+      }
     ]
   },
   {
@@ -422,6 +448,18 @@
             "en": "I've been to Japan a couple of times.",
             "ko": "일본은 두어 번 가봤어."
           }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "ko": "지난 주말에 대학 친구를 만났어. 한동안 못 봤었거든. 별거 안 하고 그냥 카페에서 두어 시간 얘기했어.",
+        "en": "I hung out with a friend from college last weekend. We hadn't seen each other in a while. We didn't do much. We just talked at a café for a couple of hours.",
+        "uses": [
+          "003|hang out with ~",
+          "003|haven't / hadn't seen each other in a while",
+          "003|didn't do much",
+          "003|for a couple of hours"
         ]
       }
     ]
@@ -594,6 +632,18 @@
           }
         ]
       }
+    ],
+    "speak": [
+      {
+        "ko": "어제 밤 꽤 늦게 마트에 갔는데 사람이 엄청 많았어. 평일 밤에 그렇게 붐빌 줄은 몰랐어.",
+        "en": "I went to the supermarket quite late at night yesterday, and there were so many people. I didn't expect it to be so crowded on a weekday night.",
+        "uses": [
+          "004|quite late at night",
+          "004|there were so many people",
+          "004|I didn't expect it to be ~",
+          "004|crowded"
+        ]
+      }
     ]
   },
   {
@@ -733,6 +783,20 @@
             "en": "I'll wait until after the holidays to buy a new laptop.",
             "ko": "새 노트북은 연휴 지나고 살래."
           }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "ko": "일기예보에서 오늘 오후부터 하루 종일 눈 온대. 어쩐지 하늘이 어둡더라. 오늘 장 보러 가려고 했는데 내일 가야겠다.",
+        "en": "The forecast says it's going to snow today, starting in the afternoon throughout the rest of the day. No wonder the sky is so dark. I was going to go grocery shopping today, but I guess I should go tomorrow.",
+        "uses": [
+          "005|The forecast says ~",
+          "005|starting ~ throughout ~",
+          "005|No wonder ~",
+          "005|I was going to ~",
+          "005|I guess I should ~",
+          "009|go grocery shopping"
         ]
       }
     ]
@@ -908,6 +972,19 @@
           }
         ]
       }
+    ],
+    "speak": [
+      {
+        "ko": "일주일에 한 번 정도 가는 단골 피자집이 있는데, 어제는 평소보다 좀 늦게 갔어. 생각보다 사람이 훨씬 적더라.",
+        "en": "There's a pizza place that I often go to, about once a week. Yesterday, I went a little later than usual, and there were much fewer people than I thought.",
+        "uses": [
+          "006|a place that I often go to",
+          "006|barbecue place",
+          "006|about once a week",
+          "006|a little earlier than usual",
+          "006|much more ~ than I thought"
+        ]
+      }
     ]
   },
   {
@@ -1064,6 +1141,20 @@
           }
         ]
       }
+    ],
+    "speak": [
+      {
+        "ko": "요즘 아침마다 뭐 입을지 정하는 게 너무 피곤해. 너도 그래? 그냥 교복처럼 정해져 있었으면 좋겠어.",
+        "en": "These days, it's so exhausting trying to decide what to wear every morning. Do you feel like that, too? I wish it was just decided for me, like a school uniform.",
+        "uses": [
+          "007|It's so exhausting ~ing",
+          "007|decide what to eat",
+          "007|Do you feel like that, too?",
+          "007|I wish it was ~",
+          "007|~ for me",
+          "007|You know, like ~"
+        ]
+      }
     ]
   },
   {
@@ -1212,6 +1303,18 @@
           }
         ]
       }
+    ],
+    "speak": [
+      {
+        "ko": "회사 바로 근처에 헬스장이 새로 생겼어. 걸어갈 수 있는 거리라 주차 걱정을 안 해도 돼.",
+        "en": "A new gym opened right by my office. It's within walking distance, so I don't have to worry about parking.",
+        "uses": [
+          "008|A new ~ opened",
+          "008|right by my place",
+          "008|within walking distance (from ~)",
+          "008|you don't have to worry about ~ing"
+        ]
+      }
     ]
   },
   {
@@ -1351,6 +1454,17 @@
           }
         ]
       }
+    ],
+    "speak": [
+      {
+        "ko": "장 본 지 너무 오래돼서 살 게 진짜 많았어. 보통은 30분도 안 걸리는데 오늘은 한 시간 넘게 걸렸어.",
+        "en": "Grocery shopping was long overdue, so I had so many things to buy. Normally, it takes less than half an hour, but today it took more than an hour.",
+        "uses": [
+          "009|It was long overdue",
+          "009|have so many things to buy",
+          "009|it takes less than an hour"
+        ]
+      }
     ]
   },
   {
@@ -1484,6 +1598,19 @@
             "en": "I try to save as much as I can every month.",
             "ko": "매달 최대한 많이 저축하려고 해."
           }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "ko": "이번 주말에 옷장을 정리할 거야. 안 입는 옷이 너무 많아서 최대한 많이 버리려고.",
+        "en": "I'm going to clean up my closet this weekend. I have too many clothes that I never wear, so I'm going to get rid of as many as I can.",
+        "uses": [
+          "010|clean up",
+          "010|too much stuff",
+          "010|~ that I never use",
+          "010|get rid of ~",
+          "010|as much as I can"
         ]
       }
     ]
@@ -1632,6 +1759,21 @@
             "en": "I'm curious to see how the movie ends.",
             "ko": "영화가 어떻게 끝나는지 궁금해."
           }
+        ]
+      }
+    ],
+    "speak": [
+      {
+        "ko": "우리 동네에 새로 생긴 빵집이 있는데 항상 사람이 많아. 출근길에 거의 매일 걸어서 지나가거든. 조만간 한번 가보고 싶어.",
+        "en": "There's a new bakery in my neighborhood that is always packed. I walk past it almost every day on my way to work. I'm curious to try it one of these days.",
+        "uses": [
+          "011|in my neighborhood",
+          "011|be always packed (with people)",
+          "011|drive past ~",
+          "011|almost every day",
+          "011|I'm curious to try ~",
+          "011|one of these days",
+          "013|on my way to work"
         ]
       }
     ]
@@ -1801,6 +1943,21 @@
         ],
         "t": 362
       }
+    ],
+    "speak": [
+      {
+        "ko": "오늘 공항에 친구를 데리러 가야 했는데, 왠지 시간을 착각해서 너무 일찍 갔어. 3시까지 가기로 했었는데 1시에 도착했지 뭐야.",
+        "en": "I had to pick up my friend at the airport today, but for some reason, I got the time wrong and went way too early. I was supposed to be there by 3, but I got there at 1.",
+        "uses": [
+          "012|had to ~",
+          "012|pick up + 누구 + at 어디",
+          "012|for some reason",
+          "012|way too early",
+          "012|I was supposed to ~",
+          "012|by 8 o'clock",
+          "033|get there"
+        ]
+      }
     ]
   },
   {
@@ -1967,6 +2124,19 @@
           }
         ],
         "t": 292
+      }
+    ],
+    "speak": [
+      {
+        "ko": "예전에 회사 근처에 살 때는 아침을 먹었어. 근데 요즘은 출근길에 커피 한 잔 정도 마실 때는 있어도, 제대로 된 아침은 안 먹어.",
+        "en": "I used to eat breakfast when I was living near my office. But now, I might have a cup of coffee on my way to work, but I don't really have a proper breakfast.",
+        "uses": [
+          "013|I used to (when ~)",
+          "013|when I was living with my parents",
+          "013|I might have ~",
+          "013|on my way to work",
+          "013|a proper breakfast meal"
+        ]
       }
     ]
   },
@@ -2182,6 +2352,21 @@
         ],
         "t": 441
       }
+    ],
+    "speak": [
+      {
+        "ko": "보통 11시쯤 자려고 하는데, 문제는 1시 넘어서까지 잠이 안 든다는 거야. 아마 밤에 마시는 커피 때문인 것 같아.",
+        "en": "I try to go to bed around 11, but the problem is, I don't fall asleep until after 1. I'm pretty sure it's because of the coffee I drink at night.",
+        "uses": [
+          "014|I try to ~",
+          "014|go to bed",
+          "014|around midnight",
+          "014|The problem is, ~",
+          "014|don't fall asleep until ~",
+          "014|I'm pretty sure ~",
+          "014|It's (actually) because of ~"
+        ]
+      }
     ]
   },
   {
@@ -2340,6 +2525,19 @@
           }
         ]
       }
+    ],
+    "speak": [
+      {
+        "ko": "지난주에 친구들이랑 짧게 여행 다녀왔어. 토요일에 출발해서 일요일에 돌아왔어. 어제는 너무 피곤해서 그냥 집에 있으면서 폰으로 드라마 봤어.",
+        "en": "I went on a short trip with my friends last week. We left on Saturday and came back on Sunday. Yesterday, I was too tired, so I just stayed home and watched a drama on my phone.",
+        "uses": [
+          "015|go on a trip",
+          "015|It was a short trip",
+          "015|left on ~ and came back on ~",
+          "015|stayed home and ~",
+          "015|on my computer"
+        ]
+      }
     ]
   },
   {
@@ -2464,7 +2662,21 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] \"돌아온 후로 계속 바빴다\", \"아직 기회가 없었다\" (완료시제)"
+    "videoTitle": "[ 일상을 영어로 말하기 ] \"돌아온 후로 계속 바빴다\", \"아직 기회가 없었다\" (완료시제)",
+    "speak": [
+      {
+        "ko": "출장 동안 사진을 많이 찍었는데, 돌아온 이후로 계속 바빠서 아직 정리할 틈이 없었어.",
+        "en": "I took a lot of pictures during my business trip, but I've been really busy since I got back, and I haven't had a chance to organize them yet.",
+        "uses": [
+          "016|take (a lot of) pictures",
+          "016|during ~",
+          "016|I've been pretty busy since ~",
+          "016|since I got back",
+          "016|I haven't had a chance to ~",
+          "016|~ yet"
+        ]
+      }
+    ]
   },
   {
     "id": "017",
@@ -2616,7 +2828,18 @@
         ]
       }
     ],
-    "videoTitle": "일상을 영어로 말하기 \"~할게 있어서 ~해달라고 부탁했다\" [ 기초영어회화 ]"
+    "videoTitle": "일상을 영어로 말하기 \"~할게 있어서 ~해달라고 부탁했다\" [ 기초영어회화 ]",
+    "speak": [
+      {
+        "ko": "며칠 전에 은행에 가서 해야 할 일이 있었는데 시간이 없어서, 동생한테 대신 가 달라고 했어.",
+        "en": "The other day, I had something that I needed to do at the bank, but I didn't have time, so I had my brother go there for me.",
+        "uses": [
+          "017|the other day",
+          "017|I had something that I needed to ~",
+          "017|I had someone do something (for me)"
+        ]
+      }
+    ]
   },
   {
     "id": "018",
@@ -2728,7 +2951,19 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] 기대하고 있던 영화를 봤어 - 너무 실망했어 - 너무 기대가 컸던 것 같아"
+    "videoTitle": "[ 일상을 영어로 말하기 ] 기대하고 있던 영화를 봤어 - 너무 실망했어 - 너무 기대가 컸던 것 같아",
+    "speak": [
+      {
+        "ko": "어제 정말 기대하던 콘서트에 갔는데 좀 실망했어. 기대를 너무 많이 했던 것 같아.",
+        "en": "Yesterday, I went to a concert that I was really looking forward to, but I was a little disappointed. I think I had my hopes up too high.",
+        "uses": [
+          "018|a movie that I was really looking forward to",
+          "018|I was so disappointed",
+          "018|have my hopes up (too high)",
+          "018|I think I ~"
+        ]
+      }
+    ]
   },
   {
     "id": "019",
@@ -2834,7 +3069,19 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] \"평생 한국에서 살았는데 이 더운 날씨는 도저히 적응이 안돼.\""
+    "videoTitle": "[ 일상을 영어로 말하기 ] \"평생 한국에서 살았는데 이 더운 날씨는 도저히 적응이 안돼.\"",
+    "speak": [
+      {
+        "ko": "여기서 3년째 살고 있는데, 아직도 이 추위에는 도저히 적응이 안 돼.",
+        "en": "I've been living here for three years, but I just can't get used to this cold.",
+        "uses": [
+          "019|I've been living ~",
+          "019|I just can't ~",
+          "019|get used to ~",
+          "019|this heat"
+        ]
+      }
+    ]
   },
   {
     "id": "020",
@@ -3058,7 +3305,22 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] 때때로, 가끔가다 한번씩, 1년 내내, 24시간 하는 곳"
+    "videoTitle": "[ 일상을 영어로 말하기 ] 때때로, 가끔가다 한번씩, 1년 내내, 24시간 하는 곳",
+    "speak": [
+      {
+        "ko": "나는 가끔 동네 도서관에 가. 1년 내내 여는 줄 알았는데 아니었어. 지난주에 갔더니 공사 때문에 문을 닫았더라고.",
+        "en": "I go to the library in my neighborhood from time to time. I was under the impression that it was open all year round, but I was wrong. When I went there last week, it was closed for repairs.",
+        "uses": [
+          "020|go to the laundromat",
+          "020|from time to time",
+          "020|I was under the impression that ~",
+          "020|all year round",
+          "020|I was wrong",
+          "020|closed for summer vacation",
+          "011|in my neighborhood"
+        ]
+      }
+    ]
   },
   {
     "id": "021",
@@ -3214,7 +3476,20 @@
         ]
       }
     ],
-    "videoTitle": "[ 기초영어회화 / 일상을 영어로 말하기 ] \"해본 사람은 얼마나 힘든지 알아요\""
+    "videoTitle": "[ 기초영어회화 / 일상을 영어로 말하기 ] \"해본 사람은 얼마나 힘든지 알아요\"",
+    "speak": [
+      {
+        "ko": "오늘 살 것 목록을 들고 마트에 가서 그대로만 사려고 했어. 결국 계획에 없던 과자를 몇 개 사긴 했는데, 그렇게 심하게 사진 않았어.",
+        "en": "I went to the supermarket today with a list of things to buy and tried to stick to it. I did end up buying some snacks that I wasn't planning to, but I didn't get too carried away.",
+        "uses": [
+          "021|a list of things to buy",
+          "021|stick to ~",
+          "021|I did end up ~ing",
+          "021|things that I wasn't planning to (buy)",
+          "021|get (too) carried away"
+        ]
+      }
+    ]
   },
   {
     "id": "022",
@@ -3350,7 +3625,20 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] - \"곧 생일인 친구 줄 선물을 샀어요\""
+    "videoTitle": "[ 일상을 영어로 말하기 ] - \"곧 생일인 친구 줄 선물을 샀어요\"",
+    "speak": [
+      {
+        "ko": "곧 생일인 동료가 있어서 어제 퇴근하고 나가서 선물을 샀어. 사실 생일은 다음 주인데 내가 그전에 휴가를 가거든.",
+        "en": "I have a coworker whose birthday is coming up, so I went out and got her a gift after work yesterday. Actually, her birthday is next week, but I'm going on vacation before then.",
+        "uses": [
+          "022|a friend whose birthday is ~",
+          "022|coming up",
+          "022|go out and ~",
+          "022|get him a gift",
+          "022|Actually, ~"
+        ]
+      }
+    ]
   },
   {
     "id": "023",
@@ -3510,7 +3798,20 @@
         ]
       }
     ],
-    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] \"얘기하는 것을 좋아하는 이웃\""
+    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] \"얘기하는 것을 좋아하는 이웃\"",
+    "speak": [
+      {
+        "ko": "우리 회사에 어떤 동료가 한 명 있는데, 내 또래인 것 같아. 점심시간에 그다지 중요하지 않은 이런저런 얘기를 하는 버릇이 있어.",
+        "en": "I have this coworker. I think he's around my age, and he has a habit of talking about random things that aren't really that important during lunch.",
+        "uses": [
+          "023|I have this ~",
+          "023|around my age",
+          "023|have a weird habit of ~ing",
+          "023|random things",
+          "023|not really that important"
+        ]
+      }
+    ]
   },
   {
     "id": "024",
@@ -3723,7 +4024,20 @@
         ]
       }
     ],
-    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] \"겨울대비 옷장정리\""
+    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] \"겨울대비 옷장정리\"",
+    "speak": [
+      {
+        "ko": "갑자기 엄청 추워졌다, 그치? 특히 밤에. 이번 주 중으로 여름 이불을 겨울 이불로 바꿔야겠어.",
+        "en": "It suddenly got really cold, didn't it? Especially at night. I think I'm going to switch out my summer blanket for a winter one sometime this week.",
+        "uses": [
+          "024|It got really cold",
+          "024|~, didn't it?",
+          "024|especially ~",
+          "024|switch out A (for B)",
+          "024|sometime this week"
+        ]
+      }
+    ]
   },
   {
     "id": "025",
@@ -3905,7 +4219,19 @@
         ]
       }
     ],
-    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] - \"끼니를 때우다\", \"귀찮아서 배달시켜먹다\""
+    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] - \"끼니를 때우다\", \"귀찮아서 배달시켜먹다\"",
+    "speak": [
+      {
+        "ko": "오늘 점심에 배가 좀 고팠는데 냉장고에 아무것도 없었어. 뭐 해 먹기 귀찮아서 그냥 음식 배달시켰어.",
+        "en": "I was feeling a little hungry at lunch today, but I had nothing in the fridge. I didn't feel like cooking anything, so I just got some food delivered.",
+        "uses": [
+          "025|I was feeling pretty hungry",
+          "025|I had nothing",
+          "025|didn't feel like ~ing",
+          "025|got something delivered"
+        ]
+      }
+    ]
   },
   {
     "id": "026",
@@ -4077,7 +4403,20 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] \"선택지를 3개로 좁혔어.\" ( 기초영어회화 )"
+    "videoTitle": "[ 일상을 영어로 말하기 ] \"선택지를 3개로 좁혔어.\" ( 기초영어회화 )",
+    "speak": [
+      {
+        "ko": "다음 달에 회사 근처로 이사 갈 거야. 벌써 집 알아보기 시작해서 두 군데로 좁혔어. 서두르지 않고 천천히 정하려고.",
+        "en": "I'm going to move closer to my office next month. I've already started looking for a new place, and I've narrowed it down to two. I'm going to take my time before I decide.",
+        "uses": [
+          "026|move",
+          "026|I've already started ~ing",
+          "026|look for a new place",
+          "026|narrow (my options) down to ~",
+          "026|take my time"
+        ]
+      }
+    ]
   },
   {
     "id": "027",
@@ -4218,7 +4557,20 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] \"한 달전에 주문해 놓은게 도착했어. 완전 잊고 있었어.\""
+    "videoTitle": "[ 일상을 영어로 말하기 ] \"한 달전에 주문해 놓은게 도착했어. 완전 잊고 있었어.\"",
+    "speak": [
+      {
+        "ko": "어제 택배를 받았는데 2주 전쯤 주문해 놨던 신발이었어. 완전 잊고 있었어.",
+        "en": "I got a package delivered yesterday. It was a pair of shoes that I had ordered about two weeks ago. I had completely forgotten about it.",
+        "uses": [
+          "027|got a package delivered",
+          "027|a pair of pants",
+          "027|that I had ordered",
+          "027|almost a month back",
+          "027|I had totally forgotten about it"
+        ]
+      }
+    ]
   },
   {
     "id": "028",
@@ -4362,7 +4714,20 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] \"겨울이 싫은 이유\""
+    "videoTitle": "[ 일상을 영어로 말하기 ] \"겨울이 싫은 이유\"",
+    "speak": [
+      {
+        "ko": "여름에 제일 싫은 것 중 하나는 밤에 잠들기가 너무 힘들다는 거야. 글쎄, 나만 그런 건지도 모르지.",
+        "en": "One of the things that I hate most about summer is that it's so hard to fall asleep at night. I don't know. Maybe it's just me.",
+        "uses": [
+          "028|One of the things that I hate most about ~ is that ~",
+          "028|it's so hard to ~",
+          "028|I don't know.",
+          "028|Maybe it's just me.",
+          "014|don't fall asleep until ~"
+        ]
+      }
+    ]
   },
   {
     "id": "029",
@@ -4574,7 +4939,20 @@
         ]
       }
     ],
-    "videoTitle": "[기초영어회화] \"주말에는 자는게 아까워요.\""
+    "videoTitle": "[기초영어회화] \"주말에는 자는게 아까워요.\"",
+    "speak": [
+      {
+        "ko": "평일에는 퇴근하면 빨리 집에 가서 쉬고 싶어. 근데 주말에는 엄청 늦게까지 안 자. 그냥 자기엔 아깝거든.",
+        "en": "On weekdays, I can't wait to get back home after work and rest. But on weekends, I stay up really late. It feels like a waste to just sleep.",
+        "uses": [
+          "029|on weekdays / on weekends",
+          "029|I can't wait to ~",
+          "029|get back home after work",
+          "029|stay up (really) late",
+          "029|it feels like a waste to ~"
+        ]
+      }
+    ]
   },
   {
     "id": "030",
@@ -4787,7 +5165,21 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을 영어로 말하기 ] - 알고보니, 무엇에 문제가 생기다, 생각지도 못하다"
+    "videoTitle": "[ 일상을 영어로 말하기 ] - 알고보니, 무엇에 문제가 생기다, 생각지도 못하다",
+    "speak": [
+      {
+        "ko": "어제 노트북에 문제가 생겨서 수리점에 가져갔는데 문이 닫혀 있었어. 먼저 전화해 볼걸. 알고 보니 수요일마다 쉬더라고.",
+        "en": "I had a problem with my laptop yesterday, so I took it to the repair shop, but they were closed. I should've called first. It turns out they close every Wednesday.",
+        "uses": [
+          "030|have a problem with ~",
+          "030|take it to the mechanics",
+          "030|they were closed",
+          "030|I should've ~",
+          "030|it turns out (that) ~",
+          "030|every Monday"
+        ]
+      }
+    ]
   },
   {
     "id": "031",
@@ -4972,7 +5364,21 @@
         ]
       }
     ],
-    "videoTitle": "[ 일상을영어로말하기 ] \"지금은 나쁘지 않은데 안좋아지면 병원에 가야돼.\""
+    "videoTitle": "[ 일상을영어로말하기 ] \"지금은 나쁘지 않은데 안좋아지면 병원에 가야돼.\"",
+    "speak": [
+      {
+        "ko": "나 감기 걸리려나 봐. 지금은 그렇게 심하지 않은데, 며칠 안에 더 안 좋아지면 병원에 가 봐야 할 수도 있어.",
+        "en": "I think I'm coming down with a cold. It's not that bad now, but if it gets worse in the next few days, I might have to go see a doctor.",
+        "uses": [
+          "031|come down with something",
+          "031|It's not that bad",
+          "031|if it gets worse",
+          "031|in the next couple of days",
+          "031|I might have to ~",
+          "031|go see a doctor"
+        ]
+      }
+    ]
   },
   {
     "id": "032",
@@ -5160,7 +5566,21 @@
         ]
       }
     ],
-    "videoTitle": "[ 기초영어회화 ]  leave on / even when / feel more comfortable with"
+    "videoTitle": "[ 기초영어회화 ]  leave on / even when / feel more comfortable with",
+    "speak": [
+      {
+        "ko": "나는 공부할 때 습관적으로 음악을 틀어 놓고 그냥 계속 켜 둬. 너무 조용한 게 싫거든. 주변에 소리가 좀 있는 게 더 편해.",
+        "en": "I have a habit of turning on music when I study, and I just leave it on. I don't like it when it's too quiet. I feel more comfortable with some noise around me.",
+        "uses": [
+          "032|have a habit of ~ing",
+          "032|turn on / turn off",
+          "032|leave it on",
+          "032|I don't like it when ~",
+          "032|feel more comfortable with ~",
+          "032|some noise around me"
+        ]
+      }
+    ]
   },
   {
     "id": "033",
@@ -5368,6 +5788,19 @@
         ]
       }
     ],
-    "videoTitle": "[ 기초영어회화 ] \"1시 반에 도착\" , \"2시까지 점심시간\" , \"30분을 때우다\""
+    "videoTitle": "[ 기초영어회화 ] \"1시 반에 도착\" , \"2시까지 점심시간\" , \"30분을 때우다\"",
+    "speak": [
+      {
+        "ko": "2시에 치과에 도착했는데 알고 보니 3시까지 점심시간이었어. 근처에 할 게 없어서 그냥 차에 앉아 있었어.",
+        "en": "I got to the dentist at 2, but it turned out (that) their lunch break was until 3. There was nothing to do around there, so I just sat in my car.",
+        "uses": [
+          "033|it turned out (that) ~",
+          "033|lunch break",
+          "033|until 2 (o'clock)",
+          "033|there was nothing to do",
+          "033|around there"
+        ]
+      }
+    ]
   }
 ]
