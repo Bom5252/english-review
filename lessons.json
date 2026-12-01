@@ -235,7 +235,7 @@
         "en": "on our way back",
         "ko": "돌아오는 길에",
         "t": 260,
-        "match": "on (my|our|your|his|her|their) way",
+        "match": "\\bon (my|your|his|her|our|their) way (back|home)\\b",
         "note": "our 자리에 my, your, his 등을 주어에 맞춰 바꿔 씀. 집에 오는 길은 on my way home.",
         "examples": [
           {
@@ -2077,7 +2077,7 @@
       {
         "en": "on my way to work",
         "ko": "출근길에",
-        "match": "\\bon (my|your|his|her|our|the) way\\b",
+        "match": "\\bon (my|your|his|her|our|the) way to\\b",
         "note": "#002의 on our way back(돌아오는 길에)과 같은 패턴. to work = 일하러 가는.",
         "examples": [
           {
@@ -4494,7 +4494,7 @@
       {
         "en": "almost a month back",
         "ko": "거의 한 달 전에",
-        "match": "\\b(back|ago)\\b",
+        "match": "\\b(\\w+ )?(minutes?|hours?|days?|weeks?|months?|years?) (back|ago)\\b",
         "note": "일상에서 back을 ago처럼 씀.",
         "examples": [
           {

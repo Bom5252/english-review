@@ -24,7 +24,8 @@ GitHub Pages 앱: https://bom5252.github.io/english-review/
 - 영어 문장은 먼저 보이지 않게 한다. 레슨 목록에는 번호, 제목, 한국어 문장만 보인다.
 - 오늘 복습(인출 연습)은 영상에 나온 영어 문장만, 한 문장씩.
 - 말해보기는 추상적인 주제 대신 구체적인 한국어 문장을 주고, 모범 답안과 쓴 표현을 보여준다. 범위: 전체 / 북마크한 표현만 / 레슨별.
-- 탭 순서: 오늘 - 레슨 - 인출 연습 - 말해보기 - 북마크 - 기록.
+- 탭 순서: 오늘 - 레슨 - 인출 연습 - 말해보기 - 끄적이기 - 북마크 - 기록.
+- 끄적이기: 배운 표현으로 자유롭게 2~3문장 쓰는 탭(댓글처럼 최신순). localStorage `notes` {id:{id,t,u,text,del}}, 동기화 병합은 u가 최신인 쪽. 글 속 배운 표현은 match로 자동 표시.
 - 북마크: 핵심 표현 옆 ☆로 저장(localStorage `bookmarks`, 키는 `레슨id|표현en`). 표현 en을 바꾸면 기존 북마크가 풀리니 주의.
 - 디자인: Pretendard, 무채색 바탕 + 딥블루 포인트, 말하기 버튼만 코랄.
 
@@ -40,7 +41,7 @@ GitHub Pages 앱: https://bom5252.github.io/english-review/
 - 폰으로 대화 중이면 PC 브라우저 창이 숨겨져 자막·화면을 못 읽는다. 설명란에 스크립트가 없으면 PC에서 하자고 안내.
 
 ## 기기 동기화
-- 앱 기록 탭에서 GitHub 토큰(fine-grained, `Bom5252/english-review-data` 한 곳, Contents read/write)을 넣으면 `progress.json`에 srs·logs·bmMeta·bookmarks를 저장·병합한다.
+- 앱 기록 탭에서 GitHub 토큰(fine-grained, `Bom5252/english-review-data` 한 곳, Contents read/write)을 넣으면 `progress.json`에 srs·logs·bmMeta·bookmarks·notes를 저장·병합한다.
 - 병합: 카드는 seen이 큰 쪽(같으면 due가 늦은 쪽), 기록은 at+prompt 기준 합집합, 북마크는 bmMeta의 t가 최신인 쪽.
 - 주간 피드백 요청이 오면 `english-review-data/progress.json`을 읽어서 최근 7일 logs를 본다.
 
