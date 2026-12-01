@@ -2341,5 +2341,1570 @@
         ]
       }
     ]
+  },
+  {
+    "id": "016",
+    "title": "[ #016 ] 일상을 영어로 말하기 - \"돌아온 후로 계속 바빴다\", \"아직 기회가 없었다\" (완료시제)",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "2XsRJdcFnLU",
+    "durationSec": 621,
+    "sentences": [
+      {
+        "ko": "지난주 가족 여행 동안 사진을 많이 찍었는데, 돌아온 이후로 꽤 바빠서 아직 확인할 기회가 없었어요.",
+        "en": "I took a lot of pictures during my family trip last week, but I've been pretty busy since I got back and I haven't had a chance to check them yet."
+      }
+    ],
+    "korean": "지난주 가족 여행 동안 사진을 많이 찍었는데, 돌아온 이후로 꽤 바빠서 아직 확인할 기회가 없었어요.",
+    "english": "I took a lot of pictures during my family trip last week, but I've been pretty busy since I got back and I haven't had a chance to check them yet.",
+    "teacherTip": "I've been pretty busy since ~ 와 I haven't had a chance to ~ 는 오늘 꼭 외울 패턴. 소리는 took a lot(투커랏), I've been(v 거의 안 들림), haven't had a(해브낫해러)처럼 이어서.",
+    "sourceNote": "#015와 이어지는 이야기(가족 여행 후). 영어 문장은 영어 자막으로 확인. 한국어는 영상 제목·설명을 바탕으로 영어에 맞춰 적음. 영상 제목에 번호가 없어 순서대로 #016.",
+    "expressions": [
+      {
+        "en": "take (a lot of) pictures",
+        "ko": "사진을 (많이) 찍다",
+        "t": 16,
+        "match": "\\b(take|took|taking|takes) (a lot of |some |a )?(pictures?|photos?)\\b",
+        "note": "한 장이면 take a picture. picture 대신 photo도 되지만 picture가 더 일반적.",
+        "examples": [
+          {
+            "en": "Can you take a picture of us?",
+            "ko": "우리 사진 좀 찍어 줄래?"
+          },
+          {
+            "en": "I took some photos of the sunset.",
+            "ko": "노을 사진 몇 장 찍었어."
+          }
+        ]
+      },
+      {
+        "en": "during ~",
+        "ko": "~ 동안(에) / ~ 중에",
+        "t": 43,
+        "match": "\\b(during|for \\d+)\\b",
+        "note": "'얼마만큼의 시간 동안'이면 for(for 10 years), 어떤 기간 '중에' 일이 있었다면 during.",
+        "examples": [
+          {
+            "en": "I've been teaching English for 10 years.",
+            "ko": "10년째 영어를 가르치고 있어요.",
+            "src": "teacher"
+          },
+          {
+            "en": "I fell asleep during the movie.",
+            "ko": "영화 보다가 잠들었어."
+          }
+        ]
+      },
+      {
+        "en": "I've been pretty busy since ~",
+        "ko": "~ 이후로 (계속) 꽤 바빴어",
+        "t": 144,
+        "match": "\\bsince\\b",
+        "note": "그때부터 지금까지 이어진 얘기라 현재완료(have been). since 부분을 앞에 말해도 됨(4:31). 오늘 꼭 외울 패턴.",
+        "examples": [
+          {
+            "en": "Since I got back, I've been pretty busy.",
+            "ko": "돌아온 이후로 꽤 바빴어.",
+            "src": "teacher"
+          },
+          {
+            "en": "I've been really tired since I started my new job.",
+            "ko": "새 일 시작한 뒤로 계속 피곤해."
+          }
+        ]
+      },
+      {
+        "en": "since I got back",
+        "ko": "돌아온 이후로",
+        "t": 202,
+        "match": "\\b(got|get|gets|getting) back\\b",
+        "note": "since 뒤에는 단순 과거(got back). 돌아온 건 한 번 일어난 일이라 기준 시점이 됨.",
+        "examples": [
+          {
+            "en": "Call me when you get back.",
+            "ko": "돌아오면 전화해."
+          },
+          {
+            "en": "What time did you get back last night?",
+            "ko": "어젯밤에 몇 시에 들어왔어?"
+          }
+        ]
+      },
+      {
+        "en": "I haven't had a chance to ~",
+        "ko": "~할 기회가 없었어 / ~할 틈이 없었어",
+        "t": 341,
+        "match": "\\b(had|have) a chance to\\b",
+        "note": "I don't have a chance to(할 기회가 없다)를 현재완료로: 그때부터 지금까지 계속 없었다. 이해는 한 번만, 그다음은 통째로 외우기.",
+        "examples": [
+          {
+            "en": "I haven't had a chance to read your email yet.",
+            "ko": "아직 네 메일 읽을 틈이 없었어."
+          },
+          {
+            "en": "Did you have a chance to look at my report?",
+            "ko": "내 보고서 볼 시간 있었어?"
+          }
+        ]
+      },
+      {
+        "en": "~ yet",
+        "ko": "아직 (~ 못 했어)",
+        "t": 446,
+        "match": "\\byet\\b",
+        "note": "부정문 끝의 yet = 아직. 질문에 쓰면 '벌써/이제'.",
+        "examples": [
+          {
+            "en": "The package hasn't arrived yet.",
+            "ko": "택배가 아직 안 왔어."
+          },
+          {
+            "en": "Have you eaten yet?",
+            "ko": "밥 먹었어?"
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 일상을 영어로 말하기 ] \"돌아온 후로 계속 바빴다\", \"아직 기회가 없었다\" (완료시제)"
+  },
+  {
+    "id": "017",
+    "title": "[ #017 ] 일상을 영어로 말하기 - \"~할게 있어서 ~해달라고 부탁했다\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "tAMrDlcWFtU",
+    "durationSec": 811,
+    "sentences": [
+      {
+        "ko": "며칠 전에 프린트해야 될 게 있었어.",
+        "en": "The other day, I had something that I needed to print out."
+      },
+      {
+        "ko": "근데 내가 집에 프린터가 없거든.",
+        "en": "But I don't have a printer at home."
+      },
+      {
+        "ko": "근데 자기 사무실이 있는 친구가 있는데, 걔한테 프린터가 있어.",
+        "en": "But I have a friend who has his own office and he has a printer."
+      },
+      {
+        "ko": "그래서 걔한테 문서를 첨부해서 이메일을 보내고 프린트해 달라고 부탁했어.",
+        "en": "So I sent him an email with the document and I had him print it out for me."
+      }
+    ],
+    "korean": "며칠 전에 프린트해야 될 게 있었어. 근데 내가 집에 프린터가 없거든. 근데 자기 사무실이 있는 친구가 있는데, 걔한테 프린터가 있어. 그래서 걔한테 문서를 첨부해서 이메일을 보내고 프린트해 달라고 부탁했어.",
+    "english": "The other day, I had something that I needed to print out. But I don't have a printer at home. But I have a friend who has his own office and he has a printer. So I sent him an email with the document and I had him print it out for me.",
+    "teacherTip": "연음은 일부러 하는 게 아니라 빨리 이어서 말하다 보니 생기는 것. I had something that I needed to ~, I have a friend who ~, I had someone do something for me 세 패턴을 외우자.",
+    "sourceNote": "영어 문장은 영상 자막(한국어·영어 수동 자막)으로 확인. 자막의 'printed out'은 선생님 설명대로 'print it out'. 한국어는 설명란 문장을 영어에 맞춰 나눔. 영상 제목에 번호가 없어 순서대로 #017.",
+    "expressions": [
+      {
+        "en": "the other day",
+        "ko": "며칠 전에 / 얼마 전에",
+        "t": 29,
+        "match": "\\bthe other day\\b",
+        "note": "정확히 며칠 전인지와 상관없이 '얼마 전에'.",
+        "examples": [
+          {
+            "en": "I saw your brother at the mall the other day.",
+            "ko": "며칠 전에 쇼핑몰에서 너희 형 봤어."
+          },
+          {
+            "en": "The other day, my car broke down on the highway.",
+            "ko": "얼마 전에 고속도로에서 차가 고장 났어."
+          }
+        ]
+      },
+      {
+        "en": "I had something that I needed to ~",
+        "ko": "~해야 될 게 있었어",
+        "t": 42,
+        "match": "\\b(had|have) something (that I (needed|need) )?to\\b",
+        "note": "정말 많이 쓰는 관계절 문맥. had to를 또 쓰면 had가 겹쳐 어색해서 needed to. 짧게는 I had something to ~(~할 게 있었어).",
+        "examples": [
+          {
+            "en": "I had something to print out.",
+            "ko": "프린트할 게 있었어.",
+            "src": "teacher"
+          },
+          {
+            "en": "I have something that I need to tell you.",
+            "ko": "너한테 꼭 말해야 할 게 있어."
+          }
+        ]
+      },
+      {
+        "en": "print out",
+        "ko": "출력하다 / 뽑다",
+        "t": 99,
+        "match": "\\bprint(ed)? (it |this |them )?out\\b",
+        "note": "대명사(it)는 print와 out 사이에: print it out.",
+        "examples": [
+          {
+            "en": "Can you print out the boarding pass for me?",
+            "ko": "탑승권 좀 뽑아 줄래?"
+          },
+          {
+            "en": "I printed out the map just in case.",
+            "ko": "혹시 몰라서 지도를 뽑아 왔어."
+          }
+        ]
+      },
+      {
+        "en": "I have a friend who ~",
+        "ko": "~하는 친구가 있어",
+        "t": 246,
+        "match": "\\ba friend who\\b",
+        "note": "who 뒤 내용의 주어가 바로 그 친구. who has his own(후해지즈오운)처럼 h를 살짝 생략하며 이어서.",
+        "examples": [
+          {
+            "en": "I have a friend who lives in Vancouver.",
+            "ko": "밴쿠버에 사는 친구가 있어."
+          },
+          {
+            "en": "I have a friend who works at a hospital.",
+            "ko": "병원에서 일하는 친구가 있어."
+          }
+        ]
+      },
+      {
+        "en": "his own office",
+        "ko": "자기(만의) 사무실",
+        "t": 273,
+        "match": "\\b(his|her|my|their|your) own\\b",
+        "note": "소유격 + own = 자기만의.",
+        "examples": [
+          {
+            "en": "She finally has her own room.",
+            "ko": "걔 드디어 자기 방이 생겼어."
+          },
+          {
+            "en": "I want to start my own business someday.",
+            "ko": "언젠가 내 사업을 하고 싶어."
+          }
+        ]
+      },
+      {
+        "en": "send ~ an email with ~",
+        "ko": "~를 첨부해서 이메일을 보내다",
+        "t": 381,
+        "match": "\\b(sent|send) (him|her|me|you|them) an email\\b",
+        "note": "attach를 안 써도 with the document라고 하면 첨부해서 보냈다는 걸 다 이해함.",
+        "examples": [
+          {
+            "en": "I'll send you an email with the details.",
+            "ko": "자세한 내용 넣어서 메일 보낼게."
+          },
+          {
+            "en": "She sent me an email with some photos.",
+            "ko": "걔가 사진 몇 장 넣어서 메일 보냈어."
+          }
+        ]
+      },
+      {
+        "en": "I had someone do something (for me)",
+        "ko": "~에게 ~해 달라고 했다 (부탁했다 / 시켰다)",
+        "t": 441,
+        "match": "\\bhad (him|her|them|someone|my \\w+|the \\w+) \\w+",
+        "note": "누군가 무엇을 했는데 내가 그 상황을 만든 것. for me가 붙으면 부탁해서 한 일이라는 느낌.",
+        "examples": [
+          {
+            "en": "I had my sister pick me up from the airport.",
+            "ko": "언니한테 공항으로 데리러 와 달라고 했어."
+          },
+          {
+            "en": "I had the mechanic check my tires.",
+            "ko": "정비사한테 타이어 점검을 맡겼어."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "일상을 영어로 말하기 \"~할게 있어서 ~해달라고 부탁했다\" [ 기초영어회화 ]"
+  },
+  {
+    "id": "018",
+    "title": "[ #018 ] 일상을 영어로 말하기 - 기대하고 있던 영화를 봤어 - 너무 실망했어 - 너무 기대가 컸던 것 같아",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "XEApNFE-n7U",
+    "durationSec": 411,
+    "sentences": [
+      {
+        "ko": "어젯밤에 영화 보러 극장에 갔어.",
+        "en": "I went to the movies last night."
+      },
+      {
+        "ko": "그리고 정말 기대하고 있던 영화를 봤어.",
+        "en": "And I saw a movie that I was really looking forward to."
+      },
+      {
+        "ko": "근데 너무 실망했어.",
+        "en": "But I was so disappointed."
+      },
+      {
+        "ko": "내가 기대를 너무 많이 했던 것 같아.",
+        "en": "I think I had my hopes up too high."
+      }
+    ],
+    "korean": "어젯밤에 영화 보러 극장에 갔어. 그리고 정말 기대하고 있던 영화를 봤어. 근데 너무 실망했어. 내가 기대를 너무 많이 했던 것 같아.",
+    "english": "I went to the movies last night. And I saw a movie that I was really looking forward to. But I was so disappointed. I think I had my hopes up too high.",
+    "teacherTip": "'기대가 컸다'는 I had my hopes up (too high). 실망은 내가 disappointed, 영화가 disappointing.",
+    "sourceNote": "영어 문장은 영상 6:25 화면 자막으로 확인(화면의 foward 오타는 forward로). 1번은 last night 대신 yesterday도 가능. 자막이 없는 영상이라 표현별 영상 시간은 없음. 영상 제목에 번호가 없어 순서대로 #018.",
+    "expressions": [
+      {
+        "en": "go to the movies",
+        "ko": "영화 보러 (극장에) 가다",
+        "match": "\\b(go|went|going) to the movies\\b",
+        "note": "극장에 영화 보러 가는 것. last night 대신 yesterday도 됨.",
+        "examples": [
+          {
+            "en": "Do you want to go to the movies this weekend?",
+            "ko": "이번 주말에 영화 보러 갈래?"
+          },
+          {
+            "en": "We went to the movies after dinner.",
+            "ko": "저녁 먹고 영화 보러 갔어."
+          }
+        ]
+      },
+      {
+        "en": "a movie that I was really looking forward to",
+        "ko": "정말 기대하고 있던 영화",
+        "match": "\\blook(ing|ed)? forward to\\b",
+        "note": "look forward to = (즐거운 일을) 기다리다, 기대하다. 관계절 끝의 to를 빼면 안 됨(#006의 a place that I often go to와 같은 원리).",
+        "examples": [
+          {
+            "en": "I'm really looking forward to the weekend.",
+            "ko": "주말이 정말 기다려져."
+          },
+          {
+            "en": "This is the concert that I've been looking forward to.",
+            "ko": "이게 내가 기다려 온 콘서트야."
+          }
+        ]
+      },
+      {
+        "en": "I was so disappointed",
+        "ko": "너무 실망했어",
+        "match": "\\bdisappoint(ed|ing)\\b",
+        "note": "내가 실망했으면 disappointed, 영화가 실망스러웠으면 disappointing(#004 surprised / surprising과 같은 원리).",
+        "examples": [
+          {
+            "en": "The ending was a little disappointing.",
+            "ko": "결말이 좀 실망스러웠어."
+          },
+          {
+            "en": "She was disappointed that you didn't come.",
+            "ko": "네가 안 와서 걔 실망했어."
+          }
+        ]
+      },
+      {
+        "en": "have my hopes up (too high)",
+        "ko": "기대를 (너무 많이) 하다",
+        "match": "\\b(had|have|get|got|getting) (my|your|his|her|our) hopes up\\b",
+        "note": "have / get 누구의 hopes up = 기대를 하다(화면 설명). too high를 붙이면 '너무 크게'.",
+        "examples": [
+          {
+            "en": "Don't get your hopes up too high.",
+            "ko": "너무 기대하지 마."
+          },
+          {
+            "en": "I got my hopes up, but I didn't get the job.",
+            "ko": "기대했는데 그 일자리 못 구했어."
+          }
+        ]
+      },
+      {
+        "en": "I think I ~",
+        "ko": "~했던 것 같아",
+        "match": "\\bI think I\\b",
+        "note": "단정하지 않고 '~인 것 같아'. #009 I think I bought ~와 같은 말.",
+        "examples": [
+          {
+            "en": "I think I left my wallet at home.",
+            "ko": "지갑을 집에 두고 온 것 같아."
+          },
+          {
+            "en": "I think I caught a cold.",
+            "ko": "감기 걸린 것 같아."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 일상을 영어로 말하기 ] 기대하고 있던 영화를 봤어 - 너무 실망했어 - 너무 기대가 컸던 것 같아"
+  },
+  {
+    "id": "019",
+    "title": "[ #019 ] 일상을 영어로 말하기 - \"평생 한국에서 살았는데 이 더운 날씨는 도저히 적응이 안돼.\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "NWPKIAZqeUI",
+    "durationSec": 303,
+    "sentences": [
+      {
+        "ko": "평생 한국에서 살아왔는데 이 더운 날씨에는 도저히 적응이 안 돼.",
+        "en": "I've been living my entire life in Korea but I just can't get used to this heat."
+      }
+    ],
+    "korean": "평생 한국에서 살아왔는데 이 더운 날씨에는 도저히 적응이 안 돼.",
+    "english": "I've been living my entire life in Korea but I just can't get used to this heat.",
+    "teacherTip": "'도저히 ~ 못 하겠다'는 I just can't ~ 또는 I can never ~. 다만 just = 도저히로 외우지 말고 이런 문맥에서 이렇게 쓴다고 기억하자.",
+    "sourceNote": "영어 문장은 영상 3:35 화면 자막으로 확인. 화면에 대안으로 I can never get used to this heat.도 나옴(4번 표현 예문에 넣음). 표현 시간은 한국어 자동 자막 기준. 영상 제목에 번호가 없어 순서대로 #019.",
+    "expressions": [
+      {
+        "en": "I've been living ~",
+        "ko": "(지금까지 계속) ~에 살고 있어",
+        "t": 10,
+        "match": "\\b(I've|I have) been \\w+ing\\b",
+        "note": "진행형 없이 I've lived도 됨(0:18). 빨리 이어 말하면 I've의 v는 거의 안 들림.",
+        "examples": [
+          {
+            "en": "I've been living in Canada for three years.",
+            "ko": "캐나다에 3년째 살고 있어."
+          },
+          {
+            "en": "I've been working here since 2020.",
+            "ko": "2020년부터 여기서 일하고 있어."
+          }
+        ]
+      },
+      {
+        "en": "my entire life",
+        "ko": "평생",
+        "t": 71,
+        "match": "\\b(my|his|her|your) (entire|whole) life\\b",
+        "note": "entire 대신 whole도 많이 씀.",
+        "examples": [
+          {
+            "en": "I've lived in this town my whole life.",
+            "ko": "평생 이 동네에서 살았어."
+          },
+          {
+            "en": "She's been a vegetarian her entire life.",
+            "ko": "걔는 평생 채식주의자야."
+          }
+        ]
+      },
+      {
+        "en": "get used to ~",
+        "ko": "~에 적응하다 / 익숙해지다",
+        "t": 103,
+        "match": "\\b(get|got|getting) used to\\b",
+        "note": "get used to가 하나의 동사처럼 쓰임.",
+        "examples": [
+          {
+            "en": "It took me a month to get used to my new job.",
+            "ko": "새 일에 적응하는 데 한 달 걸렸어."
+          },
+          {
+            "en": "You'll get used to it soon.",
+            "ko": "금방 익숙해질 거야."
+          }
+        ]
+      },
+      {
+        "en": "I just can't ~",
+        "ko": "도저히 ~ 못 하겠어",
+        "t": 116,
+        "match": "\\b(just can't|can never)\\b",
+        "note": "just가 '아무리 해도 안 된다'를 강조 → 이 문맥에선 '도저히'. I can never ~라고 하면 지금뿐 아니라 앞으로도 가망이 없다는 느낌(2:44). never가 이미 부정이라 can't가 아니라 can.",
+        "examples": [
+          {
+            "en": "I can never get used to this heat.",
+            "ko": "이 더위에는 절대 적응을 못 하겠어.",
+            "src": "teacher"
+          },
+          {
+            "en": "I just can't wake up early on Mondays.",
+            "ko": "월요일엔 도저히 일찍 못 일어나겠어."
+          }
+        ]
+      },
+      {
+        "en": "this heat",
+        "ko": "이 더위 (이 더운 날씨)",
+        "t": 148,
+        "match": "\\bthis (heat|cold|weather)\\b",
+        "note": "heat는 '열기'인데 더운 날씨를 그냥 heat라고 해도 됨.",
+        "examples": [
+          {
+            "en": "I can't sleep in this heat.",
+            "ko": "이 더위에 잠을 못 자겠어."
+          },
+          {
+            "en": "How do you stay warm in this cold?",
+            "ko": "이 추위에 어떻게 따뜻하게 지내?"
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 일상을 영어로 말하기 ] \"평생 한국에서 살았는데 이 더운 날씨는 도저히 적응이 안돼.\""
+  },
+  {
+    "id": "020",
+    "title": "[ #020 ] 일상을 영어로 말하기 - 때때로, 가끔가다 한번씩, 1년 내내, 24시간 하는 곳",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "AqNSbm2ADF0",
+    "durationSec": 1034,
+    "sentences": [
+      {
+        "ko": "저는 빨래방을 때때로 이용해요.",
+        "en": "I go to the laundromat from time to time."
+      },
+      {
+        "ko": "제가 가는 곳은 24시간 하는 곳인데, 거기는 모든 것이 자동화돼 있어서 거기서 일하는 직원이 없어요.",
+        "en": "The one I go to is a 24-hour place and everything there is automated so they don't have any staff working there."
+      },
+      {
+        "ko": "사장님만 다 잘되고 있는지 확인하고 청소하러 가끔가다 한 번씩 들르기만 해요.",
+        "en": "Just the owner comes by every once in a while to check up on things and clean (up)."
+      },
+      {
+        "ko": "그래서 저는 거기가 1년 내내 운영한다고 생각했는데 아니었어요.",
+        "en": "So I was under the impression that they were open all year round but I was wrong."
+      },
+      {
+        "ko": "며칠 전에 갔을 때 여름휴가로 닫았더라고요.",
+        "en": "When I went there a couple of days ago, they were closed for summer vacation."
+      }
+    ],
+    "korean": "저는 빨래방을 때때로 이용해요. 제가 가는 곳은 24시간 하는 곳인데, 거기는 모든 것이 자동화돼 있어서 거기서 일하는 직원이 없어요. 사장님만 다 잘되고 있는지 확인하고 청소하러 가끔가다 한 번씩 들르기만 해요. 그래서 저는 거기가 1년 내내 운영한다고 생각했는데 아니었어요. 며칠 전에 갔을 때 여름휴가로 닫았더라고요.",
+    "english": "I go to the laundromat from time to time. The one I go to is a 24-hour place and everything there is automated so they don't have any staff working there. Just the owner comes by every once in a while to check up on things and clean (up). So I was under the impression that they were open all year round but I was wrong. When I went there a couple of days ago, they were closed for summer vacation.",
+    "teacherTip": "I was under the impression that ~(~인 줄 알았어)는 정말 많이 쓴다. go to the + 시설, check up on things는 하나의 동사처럼 외우자. 24-hour place는 #006 복습.",
+    "sourceNote": "영어 문장은 영상 설명란·고정 댓글의 영어 지문으로 확인. 영상 앞부분(0:00~4:41)은 지난 강의 숙제 답안이라 제외. 표현 시간은 한국어 자동 자막 기준. 영상 제목에 번호가 없어 순서대로 #020.",
+    "expressions": [
+      {
+        "en": "go to the laundromat",
+        "ko": "빨래방에 가다 (이용하다)",
+        "t": 334,
+        "match": "\\b(go|goes|went|going) to the \\w+",
+        "note": "살면서 자연스럽게 가서 이용하는 시설은 go to the + 장소를 하나의 동사처럼 기억(#002 the park과 같은 원리).",
+        "examples": [
+          {
+            "en": "I go to the gym three times a week.",
+            "ko": "일주일에 세 번 헬스장 가."
+          },
+          {
+            "en": "I need to go to the dentist tomorrow.",
+            "ko": "내일 치과 가야 해."
+          }
+        ]
+      },
+      {
+        "en": "from time to time",
+        "ko": "때때로",
+        "t": 430,
+        "match": "\\bfrom time to time\\b",
+        "note": "우리말 '때때로'와 어감이 가장 비슷한 표현.",
+        "examples": [
+          {
+            "en": "I still think about him from time to time.",
+            "ko": "아직도 때때로 그 사람 생각이 나."
+          },
+          {
+            "en": "We have lunch together from time to time.",
+            "ko": "우리 가끔 같이 점심 먹어."
+          }
+        ]
+      },
+      {
+        "en": "The one I go to is ~",
+        "ko": "내가 가는 곳은 ~",
+        "t": 448,
+        "match": "\\bthe one (I|you|we) \\w+",
+        "note": "the one = 여러 빨래방 중 '그곳'. I go to 앞에 that이 생략된 관계절.",
+        "examples": [
+          {
+            "en": "The one I bought last year still works fine.",
+            "ko": "작년에 산 건 아직 잘 돼."
+          },
+          {
+            "en": "Which café? The one we went to on Sunday?",
+            "ko": "어느 카페? 일요일에 간 데?"
+          }
+        ]
+      },
+      {
+        "en": "they don't have any staff",
+        "ko": "(그곳에) 직원이 없어",
+        "t": 566,
+        "match": "\\b(don't|doesn't) have any\\b",
+        "note": "시설이나 가게를 they로 가리켜 '그곳엔 ~가 있다 / 없다'고 말함.",
+        "examples": [
+          {
+            "en": "They don't have any parking, so take the bus.",
+            "ko": "거기 주차장이 없으니까 버스 타."
+          },
+          {
+            "en": "This café doesn't have any outlets.",
+            "ko": "이 카페엔 콘센트가 없어."
+          }
+        ]
+      },
+      {
+        "en": "come by",
+        "ko": "(잠깐) 들르다",
+        "t": 626,
+        "match": "\\b(come|comes|came|coming) by\\b",
+        "note": "#002 stop by와 비슷한 '들르다'.",
+        "examples": [
+          {
+            "en": "Feel free to come by anytime.",
+            "ko": "언제든 들러."
+          },
+          {
+            "en": "My mom came by this morning with some food.",
+            "ko": "엄마가 아침에 음식 갖고 들르셨어."
+          }
+        ]
+      },
+      {
+        "en": "every once in a while",
+        "ko": "가끔가다 한 번씩 / 어쩌다 한 번씩",
+        "t": 635,
+        "match": "\\bevery once in a while\\b",
+        "note": "sometimes보다 '어쩌다 한 번씩'에 가까운 느낌.",
+        "examples": [
+          {
+            "en": "I eat fast food every once in a while.",
+            "ko": "가끔가다 한 번씩 패스트푸드 먹어."
+          },
+          {
+            "en": "Every once in a while, it's nice to have a lazy day.",
+            "ko": "가끔은 늘어지는 날도 좋지."
+          }
+        ]
+      },
+      {
+        "en": "check up on things",
+        "ko": "다 잘되고 있는지 확인하다",
+        "t": 674,
+        "match": "\\bcheck(ing|ed|s)? up on\\b",
+        "note": "하나의 동사처럼 외우기. 사람에게 쓰면 '잘 지내는지 확인하다'(check up on them, 11:40).",
+        "examples": [
+          {
+            "en": "I called my grandma to check up on her.",
+            "ko": "할머니 잘 지내시나 전화드렸어.",
+            "src": "teacher-based"
+          },
+          {
+            "en": "Can you check up on the kids while I'm out?",
+            "ko": "나 나가 있는 동안 애들 좀 봐줄래?"
+          }
+        ]
+      },
+      {
+        "en": "I was under the impression that ~",
+        "ko": "~인 줄 알았어",
+        "t": 742,
+        "match": "\\bunder the impression\\b",
+        "note": "누가 직접 말해준 게 아니라 보고 들은 걸로 내 나름대로 그렇게 알고 있었다는 것. 이 레슨에서 가장 중요한 표현.",
+        "examples": [
+          {
+            "en": "I was under the impression that you were coming with us.",
+            "ko": "너도 같이 가는 줄 알았어."
+          },
+          {
+            "en": "She was under the impression that the meeting was canceled.",
+            "ko": "걔는 회의가 취소된 줄 알았대."
+          }
+        ]
+      },
+      {
+        "en": "all year round",
+        "ko": "1년 내내",
+        "t": 806,
+        "match": "\\ball year( round)?\\b",
+        "note": "all year만 해도 되지만 round를 붙이면 쉬지 않고 계속이라는 강조.",
+        "examples": [
+          {
+            "en": "You can ski there all year round.",
+            "ko": "거기선 1년 내내 스키 탈 수 있어."
+          },
+          {
+            "en": "It's warm all year round in Hawaii.",
+            "ko": "하와이는 1년 내내 따뜻해."
+          }
+        ]
+      },
+      {
+        "en": "I was wrong",
+        "ko": "아니었어 / 내가 잘못 생각했어",
+        "t": 851,
+        "match": "\\b(I was|you were|I'm) wrong\\b",
+        "note": "직역은 '내가 틀렸었다'. 앞의 under the impression과 이어서 '근데 아니더라고'.",
+        "examples": [
+          {
+            "en": "I thought it would rain, but I was wrong.",
+            "ko": "비 올 줄 알았는데 아니었어."
+          },
+          {
+            "en": "Sorry, I was wrong about that.",
+            "ko": "미안, 그건 내가 잘못 알았어."
+          }
+        ]
+      },
+      {
+        "en": "closed for summer vacation",
+        "ko": "여름휴가로 문을 닫은",
+        "t": 893,
+        "match": "\\bclosed for\\b",
+        "note": "closed for + 이유 = ~로 문을 닫은 / 막힌.",
+        "examples": [
+          {
+            "en": "The office is closed for the holidays.",
+            "ko": "사무실이 연휴라 쉬어요."
+          },
+          {
+            "en": "The road was closed for repairs.",
+            "ko": "도로가 공사로 막혀 있었어."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 일상을 영어로 말하기 ] 때때로, 가끔가다 한번씩, 1년 내내, 24시간 하는 곳"
+  },
+  {
+    "id": "021",
+    "title": "[ #021 ] 일상을 영어로 말하기 - \"해본 사람은 얼마나 힘든지 알아요\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "IPx9_EqnUIM",
+    "durationSec": 711,
+    "sentences": [
+      {
+        "ko": "오늘 이케아에 다녀왔어요.",
+        "en": "I went to IKEA today."
+      },
+      {
+        "ko": "구체적으로 뭐뭐 살지 정하고 갔는데, 딱 계획했던 것만 사는 게 얼마나 어려운지 이케아에 가본 사람이라면 누구나 알 거예요.",
+        "en": "I had a specific list of things to buy but anyone who has been to IKEA knows how hard it is to stick to a shopping list."
+      },
+      {
+        "ko": "결국 계획에 없던 걸 몇 가지 사긴 했는데 그렇게 심하게 하진 않았어요.",
+        "en": "I did end up buying a few things that I wasn't planning to but I didn't get too carried away."
+      }
+    ],
+    "korean": "오늘 이케아에 다녀왔어요. 구체적으로 뭐뭐 살지 정하고 갔는데, 딱 계획했던 것만 사는 게 얼마나 어려운지 이케아에 가본 사람이라면 누구나 알 거예요. 결국 계획에 없던 걸 몇 가지 사긴 했는데 그렇게 심하게 하진 않았어요.",
+    "english": "I went to IKEA today. I had a specific list of things to buy but anyone who has been to IKEA knows how hard it is to stick to a shopping list. I did end up buying a few things that I wasn't planning to but I didn't get too carried away.",
+    "teacherTip": "'~해본 사람은 누구나 얼마나 ~한지 안다'는 anyone who has been to ~ knows how hard it is to ~. 계획대로만 사는 건 stick to a shopping list, 오버는 get carried away.",
+    "sourceNote": "영어 문장은 영상 설명란의 영어 지문으로 확인. 자막이 없는 영상이라 표현별 영상 시간은 없음(3번 연속 듣기 10:42). 영상 제목에 번호가 없어 순서대로 #021.",
+    "expressions": [
+      {
+        "en": "a list of things to buy",
+        "ko": "살 것 목록",
+        "match": "\\blist of\\b",
+        "note": "things to buy = 살 것들(#009 so many things to buy). specific을 넣으면 '구체적으로 정해둔'.",
+        "examples": [
+          {
+            "en": "I made a list of things to pack for the trip.",
+            "ko": "여행 짐 쌀 것 목록을 만들었어."
+          },
+          {
+            "en": "Do you have a list of people coming to the party?",
+            "ko": "파티 오는 사람 명단 있어?"
+          }
+        ]
+      },
+      {
+        "en": "anyone who ~",
+        "ko": "~하는 사람이라면 누구나",
+        "match": "\\banyone who\\b",
+        "note": "who 뒤 동사는 anyone에 맞춰 단수(has, knows).",
+        "examples": [
+          {
+            "en": "Anyone who has been to Paris will tell you it's beautiful.",
+            "ko": "파리에 가본 사람은 누구나 아름답다고 할 거야."
+          },
+          {
+            "en": "Anyone who knows him likes him.",
+            "ko": "걔를 아는 사람은 다 걔를 좋아해."
+          }
+        ]
+      },
+      {
+        "en": "has been to ~",
+        "ko": "~에 가본 적 있다",
+        "match": "\\b(has|have|haven't|hasn't|I've)( you)? (ever )?been to\\b",
+        "note": "가봤다는 경험은 현재완료 been to.",
+        "examples": [
+          {
+            "en": "Have you ever been to Japan?",
+            "ko": "일본 가본 적 있어?"
+          },
+          {
+            "en": "I've been to that restaurant twice.",
+            "ko": "그 식당 두 번 가봤어."
+          }
+        ]
+      },
+      {
+        "en": "how hard it is to ~",
+        "ko": "~하는 게 얼마나 어려운지",
+        "match": "\\bhow (hard|easy|difficult|expensive) it is to\\b",
+        "note": "know, see 같은 동사 뒤에 붙여서 '얼마나 ~한지'.",
+        "examples": [
+          {
+            "en": "You don't know how hard it is to wake up at 5.",
+            "ko": "5시에 일어나는 게 얼마나 힘든지 몰라."
+          },
+          {
+            "en": "I was surprised how easy it is to make bread at home.",
+            "ko": "집에서 빵 만드는 게 얼마나 쉬운지 놀랐어."
+          }
+        ]
+      },
+      {
+        "en": "stick to ~",
+        "ko": "~를 지키다 / ~에서 벗어나지 않다",
+        "match": "\\b(stick|sticking|stuck) to\\b",
+        "note": "stick to a shopping list = 장 볼 목록대로만 사다.",
+        "examples": [
+          {
+            "en": "I'm trying to stick to my budget this month.",
+            "ko": "이번 달엔 예산을 지키려고 해."
+          },
+          {
+            "en": "It's hard to stick to a diet during the holidays.",
+            "ko": "연휴엔 다이어트 지키기가 힘들어."
+          }
+        ]
+      },
+      {
+        "en": "I did end up ~ing",
+        "ko": "결국 ~하긴 했어",
+        "match": "\\bend(ed)? up \\w+ing\\b",
+        "note": "end up ~ing = 결국 ~하게 되다. did를 넣으면 '~하긴 했다'는 강조.",
+        "examples": [
+          {
+            "en": "We ended up staying until midnight.",
+            "ko": "결국 자정까지 있었어."
+          },
+          {
+            "en": "I did end up calling her, but she didn't answer.",
+            "ko": "결국 전화하긴 했는데 안 받더라."
+          }
+        ]
+      },
+      {
+        "en": "things that I wasn't planning to (buy)",
+        "ko": "계획에 없던 것",
+        "match": "\\b(wasn't|was|were|weren't)( you)? planning to\\b",
+        "note": "planning to 뒤의 buy는 앞에서 말했으니 생략.",
+        "examples": [
+          {
+            "en": "I wasn't planning to go out tonight.",
+            "ko": "오늘 밤엔 나갈 계획이 없었어."
+          },
+          {
+            "en": "Were you planning to tell me?",
+            "ko": "나한테 말할 생각이었어?"
+          }
+        ]
+      },
+      {
+        "en": "get (too) carried away",
+        "ko": "(신나서) 너무 오버하다 / 도를 넘다",
+        "match": "\\bcarried away\\b",
+        "note": "흥분하거나 신나서 정도를 넘어서는 것. 쇼핑, 먹는 것, 말 등에 두루 씀.",
+        "examples": [
+          {
+            "en": "I got carried away and ordered way too much food.",
+            "ko": "신나서 음식을 너무 많이 시켰어."
+          },
+          {
+            "en": "Don't get too carried away at the sale.",
+            "ko": "세일이라고 너무 오버하지 마."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 기초영어회화 / 일상을 영어로 말하기 ] \"해본 사람은 얼마나 힘든지 알아요\""
+  },
+  {
+    "id": "022",
+    "title": "[ #022 ] 일상을 영어로 말하기 - \"곧 생일인 친구 줄 선물을 샀어요\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "53ixe6DKm9k",
+    "durationSec": 655,
+    "sentences": [
+      {
+        "ko": "곧 생일인 친구가 있어서 어제 나가서 친구 줄 선물을 샀어요.",
+        "en": "I have a friend whose birthday is coming up and yesterday I went out and got him a gift."
+      },
+      {
+        "ko": "사실 걔 생일은 다음 달인데, 곧 해외 출장을 가서 떠나기 전에 주고 싶었어요.",
+        "en": "Actually, his birthday is next month but he's going overseas on business soon so I wanted to give it to him before he left."
+      }
+    ],
+    "korean": "곧 생일인 친구가 있어서 어제 나가서 친구 줄 선물을 샀어요. 사실 걔 생일은 다음 달인데, 곧 해외 출장을 가서 떠나기 전에 주고 싶었어요.",
+    "english": "I have a friend whose birthday is coming up and yesterday I went out and got him a gift. Actually, his birthday is next month but he's going overseas on business soon so I wanted to give it to him before he left.",
+    "teacherTip": "'곧 생일인 친구'는 a friend whose birthday is coming up. '누구 줄 선물을 샀다'는 got him a gift.",
+    "sourceNote": "영어 문장은 영상 9:30 화면 자막으로 확인. 자막이 없는 영상이라 표현별 영상 시간은 없음(설명 시작 0:27). 영상 제목에 번호가 없어 순서대로 #022.",
+    "expressions": [
+      {
+        "en": "a friend whose birthday is ~",
+        "ko": "생일이 ~인 친구",
+        "match": "\\bwhose\\b",
+        "note": "친구'의' 생일이라 who가 아니라 whose. #017 I have a friend who ~와 같이 기억하기.",
+        "examples": [
+          {
+            "en": "I have a coworker whose wife is a doctor.",
+            "ko": "아내가 의사인 회사 동료가 있어."
+          },
+          {
+            "en": "That's the guy whose dog bit me.",
+            "ko": "저 사람이 자기 개가 나를 문 사람이야."
+          }
+        ]
+      },
+      {
+        "en": "coming up",
+        "ko": "곧 다가오는",
+        "match": "\\bcoming up\\b",
+        "note": "생일, 시험, 휴가처럼 다가오는 일에.",
+        "examples": [
+          {
+            "en": "My exams are coming up next week.",
+            "ko": "다음 주에 시험이 다가와."
+          },
+          {
+            "en": "Do you have any plans for the long weekend coming up?",
+            "ko": "다가오는 연휴에 계획 있어?"
+          }
+        ]
+      },
+      {
+        "en": "go out and ~",
+        "ko": "나가서 ~하다",
+        "match": "\\b(went|go|going) out and\\b",
+        "note": "나가서 무언가를 하고 왔다는 흐름.",
+        "examples": [
+          {
+            "en": "Let's go out and get some fresh air.",
+            "ko": "나가서 바람 좀 쐬자."
+          },
+          {
+            "en": "I went out and bought some groceries.",
+            "ko": "나가서 장 좀 봤어."
+          }
+        ]
+      },
+      {
+        "en": "get him a gift",
+        "ko": "그한테 줄 선물을 사다",
+        "match": "\\b(got|get|getting) (him|her|you|me|them|my \\w+) \\w+",
+        "note": "get 누구 무엇 = 누구에게 줄 무엇을 사다(구하다). buy보다 일상적.",
+        "examples": [
+          {
+            "en": "What should I get my mom for Christmas?",
+            "ko": "엄마 크리스마스 선물 뭐 사 드리지?"
+          },
+          {
+            "en": "I got you a coffee.",
+            "ko": "너 주려고 커피 샀어."
+          }
+        ]
+      },
+      {
+        "en": "Actually, ~",
+        "ko": "사실은 ~",
+        "match": "\\bactually\\b",
+        "note": "앞 말을 보충하거나 바로잡을 때.",
+        "examples": [
+          {
+            "en": "Actually, I've changed my mind.",
+            "ko": "사실 마음 바꿨어."
+          },
+          {
+            "en": "I'm actually from Busan, not Seoul.",
+            "ko": "사실 난 서울이 아니라 부산 출신이야."
+          }
+        ]
+      },
+      {
+        "en": "go overseas on business",
+        "ko": "해외 출장을 가다",
+        "match": "\\b(on business|overseas)\\b",
+        "note": "overseas = 해외로, on business = 업무로(출장).",
+        "examples": [
+          {
+            "en": "My dad often goes overseas on business.",
+            "ko": "아빠가 해외 출장을 자주 가셔."
+          },
+          {
+            "en": "Are you here on business or on vacation?",
+            "ko": "출장으로 오셨어요, 휴가로 오셨어요?"
+          }
+        ]
+      },
+      {
+        "en": "before he left",
+        "ko": "(그가) 떠나기 전에",
+        "match": "\\bbefore (he|she|I|you|we|they) \\w+",
+        "note": "앞이 과거(wanted)라서 before 뒤도 과거(left).",
+        "examples": [
+          {
+            "en": "I wanted to see her before she moved.",
+            "ko": "걔가 이사 가기 전에 보고 싶었어."
+          },
+          {
+            "en": "Finish your homework before you go out.",
+            "ko": "나가기 전에 숙제 끝내."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 일상을 영어로 말하기 ] - \"곧 생일인 친구 줄 선물을 샀어요\""
+  },
+  {
+    "id": "023",
+    "title": "[ #023 ] 일상을 영어로 말하기 - \"얘기하는 것을 좋아하는 이웃\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "CJ9qCauD4l0",
+    "durationSec": 505,
+    "sentences": [
+      {
+        "ko": "저한테 어떤 이웃이 한 명 있는데요.",
+        "en": "I have this neighbor."
+      },
+      {
+        "ko": "여자분이요.",
+        "en": "A woman."
+      },
+      {
+        "ko": "제 나이쯤 되는 것 같은데, 이상하게 제가 어디 나가는 길일 때 저를 멈춰 세워 놓고 그다지 중요하지 않은 이런저런 얘기를 하세요.",
+        "en": "I think she's around my age and she has this really weird habit of stopping me when I'm on my way out to talk about just random things that aren't really that important."
+      },
+      {
+        "ko": "바쁘다고 말해 봤지만 그냥 얘기하는 걸 정말 좋아하시는 것 같아요.",
+        "en": "I've tried telling her that I was busy but I think she just really likes to talk."
+      }
+    ],
+    "korean": "저한테 어떤 이웃이 한 명 있는데요. 여자분이요. 제 나이쯤 되는 것 같은데, 이상하게 제가 어디 나가는 길일 때 저를 멈춰 세워 놓고 그다지 중요하지 않은 이런저런 얘기를 하세요. 바쁘다고 말해 봤지만 그냥 얘기하는 걸 정말 좋아하시는 것 같아요.",
+    "english": "I have this neighbor. A woman. I think she's around my age and she has this really weird habit of stopping me when I'm on my way out to talk about just random things that aren't really that important. I've tried telling her that I was busy but I think she just really likes to talk.",
+    "teacherTip": "이야기를 시작할 때 I have this ~(어떤 ~가 있는데)로 꺼내면 자연스럽다. try ~ing(해 봤다)와 try to ~(하려고 했다)를 구분하자.",
+    "sourceNote": "영어 문장은 영상 설명란·고정 댓글의 영어 내용으로 확인(habbit 오타는 habit으로). 자막이 없는 영상이라 표현별 영상 시간은 없음(설명 시작 0:46, 3번 연속 듣기 7:07). 영상 제목에 번호가 없어 순서대로 #023.",
+    "expressions": [
+      {
+        "en": "I have this ~",
+        "ko": "(얘기 꺼낼 때) 어떤 ~가 있는데",
+        "match": "\\b(have|has|there's) this\\b",
+        "note": "여기서 this는 '이'가 아니라 이야기를 시작하면서 '어떤 ~'이라고 소개하는 말.",
+        "examples": [
+          {
+            "en": "I have this friend who always borrows money.",
+            "ko": "맨날 돈 빌리는 친구가 하나 있는데."
+          },
+          {
+            "en": "There's this café near my office that I love.",
+            "ko": "회사 근처에 내가 좋아하는 카페가 하나 있어."
+          }
+        ]
+      },
+      {
+        "en": "around my age",
+        "ko": "내 나이쯤 / 내 또래",
+        "match": "\\baround (my|your|his|her|our) age\\b",
+        "note": "around = ~쯤(#014 around midnight).",
+        "examples": [
+          {
+            "en": "He looks around my age.",
+            "ko": "그 사람 내 나이쯤 돼 보여."
+          },
+          {
+            "en": "Are there people around your age at work?",
+            "ko": "회사에 네 또래 있어?"
+          }
+        ]
+      },
+      {
+        "en": "have a weird habit of ~ing",
+        "ko": "~하는 이상한 버릇이 있다",
+        "match": "\\bhabit of\\b",
+        "note": "habit of + ~ing. #014 a bad habit 복습.",
+        "examples": [
+          {
+            "en": "He has a habit of biting his nails.",
+            "ko": "걔는 손톱 물어뜯는 버릇이 있어."
+          },
+          {
+            "en": "I have a bad habit of checking my phone in bed.",
+            "ko": "침대에서 폰 보는 나쁜 버릇이 있어."
+          }
+        ]
+      },
+      {
+        "en": "when I'm on my way out",
+        "ko": "(내가) 나가는 길에",
+        "match": "\\bon (my|your|his|her) way out\\b",
+        "note": "#002 on our way back, #013 on my way to work와 같은 패턴.",
+        "examples": [
+          {
+            "en": "Can you take out the trash on your way out?",
+            "ko": "나가는 길에 쓰레기 좀 버려 줄래?"
+          },
+          {
+            "en": "I ran into my boss on my way out.",
+            "ko": "나가다가 상사랑 마주쳤어."
+          }
+        ]
+      },
+      {
+        "en": "random things",
+        "ko": "이런저런 (별것 아닌) 것들",
+        "match": "\\brandom\\b",
+        "note": "random = 딱히 정해지지 않은, 아무거나.",
+        "examples": [
+          {
+            "en": "We just talked about random stuff.",
+            "ko": "그냥 이런저런 얘기했어."
+          },
+          {
+            "en": "He keeps sending me random videos.",
+            "ko": "걔가 자꾸 아무 영상이나 보내."
+          }
+        ]
+      },
+      {
+        "en": "not really that important",
+        "ko": "그다지 중요하지 않은",
+        "match": "(\\bnot|n't) (really )?that \\w+",
+        "note": "that이 '그렇게'라는 뜻으로 정도를 낮춤.",
+        "examples": [
+          {
+            "en": "It's not that important, so don't worry.",
+            "ko": "그렇게 중요한 거 아니니까 걱정 마."
+          },
+          {
+            "en": "The movie wasn't really that scary.",
+            "ko": "영화가 그렇게 무섭진 않았어."
+          }
+        ]
+      },
+      {
+        "en": "I've tried telling her ~",
+        "ko": "~라고 말해 봤어",
+        "match": "\\btried \\w+ing\\b",
+        "note": "try ~ing = 시험 삼아 해보다. try to ~는 '하려고 노력하다'(#014).",
+        "examples": [
+          {
+            "en": "I've tried turning it off and on again.",
+            "ko": "껐다 켜 봤어."
+          },
+          {
+            "en": "Have you tried talking to him?",
+            "ko": "걔랑 얘기는 해 봤어?"
+          }
+        ]
+      },
+      {
+        "en": "she just really likes to talk",
+        "ko": "그냥 얘기하는 걸 정말 좋아해",
+        "match": "\\blikes? to \\w+",
+        "note": "like to ~ = ~하는 걸 좋아하다.",
+        "examples": [
+          {
+            "en": "My dad likes to cook on weekends.",
+            "ko": "아빠는 주말에 요리하는 걸 좋아하셔."
+          },
+          {
+            "en": "I like to take a walk after dinner.",
+            "ko": "저녁 먹고 산책하는 거 좋아해."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] \"얘기하는 것을 좋아하는 이웃\""
+  },
+  {
+    "id": "024",
+    "title": "[ #024 ] 일상을 영어로 말하기 - \"겨울대비 옷장정리\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "-6GTPvpaaas",
+    "durationSec": 532,
+    "sentences": [
+      {
+        "ko": "갑자기 엄청 추워지지 않았어? (갑자기 엄청 추워졌어, 그치?)",
+        "en": "It suddenly got really cold, didn't it?"
+      },
+      {
+        "ko": "특히 아침이랑 저녁에.",
+        "en": "Especially in the mornings and evenings."
+      },
+      {
+        "ko": "낮에는 아직도 꽤 따뜻해지긴 해.",
+        "en": "It still gets pretty warm during the day."
+      },
+      {
+        "ko": "그래서 옷장을 정리할 때가 된 것 같아.",
+        "en": "So, I'm thinking (that) it's time to rotate my wardrobe."
+      },
+      {
+        "ko": "있잖아, 여름 옷 정리하고 추운 날씨 대비하는 거.",
+        "en": "You know, switch out my summer clothes and get ready for the cold weather."
+      },
+      {
+        "ko": "이번 주 중으로 그렇게 해야겠다.",
+        "en": "I think I'm going to do that sometime this week."
+      }
+    ],
+    "korean": "갑자기 엄청 추워지지 않았어? (갑자기 엄청 추워졌어, 그치?) 특히 아침이랑 저녁에. 낮에는 아직도 꽤 따뜻해지긴 해. 그래서 옷장을 정리할 때가 된 것 같아. 있잖아, 여름 옷 정리하고 추운 날씨 대비하는 거. 이번 주 중으로 그렇게 해야겠다.",
+    "english": "It suddenly got really cold, didn't it? Especially in the mornings and evenings. It still gets pretty warm during the day. So, I'm thinking (that) it's time to rotate my wardrobe. You know, switch out my summer clothes and get ready for the cold weather. I think I'm going to do that sometime this week.",
+    "teacherTip": "날씨 변화는 get + 형용사(got cold, gets warm). '옷장 정리'는 rotate my wardrobe, '여름옷 빼고 겨울옷 넣기'는 switch out my summer clothes.",
+    "sourceNote": "영어 문장은 영상 설명란의 영어 내용과 영어 자막으로 확인. 영상에서는 going to를 gonna로 발음. 표현 시간은 자동 자막 기준. 영상 제목에 번호가 없어 순서대로 #024.",
+    "expressions": [
+      {
+        "en": "It got really cold",
+        "ko": "엄청 추워졌어",
+        "t": 34,
+        "match": "\\b(got|gets|get|getting) (really |pretty |so )?(cold|warm|hot|dark)\\b",
+        "note": "get + 형용사 = ~해지다. 날씨가 변하는 걸 말할 때.",
+        "examples": [
+          {
+            "en": "It gets dark early in the winter.",
+            "ko": "겨울엔 일찍 어두워져."
+          },
+          {
+            "en": "It got really hot in the afternoon.",
+            "ko": "오후에 엄청 더워졌어."
+          }
+        ]
+      },
+      {
+        "en": "~, didn't it?",
+        "ko": "~, 그치? / ~하지 않았어?",
+        "t": 62,
+        "match": "\\b(didn't|isn't|wasn't|doesn't) it\\?",
+        "note": "말끝에 붙여 상대에게 동의를 구하는 부가의문문. 앞이 과거면 didn't it?",
+        "examples": [
+          {
+            "en": "That movie was great, wasn't it?",
+            "ko": "그 영화 좋았지, 그치?"
+          },
+          {
+            "en": "It's cold today, isn't it?",
+            "ko": "오늘 춥다, 그치?"
+          }
+        ]
+      },
+      {
+        "en": "especially ~",
+        "ko": "특히 ~",
+        "t": 96,
+        "match": "\\bespecially\\b",
+        "note": "앞 말에 덧붙여 특히 그렇다고 할 때.",
+        "examples": [
+          {
+            "en": "I love fruit, especially strawberries.",
+            "ko": "과일 좋아해, 특히 딸기."
+          },
+          {
+            "en": "Traffic is bad, especially on Fridays.",
+            "ko": "차가 막혀, 특히 금요일에."
+          }
+        ]
+      },
+      {
+        "en": "during the day",
+        "ko": "낮에는 / 낮 동안",
+        "t": 144,
+        "match": "\\bduring the day\\b",
+        "note": "#016 during 복습.",
+        "examples": [
+          {
+            "en": "I'm usually busy during the day.",
+            "ko": "낮에는 보통 바빠."
+          },
+          {
+            "en": "Do you drink coffee during the day?",
+            "ko": "낮에 커피 마셔?"
+          }
+        ]
+      },
+      {
+        "en": "I'm thinking (that) ~",
+        "ko": "~인 것 같아 / ~할까 생각 중이야",
+        "t": 207,
+        "match": "\\bI'm thinking\\b",
+        "note": "I think보다 '지금 막 그런 생각이 드는 중'이라는 느낌.",
+        "examples": [
+          {
+            "en": "I'm thinking of getting a new phone.",
+            "ko": "새 폰 살까 생각 중이야."
+          },
+          {
+            "en": "I'm thinking we should leave early.",
+            "ko": "우리 일찍 나가야 할 것 같아."
+          }
+        ]
+      },
+      {
+        "en": "it's time to ~",
+        "ko": "~할 때가 됐어",
+        "t": 223,
+        "match": "\\bit's time to\\b",
+        "note": "it's time to + 동사.",
+        "examples": [
+          {
+            "en": "It's time to go to bed.",
+            "ko": "잘 시간이야.",
+            "src": "teacher"
+          },
+          {
+            "en": "It's time to eat.",
+            "ko": "밥 먹을 시간이야.",
+            "src": "teacher"
+          }
+        ]
+      },
+      {
+        "en": "rotate my wardrobe",
+        "ko": "옷장 정리하다 (계절 옷 바꾸기)",
+        "t": 240,
+        "match": "\\bwardrobe\\b",
+        "note": "wardrobe = 내가 가진 옷 전체. 옷을 넣는 공간은 closet(4:24). rotate = 돌려가며 바꾸다.",
+        "examples": [
+          {
+            "en": "I need to update my wardrobe for my new job.",
+            "ko": "새 직장 다니려면 옷을 좀 새로 장만해야 해."
+          },
+          {
+            "en": "My wardrobe is full of black clothes.",
+            "ko": "내 옷장은 검은 옷으로 가득해."
+          }
+        ]
+      },
+      {
+        "en": "switch out A (for B)",
+        "ko": "A를 (B로) 바꾸다",
+        "t": 329,
+        "match": "\\bswitch(ed|ing)? out\\b",
+        "note": "switch out something for something = 무엇을 빼고 다른 걸로 바꾸다(5:46).",
+        "examples": [
+          {
+            "en": "I switched out my old tires for winter tires.",
+            "ko": "낡은 타이어를 겨울 타이어로 바꿨어.",
+            "src": "teacher-based"
+          },
+          {
+            "en": "Can we switch out the chicken for tofu?",
+            "ko": "치킨 대신 두부로 바꿀 수 있어요?"
+          }
+        ]
+      },
+      {
+        "en": "get ready for ~",
+        "ko": "~를 준비하다 / 대비하다",
+        "t": 370,
+        "match": "\\b(get|got|getting) ready for\\b",
+        "note": "get ready for + 명사.",
+        "examples": [
+          {
+            "en": "I'm getting ready for my trip.",
+            "ko": "여행 준비하는 중이야."
+          },
+          {
+            "en": "We need to get ready for the meeting.",
+            "ko": "회의 준비해야 해."
+          }
+        ]
+      },
+      {
+        "en": "sometime this week",
+        "ko": "이번 주 중으로 (언젠가)",
+        "t": 403,
+        "match": "\\bsometime (this|next) \\w+",
+        "note": "sometime = 정확히 정하지 않은 언젠가.",
+        "examples": [
+          {
+            "en": "Let's have lunch sometime next week.",
+            "ko": "다음 주 중에 점심 먹자."
+          },
+          {
+            "en": "I'll call you sometime this weekend.",
+            "ko": "이번 주말 중에 전화할게."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] \"겨울대비 옷장정리\""
+  },
+  {
+    "id": "025",
+    "title": "[ #025 ] 일상을 영어로 말하기 - \"끼니를 때우다\", \"귀찮아서 배달시켜먹다\"",
+    "channel": "라이브 아카데미 토들러",
+    "youtubeId": "VuJt7nhZbno",
+    "durationSec": 481,
+    "sentences": [
+      {
+        "ko": "오늘 아침에 일어나서 배가 꽤 고프더라고요.",
+        "en": "I got up this morning and I was feeling pretty hungry."
+      },
+      {
+        "ko": "보통은 한 주 동안 먹고 남은 음식이 좀 있어서 그걸로 대충 때우는데요.",
+        "en": "Usually, I would have some leftovers from other stuff (that) I ate throughout the week and I would just scrounge."
+      },
+      {
+        "ko": "근데 오늘 아침에 보니까 아무것도 없었고, 뭐 해 먹기 귀찮아서 그냥 배달시켜 먹었어요.",
+        "en": "But this morning when I checked, I had nothing and I really didn't feel like cooking anything so I just got something delivered."
+      }
+    ],
+    "korean": "오늘 아침에 일어나서 배가 꽤 고프더라고요. 보통은 한 주 동안 먹고 남은 음식이 좀 있어서 그걸로 대충 때우는데요. 근데 오늘 아침에 보니까 아무것도 없었고, 뭐 해 먹기 귀찮아서 그냥 배달시켜 먹었어요.",
+    "english": "I got up this morning and I was feeling pretty hungry. Usually, I would have some leftovers from other stuff (that) I ate throughout the week and I would just scrounge. But this morning when I checked, I had nothing and I really didn't feel like cooking anything so I just got something delivered.",
+    "teacherTip": "'대충 때우다'는 scrounge, '귀찮아서 안 했다'는 didn't feel like ~ing, '배달시켰다'는 got something delivered. 하나의 표현으로 통째로 외우자.",
+    "sourceNote": "영어 문장은 영상 설명란의 영어 내용으로 확인(pretty 대신 a little, this morning 대신 today도 가능). 표현 시간은 한국어 자동 자막 기준. 영상 제목에 번호가 없어 순서대로 #025.",
+    "expressions": [
+      {
+        "en": "get up",
+        "ko": "(자리에서) 일어나다",
+        "t": 28,
+        "match": "\\b(got|get|gets|getting) up\\b",
+        "note": "wake up은 잠에서 깨는 것, get up은 몸을 일으키는 것.",
+        "examples": [
+          {
+            "en": "I usually get up at 7 on weekdays.",
+            "ko": "평일엔 보통 7시에 일어나."
+          },
+          {
+            "en": "I woke up early but didn't get up until 9.",
+            "ko": "일찍 깼는데 9시까지 안 일어났어."
+          }
+        ]
+      },
+      {
+        "en": "I was feeling pretty hungry",
+        "ko": "배가 좀 고프더라고",
+        "t": 34,
+        "match": "\\bfeeling (pretty |a little |so |really )?\\w+",
+        "note": "I was hungry는 사실을 말하는 것, I was feeling hungry는 내 상태를 스스로 알아차리듯 말하는 느낌(0:43~1:40). 뜻 차이는 거의 없음.",
+        "examples": [
+          {
+            "en": "I'm feeling a little tired today.",
+            "ko": "오늘 좀 피곤하네."
+          },
+          {
+            "en": "Are you feeling better now?",
+            "ko": "이제 좀 나아졌어?"
+          }
+        ]
+      },
+      {
+        "en": "leftovers",
+        "ko": "(먹고) 남은 음식",
+        "t": 111,
+        "match": "\\bleftovers?\\b",
+        "note": "식사하고 남겨둔 음식.",
+        "examples": [
+          {
+            "en": "We had leftovers for dinner.",
+            "ko": "저녁은 남은 음식으로 먹었어."
+          },
+          {
+            "en": "Can I take the leftovers home?",
+            "ko": "남은 거 싸 가도 돼요?"
+          }
+        ]
+      },
+      {
+        "en": "Usually, I would ~",
+        "ko": "보통은 ~할 텐데 (이번엔 아니었어)",
+        "t": 125,
+        "match": "\\b(usually|normally),? I would\\b",
+        "note": "would가 '보통은 이러는데 이번엔 실제로 그렇지 않았다'는 뜻을 품고 있음.",
+        "examples": [
+          {
+            "en": "Usually, I would walk to work, but it was raining.",
+            "ko": "보통은 걸어서 출근하는데 비가 왔어."
+          },
+          {
+            "en": "Normally I would say yes, but I'm too busy this week.",
+            "ko": "평소 같으면 좋다고 할 텐데 이번 주엔 너무 바빠."
+          }
+        ]
+      },
+      {
+        "en": "throughout the week",
+        "ko": "한 주 내내 / 한 주 동안",
+        "t": 165,
+        "match": "\\bthroughout the \\w+",
+        "note": "#005 throughout the rest of the day 복습.",
+        "examples": [
+          {
+            "en": "It rained throughout the weekend.",
+            "ko": "주말 내내 비가 왔어."
+          },
+          {
+            "en": "I snacked throughout the day.",
+            "ko": "하루 종일 군것질했어."
+          }
+        ]
+      },
+      {
+        "en": "scrounge",
+        "ko": "(있는 걸로) 대충 때우다 / 여기저기서 구하다",
+        "t": 192,
+        "match": "\\bscroung(e|ed|ing)\\b",
+        "note": "딱 맞게 준비된 게 아니라 여기저기서 대충 맞춰 쓰는 것. 남은 음식으로 끼니를 때울 때 잘 어울림.",
+        "examples": [
+          {
+            "en": "I scrounged something together for lunch.",
+            "ko": "점심은 이것저것 모아서 대충 때웠어."
+          },
+          {
+            "en": "We scrounged around the kitchen for snacks.",
+            "ko": "부엌을 뒤져서 간식거리를 찾았어."
+          }
+        ]
+      },
+      {
+        "en": "I had nothing",
+        "ko": "아무것도 없었어",
+        "t": 244,
+        "match": "\\b(had|have) nothing\\b",
+        "note": "have nothing (to ~) = ~할 것이 하나도 없다.",
+        "examples": [
+          {
+            "en": "I have nothing to wear to the party.",
+            "ko": "파티에 입고 갈 게 하나도 없어."
+          },
+          {
+            "en": "I had nothing to do, so I went for a walk.",
+            "ko": "할 게 없어서 산책 갔어."
+          }
+        ]
+      },
+      {
+        "en": "didn't feel like ~ing",
+        "ko": "~하기 귀찮았어",
+        "t": 253,
+        "match": "\\bfeel like \\w+ing\\b",
+        "note": "#015 복습. 일상에서 정말 많이 쓰니 꼭 알아두기.",
+        "examples": [
+          {
+            "en": "I didn't feel like going anywhere today.",
+            "ko": "오늘은 아무 데도 가기 싫었어."
+          },
+          {
+            "en": "Do you feel like eating out tonight?",
+            "ko": "오늘 저녁 외식할래?"
+          }
+        ]
+      },
+      {
+        "en": "got something delivered",
+        "ko": "배달시켰어",
+        "t": 308,
+        "match": "\\b(got|get|getting) (something|some food|food|it|pizza) delivered\\b",
+        "note": "내가 배달한 게 아니라 누가 배달하게 만든 것(#017 had him print it out과 같은 원리). 음식이라고 분명히 하려면 got some food delivered(6:04).",
+        "examples": [
+          {
+            "en": "I just got some food delivered.",
+            "ko": "그냥 음식 배달시켰어.",
+            "src": "teacher-based"
+          },
+          {
+            "en": "Let's get pizza delivered tonight.",
+            "ko": "오늘 밤엔 피자 시키자."
+          }
+        ]
+      }
+    ],
+    "videoTitle": "[ 기초영어회화 - 일상을 영어로 말하기 ] - \"끼니를 때우다\", \"귀찮아서 배달시켜먹다\""
   }
 ]
