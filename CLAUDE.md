@@ -45,3 +45,9 @@ GitHub Pages 앱: https://bom5252.github.io/english-review/
 - 병합: 카드는 seen이 큰 쪽(같으면 due가 늦은 쪽), 기록은 at+prompt 기준 합집합, 북마크는 bmMeta의 t가 최신인 쪽.
 - 주간 피드백 요청이 오면 `english-review-data/progress.json`을 읽어서 최근 7일 logs를 본다.
 
+
+## 끄적이기 교정 (사용자가 "끄적인 거 봐줘"라고 할 때)
+- english-review-data에서 git pull → progress.json의 notes 중 del 아니고 fb 없는(또는 n.ed > fb.at) 글을 교정.
+- notes[id].fb = {at, good(잘한 점·쓴 레슨 표현), fixes:[{from,to,why}], better(자연스러운 전체 문장), tip}. 한국어 설명, 원문 의도와 배운 표현은 최대한 살림.
+- 같이 n.u = fb.at 으로 올려야 앱 병합에서 이김. 푸시 직전에 다시 pull해서 다른 기기 변경과 합칠 것.
+- 앱은 원격 문서의 모르는 최상위 키를 보존하지만, 옛 버전 앱(캐시)은 notes를 지울 수 있음 → git 이력에서 복구.

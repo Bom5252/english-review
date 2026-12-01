@@ -42,6 +42,9 @@ a{color:var(--blue)}
 .rings{display:none}
 .big{font-size:clamp(56px,9vw,84px);font-weight:700;line-height:1;letter-spacing:-.05em;color:var(--ink);margin:6px 0 4px;font-variant-numeric:tabular-nums}
 .ko{font-size:clamp(21px,2.6vw,25px);font-weight:700;line-height:1.45;letter-spacing:-.025em;margin:10px 0 16px}
+.fb{margin-top:14px;margin-left:clamp(8px,3vw,28px);padding:14px 16px;border-left:3px solid var(--blue);background:var(--blueSoft);border-radius:0 12px 12px 0}
+.fb-av{width:24px;height:24px;border-radius:50%;background:var(--blue);color:var(--surface);display:inline-grid;place-items:center;font-size:12px;font-weight:700}
+.fb-fixes{display:grid;gap:8px;margin-top:10px}.fb-fix s{color:var(--mute);text-decoration-color:var(--coral)}
 .answer{font-size:clamp(19px,2.3vw,22px);font-weight:600;line-height:1.45;color:var(--blue)}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:7px;background:var(--soft);color:var(--mute);align-self:flex-start}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:18px}
@@ -158,10 +161,11 @@ function mergeIn(r){if(!r)return;
  const rn=r.notes||{};for(const id in rn){if(!notes[id]||(rn[id].u||0)>(notes[id].u||0))notes[id]=rn[id]}LS.set("notes",notes);
  const rm=r.bmMeta||{};for(const k in rm){if(!bmMeta[k]||rm[k].t>bmMeta[k].t)bmMeta[k]=rm[k]}
  LS.set("srs",srs);LS.set("logs",logs);LS.set("bmMeta",bmMeta);rebuildBm()}
+let remoteDoc=null;
 async function pull(){const res=await gh(SYNC_FILE);if(res.status===404){remoteSha=null;return null}
  if(res.status===401||res.status===403)throw new Error("토큰이 맞지 않거나 권한이 없어요. 토큰과 저장소 이름을 확인해 주세요.");
- if(!res.ok)throw new Error("불러오기 실패 ("+res.status+")");const j=await res.json();remoteSha=j.sha;return JSON.parse(b64d(j.content))}
-async function push(){const body={message:"sync "+new Date().toISOString(),content:b64e(JSON.stringify({version:1,updatedAt:new Date().toISOString(),srs,logs,bmMeta,bookmarks:bm,notes},null,1))};if(remoteSha)body.sha=remoteSha;
+ if(!res.ok)throw new Error("불러오기 실패 ("+res.status+")");const j=await res.json();remoteSha=j.sha;remoteDoc=JSON.parse(b64d(j.content));return remoteDoc}
+async function push(){const body={message:"sync "+new Date().toISOString(),content:b64e(JSON.stringify({...(remoteDoc||{}),version:1,updatedAt:new Date().toISOString(),srs,logs,bmMeta,bookmarks:bm,notes},null,1))};if(remoteSha)body.sha=remoteSha;
  const res=await gh(SYNC_FILE,{method:"PUT",body:JSON.stringify(body)});if(res.status===409||res.status===422)return false;
  if(!res.ok)throw new Error("저장 실패 ("+res.status+")");const j=await res.json();remoteSha=j.content&&j.content.sha;return true}
 function syncLabel(){if(!sync.token)return "꺼져 있음";if(syncBusy)return "동기화 중…";return syncMsg||(sync.last?"마지막 동기화 "+new Date(sync.last).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}):"연결됨")}
@@ -246,9 +250,16 @@ function usedExprs(text){if(!text)return [];return allExprs().filter(x=>{try{ret
 function pickSuggest(){const pool=bm.length?bm.map(exprByKey).filter(Boolean):allExprs();const extra=shuffle(allExprs()).slice(0,6);noteSuggest=shuffle([...shuffle(pool).slice(0,2),...extra]).filter((x,i,a)=>a.findIndex(y=>y.k===x.k)===i).slice(0,3)}
 const fmtT=t=>new Date(t).toLocaleString("ko-KR",{month:"numeric",day:"numeric",weekday:"short",hour:"2-digit",minute:"2-digit"});
 function noteCard(n){const used=usedExprs(n.text);const editing=noteEdit===n.id;
- return `<div class="card note-card"><div class="row" style="align-items:center;gap:8px"><span class="small mute">${esc(fmtT(n.t))}${n.u&&n.u-n.t>60000?" · 수정됨":""}</span><span style="margin-left:auto;display:flex;gap:4px">${editing?"":`<button class="link-btn" data-act="note-edit" data-id="${esc(n.id)}">수정</button><button class="link-btn${noteDel===n.id?" danger":""}" data-act="note-del" data-id="${esc(n.id)}">${noteDel===n.id?"한 번 더 누르면 삭제":"삭제"}</button>`}</span></div>
+ return `<div class="card note-card"><div class="row" style="align-items:center;gap:8px"><span class="small mute">${esc(fmtT(n.t))}${n.ed?" · 수정됨":""}</span><span style="margin-left:auto;display:flex;gap:4px">${editing?"":`<button class="link-btn" data-act="note-edit" data-id="${esc(n.id)}">수정</button><button class="link-btn${noteDel===n.id?" danger":""}" data-act="note-del" data-id="${esc(n.id)}">${noteDel===n.id?"한 번 더 누르면 삭제":"삭제"}</button>`}</span></div>
  ${editing?`<textarea id="noteEditText" style="min-height:90px;margin-top:8px">${esc(n.text)}</textarea><div class="btns" style="justify-content:flex-start;padding-top:10px"><button class="pri" data-act="note-save" data-id="${esc(n.id)}">저장</button><button data-act="note-cancel">취소</button></div>`
- :`<p class="en" style="font-size:17px;line-height:1.6;margin:8px 0 0;white-space:pre-wrap">${esc(n.text)}</p>${used.length?`<div class="chips" style="margin:10px 0 0">${used.map(x=>`<a class="chip en hitlink" href="#lesson-${esc(x.l.id)}" title="${esc(x.e.ko)}">#${esc(x.l.id)} ${esc(x.e.en)}</a>`).join("")}</div>`:""}`}</div>`}
+ :`<p class="en" style="font-size:17px;line-height:1.6;margin:8px 0 0;white-space:pre-wrap">${esc(n.text)}</p>${used.length?`<div class="chips" style="margin:10px 0 0">${used.map(x=>`<a class="chip en hitlink" href="#lesson-${esc(x.l.id)}" title="${esc(x.e.ko)}">#${esc(x.l.id)} ${esc(x.e.en)}</a>`).join("")}</div>`:""}`}${fbHtml(n)}</div>`}
+function fbHtml(n){const f=n.fb;if(!f||n.del)return "";
+ return `<div class="fb"><div class="row" style="align-items:center;gap:8px"><span class="fb-av">C</span><b style="font-size:14px">Claude 교정</b><span class="small mute">${esc(fmtT(f.at))}</span></div>
+ ${n.ed&&n.ed>f.at?`<p class="small mute" style="margin:6px 0 0">글을 고치기 전 버전에 단 답글이에요.</p>`:""}
+ ${f.good?`<p style="margin:10px 0 0">${esc(f.good)}</p>`:""}
+ ${(f.fixes||[]).length?`<div class="fb-fixes">${f.fixes.map(x=>`<div class="fb-fix"><div class="en"><s>${esc(x.from)}</s> → <b>${esc(x.to)}</b></div><div class="small mute">${esc(x.why)}</div></div>`).join("")}</div>`:""}
+ ${f.better?`<div class="small mute" style="margin-top:12px">이렇게 쓰면 더 자연스러워요</div><p class="en" style="font-size:17px;line-height:1.6;margin:4px 0 0;color:var(--blue);font-weight:500">${esc(f.better)}</p>${tts?`<button data-act="tts" data-text="${esc(f.better)}" style="min-height:34px;padding:0 12px;font-size:14px;margin-top:8px">🔊 듣기</button>`:""}`:""}
+ ${f.tip?`<p class="small" style="margin:12px 0 0">💡 ${esc(f.tip)}</p>`:""}</div>`}
 function vNotes(){if(!noteSuggest)pickSuggest();const list=Object.values(notes).filter(n=>!n.del).sort((a,b)=>b.t-a.t);const live=usedExprs(noteDraft);
 return `<h1>끄적이기</h1><p class="mute">생각날 때마다 배운 표현으로 2~3문장 써보세요. 쓴 글은 저장되고 기기 동기화도 돼요.</p>
 <div class="card" style="margin-top:16px"><div class="row" style="align-items:center;gap:8px;margin-bottom:8px"><span class="small mute">써볼 만한 표현</span>${noteSuggest.map(x=>`<a class="chip en" style="font-size:14px;padding:4px 10px;text-decoration:none;color:var(--ink)" href="#lesson-${esc(x.l.id)}" title="${esc(x.e.ko)}">${esc(x.e.en)}</a>`).join("")}<button class="link-btn" data-act="note-suggest" aria-label="다른 표현 보기">↻</button></div>
@@ -299,7 +310,7 @@ if(a==="note-post"){if(micOn)await dict.stop().catch(()=>{});const t=(noteDraft|
 if(a==="note-suggest"){pickSuggest();render();return}
 if(a==="note-edit"){noteEdit=b.dataset.id;noteDel=null;render();return}
 if(a==="note-cancel"){noteEdit=null;render();return}
-if(a==="note-save"){const n=notes[b.dataset.id],t=($("#noteEditText").value||"").trim();if(n&&t){n.text=t;n.u=Date.now();LS.set("notes",notes);schedulePush()}noteEdit=null;render();return}
+if(a==="note-save"){const n=notes[b.dataset.id],t=($("#noteEditText").value||"").trim();if(n&&t){n.text=t;n.u=n.ed=Date.now();LS.set("notes",notes);schedulePush()}noteEdit=null;render();return}
 if(a==="note-del"){const id=b.dataset.id;if(noteDel!==id){noteDel=id;render();return}const n=notes[id];if(n){n.del=true;n.text="";n.u=Date.now();LS.set("notes",notes);schedulePush()}noteDel=null;render();return}
 if(a==="speak-hint"){speak.hint=!speak.hint;render();return}
 if(a==="speak-reveal"){if(micOn)await dict.stop().catch(()=>{});speak.revealed=true;if(!speak.saved){const ts=targetsOf(speak.p),h=hits(speak.text,ts);addLog({type:"speak",prompt:speak.p.ko,said:speak.text,answer:speak.p.en,result:"사용한 표현: "+(ts.filter((t,i)=>h[i]).map(t=>t.e.en).join(", ")||"없음")});speak.saved=true}render();return}
