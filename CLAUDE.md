@@ -37,3 +37,8 @@ GitHub Pages 앱: https://bom5252.github.io/english-review/
 - 설명란에 영어 지문/스크립트가 있으면 그걸 우선 쓰고, 없으면 '3번 연속 듣기' 구간 화면 자막을 `&t=초` 주소로 열어 확인한다(같은 페이지에서 seekTo 하면 화면이 안 바뀌는 경우가 많음).
 - 폰으로 대화 중이면 PC 브라우저 창이 숨겨져 자막·화면을 못 읽는다. 설명란에 스크립트가 없으면 PC에서 하자고 안내.
 
+## 기기 동기화
+- 앱 기록 탭에서 GitHub 토큰(fine-grained, `Bom5252/english-review-data` 한 곳, Contents read/write)을 넣으면 `progress.json`에 srs·logs·bmMeta·bookmarks를 저장·병합한다.
+- 병합: 카드는 seen이 큰 쪽(같으면 due가 늦은 쪽), 기록은 at+prompt 기준 합집합, 북마크는 bmMeta의 t가 최신인 쪽.
+- 주간 피드백 요청이 오면 `english-review-data/progress.json`을 읽어서 최근 7일 logs를 본다.
+

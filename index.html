@@ -90,6 +90,8 @@ details[open] summary{color:var(--ink)}
 .ts{background:none;border:0;min-height:44px;padding:0 4px;cursor:pointer}
 .ts:hover{background:none;text-decoration:underline}
 .ts.now{color:var(--coral)}
+.field{width:100%;font:16px inherit;font-family:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-top:4px}
+.field:focus{border-color:var(--blue);outline:none}
 .star{min-height:32px;min-width:32px;padding:0 6px;border:0;background:none;font-size:20px;line-height:1;color:var(--mute);cursor:pointer}
 .star:hover{background:none;color:var(--blue)}
 .star.on{color:#e8a317}
@@ -121,7 +123,11 @@ const ymd=d=>{const x=new Date(d);return x.getFullYear()+"-"+String(x.getMonth()
 const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
-let bm=LS.get("bookmarks",[]);
+let bmMeta=LS.get("bmMeta",null);
+if(!bmMeta){bmMeta={};const old=LS.get("bookmarks",[]);old.forEach((k,i)=>{bmMeta[k]={on:true,t:Date.now()-i*1000}});LS.set("bmMeta",bmMeta)}
+let bm=[];
+function rebuildBm(){bm=Object.keys(bmMeta).filter(k=>bmMeta[k].on).sort((a,b)=>bmMeta[b].t-bmMeta[a].t);LS.set("bookmarks",bm)}
+rebuildBm();
 let lessons=SEED, srs=LS.get("srs",{cards:{}}), logs=LS.get("logs",{}), db=null, tts=null, dict=null, sample=null, status=""; // db/sample stay null on GitHub Pages
 let drill=null, speak=null, micTarget=null, micOn=false;
 const chains={};
@@ -134,8 +140,34 @@ function fullKo(l){return sentencesOf(l).map(x=>x.ko).join(" ")}
 function exprIn(l,en){return (l.expressions||[]).filter(e=>{try{return new RegExp(e.match||e.en,"i").test(en)}catch(x){return false}}).map(e=>e.en)}
 function cards(){return lessons.flatMap(l=>sentencesOf(l).map((x,i)=>({id:l.id+":s"+i,l,ko:x.ko,en:x.en,hint:String(x.en).split(/\s+/).slice(0,2).join(" ")+" …",exprs:exprIn(l,x.en)})))}
 function dueCards(){const now=Date.now();return cards().filter(c=>{const s=srs.cards[c.id];return !s||s.due<=now})}
-function saveSrs(){LS.set("srs",srs);write("app/srs",srs)}
-function addLog(entry){const d=ymd(Date.now());const day=logs[d]||{date:d,entries:[]};day.entries=[...day.entries,{at:new Date().toISOString(),...entry}].slice(-200);logs[d]=day;LS.set("logs",logs);write("logs/"+d,day)}
+
+const SYNC_FILE="progress.json";
+let sync=LS.get("sync",{token:"",repo:"Bom5252/english-review-data",last:0});
+let syncMsg="",syncBusy=false,pushTimer=null,remoteSha=null;
+const b64e=str=>{const u=new TextEncoder().encode(str);let b="";for(let i=0;i<u.length;i+=0x8000)b+=String.fromCharCode(...u.subarray(i,i+0x8000));return btoa(b)};
+const b64d=b64=>{const bin=atob(b64.replace(/\s/g,""));const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new TextDecoder().decode(u)};
+function gh(path,opt={}){return fetch("https://api.github.com/repos/"+sync.repo+"/contents/"+path,{...opt,headers:{"Authorization":"Bearer "+sync.token,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(opt.body?{"Content-Type":"application/json"}:{})},cache:"no-store"})}
+function mergeIn(r){if(!r)return;
+ const a=srs.cards,bc=(r.srs&&r.srs.cards)||{};for(const k in bc){const x=a[k],y=bc[k];if(!x||(y.seen||0)>(x.seen||0)||((y.seen||0)===(x.seen||0)&&(y.due||0)>(x.due||0)))a[k]=y}
+ const rl=r.logs||{};for(const d in rl){const mine=logs[d]?logs[d].entries:[];const seen=new Set(mine.map(e=>e.at+"|"+e.prompt));const add=(rl[d].entries||[]).filter(e=>!seen.has(e.at+"|"+e.prompt));if(add.length||!logs[d])logs[d]={date:d,entries:[...mine,...add].sort((p,q)=>p.at<q.at?-1:1).slice(-200)}}
+ const rm=r.bmMeta||{};for(const k in rm){if(!bmMeta[k]||rm[k].t>bmMeta[k].t)bmMeta[k]=rm[k]}
+ LS.set("srs",srs);LS.set("logs",logs);LS.set("bmMeta",bmMeta);rebuildBm()}
+async function pull(){const res=await gh(SYNC_FILE);if(res.status===404){remoteSha=null;return null}
+ if(res.status===401||res.status===403)throw new Error("토큰이 맞지 않거나 권한이 없어요. 토큰과 저장소 이름을 확인해 주세요.");
+ if(!res.ok)throw new Error("불러오기 실패 ("+res.status+")");const j=await res.json();remoteSha=j.sha;return JSON.parse(b64d(j.content))}
+async function push(){const body={message:"sync "+new Date().toISOString(),content:b64e(JSON.stringify({version:1,updatedAt:new Date().toISOString(),srs,logs,bmMeta,bookmarks:bm},null,1))};if(remoteSha)body.sha=remoteSha;
+ const res=await gh(SYNC_FILE,{method:"PUT",body:JSON.stringify(body)});if(res.status===409||res.status===422)return false;
+ if(!res.ok)throw new Error("저장 실패 ("+res.status+")");const j=await res.json();remoteSha=j.content&&j.content.sha;return true}
+function syncLabel(){if(!sync.token)return "꺼져 있음";if(syncBusy)return "동기화 중…";return syncMsg||(sync.last?"마지막 동기화 "+new Date(sync.last).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"}):"연결됨")}
+function showSync(){const el=$("#syncState");if(el)el.textContent=syncLabel()}
+async function syncNow(quiet){if(!sync.token||syncBusy)return;syncBusy=true;showSync();
+ try{for(let i=0;i<3;i++){const r=await pull();mergeIn(r);if(await push())break}sync.last=Date.now();LS.set("sync",sync);syncMsg=""}
+ catch(e){syncMsg=e.message||"동기화 실패"}finally{syncBusy=false;showSync();
+ const h=location.hash||"#home";if(!quiet&&!h.startsWith("#lesson-")&&h!=="#drill"&&h!=="#speak")render()}}
+function schedulePush(){if(!sync.token)return;clearTimeout(pushTimer);pushTimer=setTimeout(()=>syncNow(true),4000)}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")syncNow(false)});
+function saveSrs(){LS.set("srs",srs);write("app/srs",srs);schedulePush()}
+function addLog(entry){const d=ymd(Date.now());const day=logs[d]||{date:d,entries:[]};day.entries=[...day.entries,{at:new Date().toISOString(),...entry}].slice(-200);logs[d]=day;LS.set("logs",logs);write("logs/"+d,day);schedulePush()}
 function grade(c,g){const s=srs.cards[c.id]||{box:0,due:0,seen:0};let box=s.box;if(g===0)box=0;else if(g===2)box=Math.min(box+1,5);const due=g===0?Date.now():Date.now()+Math.max(1,INTERVAL[box])*DAY*(g===1?.5:1);srs.cards[c.id]={box,due:Math.round(due),seen:s.seen+1};saveSrs()}
 const ytLink=(l,t)=>"https://youtu.be/"+encodeURIComponent(l.youtubeId)+(t?"?t="+(+t||0):"");
 const mmss=t=>Math.floor(t/60)+":"+String(t%60).padStart(2,"0");
@@ -205,7 +237,7 @@ ${sentencesOf(l).map((x,i)=>`<div class="sent"><span class="num">${i+1}</span><d
 ${l.teacherTip?`<p class="note">${esc(l.teacherTip)}</p>`:""}</div></div>`}
 
 function vLog(){const ds=Object.keys(logs).sort().reverse();
-return `<h1>연습 기록</h1><p class="mute">기록은 이 브라우저에만 저장돼요. "최근 7일 기록 복사"를 눌러 채팅에 붙여넣고 "이번 주 연습 봐줘"라고 하면 피드백해 드려요.</p>
+return `<h1>연습 기록</h1><p class="mute">${sync.token?"PC·폰에서 같은 기록을 쓰도록 동기화되고 있어요. 채팅에서 \"이번 주 연습 봐줘\"라고 하면 Claude가 기록을 직접 읽어요.":"기록은 지금 이 브라우저에만 저장돼요. 아래 기기 동기화를 켜면 PC와 폰에서 같은 기록을 쓸 수 있어요."}</p><div class="card" style="margin:16px 0"><div class="row" style="align-items:center"><b>기기 동기화</b><span id="syncState" class="small mute" style="margin-left:auto">${esc(syncLabel())}</span></div>${sync.token?`<p class="small mute" style="margin:8px 0 0">저장소: ${esc(sync.repo)} · 연습하거나 북마크하면 몇 초 뒤 자동으로 저장돼요.</p><div class="btns" style="justify-content:flex-start"><button data-act="sync-now">지금 동기화</button><button data-act="sync-off">이 기기에서 연결 해제</button></div>`:`<p class="small mute" style="margin:8px 0 10px">GitHub에서 만든 토큰(github_pat_…)을 붙여넣으세요. 토큰은 이 기기에만 저장돼요.</p><label class="small" for="syncRepo">기록 저장소</label><input id="syncRepo" class="field" value="${esc(sync.repo)}" autocomplete="off"><label class="small" for="syncToken" style="margin-top:8px;display:block">토큰</label><input id="syncToken" class="field" type="password" placeholder="github_pat_..." autocomplete="off"><div class="btns" style="justify-content:flex-start"><button class="pri" data-act="sync-on">연결하고 동기화</button></div>`}</div>
 <div class="btns" style="justify-content:flex-start;padding-top:4px"><button data-act="copy-week">최근 7일 기록 복사</button><button data-act="backup">백업 파일 받기</button><label class="btn" for="restore">백업 불러오기</label><input type="file" id="restore" accept=".json" hidden><span id="copied" class="small mute" style="align-self:center"></span></div>
 <div class="list" style="margin-top:16px">${ds.map(d=>`<details class="card" ${d===ds[0]?"open":""}><summary>${esc(d)} · ${logs[d].entries.length}회</summary>${logs[d].entries.slice().reverse().map(e=>`<div class="expr" style="grid-template-columns:minmax(0,1fr)"><div><span class="tag">${e.type==="speak"?"말해보기":"인출"}</span> ${esc(e.prompt)}</div><div class="en">${esc(e.said||"(말한 내용 없음)")}</div>${e.result?`<div class="small mute">${esc(e.result)}</div>`:""}</div>`).join("")}</details>`).join("")||`<div class="empty">아직 기록이 없어요. 인출 연습이나 말해보기를 하면 여기에 쌓여요.</div>`}</div>`}
 
@@ -223,8 +255,8 @@ document.addEventListener("input",e=>{if(e.target.id==="said"&&drill)drill.said=
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
 if(a==="mic"){micClick(b.dataset.id);return}
 if(a==="seek"){seek(+b.dataset.t||0);return}
-if(a==="bm"){const k=b.dataset.k;bm=bm.includes(k)?bm.filter(x=>x!==k):[k,...bm];LS.set("bookmarks",bm);if((location.hash||"")==="#bookmarks"){render();return}const on=bm.includes(k);b.classList.toggle("on",on);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",on?"북마크 해제":"북마크");b.title=on?"북마크 해제":"북마크에 저장";return}
-if(a==="backup"){const blob=new Blob([JSON.stringify({srs,logs,bookmarks:bm},null,1)],{type:"application/json"});const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download="english-review-backup-"+ymd(Date.now())+".json";x.click();setTimeout(()=>URL.revokeObjectURL(u),1000);return}
+if(a==="bm"){const k=b.dataset.k;bmMeta[k]={on:!bm.includes(k),t:Date.now()};LS.set("bmMeta",bmMeta);rebuildBm();schedulePush();if((location.hash||"")==="#bookmarks"){render();return}const on=bm.includes(k);b.classList.toggle("on",on);b.textContent=on?"★":"☆";b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",on?"북마크 해제":"북마크");b.title=on?"북마크 해제":"북마크에 저장";return}
+if(a==="backup"){const blob=new Blob([JSON.stringify({srs,logs,bookmarks:bm,bmMeta},null,1)],{type:"application/json"});const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download="english-review-backup-"+ymd(Date.now())+".json";x.click();setTimeout(()=>URL.revokeObjectURL(u),1000);return}
 if(a==="tts"){if(!tts)return;tts.speak(b.dataset.text,{language:"en"}).catch(()=>{});return}
 if(a==="hint"){const p=$("#hint");if(p)p.hidden=false;return}
 if(a==="reveal"){if(micOn)await dict.stop().catch(()=>{});drill.phase="show";render();return}
@@ -234,10 +266,13 @@ if(a==="fb-drill"){const c=drill.q[drill.i];drill.fb={loading:true};render();try
 if(a==="check"){speak.checked=true;const h=hits(speak.text);if(!speak.saved&&speak.text.trim()){addLog({type:"speak",prompt:speak.topic,said:speak.text,result:"사용한 표현: "+(speak.targets.filter((x,i)=>h[i]).map(x=>x.en).join(", ")||"없음")});speak.saved=true}render();return}
 if(a==="fb-speak"){if(!speak.text.trim())return;speak.checked=true;speak.fb={loading:true};render();try{speak.fb=await askClaude(speak.topic,speak.text,speak.targets.map(x=>x.en));if(!speak.saved){addLog({type:"speak",prompt:speak.topic,said:speak.text,result:"Claude: "+speak.fb.better});speak.saved=true}}catch(x){speak.fb={error:x&&x.code==="rate_limited"?"잠시 후 다시 시도해 주세요.":"지금은 피드백을 받을 수 없어요."}}render();return}
 if(a==="new-speak"){newSpeak();render();return}
+if(a==="sync-on"){const t=($("#syncToken").value||"").trim(),r=($("#syncRepo").value||"").trim();if(!t||!/^[\w.-]+\/[\w.-]+$/.test(r)){$("#syncState").textContent="토큰과 저장소(아이디/이름)를 확인해 주세요.";return}sync={token:t,repo:r,last:0};LS.set("sync",sync);syncMsg="";await syncNow(false);if(syncMsg){sync.token="";LS.set("sync",sync);render();$("#syncState").textContent=syncMsg}return}
+if(a==="sync-now"){syncNow(false);return}
+if(a==="sync-off"){sync={token:"",repo:sync.repo,last:0};LS.set("sync",sync);syncMsg="";render();return}
 if(a==="copy-week"){const out=[];for(let i=6;i>=0;i--){const d=ymd(Date.now()-i*DAY);(logs[d]?.entries||[]).forEach(x=>out.push(`[${d}] ${x.type==="speak"?"말해보기":"인출"} | ${x.prompt} | 내 답: ${x.said||"-"} | ${x.result||""}`))}
 try{await navigator.clipboard.writeText(out.join("\n")||"기록 없음");$("#copied").textContent="복사했어요. 채팅에 붙여넣으세요."}catch(x){$("#copied").textContent="복사가 막혀 있어요. 기록을 직접 선택해 복사해 주세요."}return}
 });
-document.addEventListener("change",async e=>{if(e.target.id!=="restore"||!e.target.files[0])return;try{const v=JSON.parse(await e.target.files[0].text());if(v.srs&&v.srs.cards)srs=v.srs;if(v.logs)logs=v.logs;if(Array.isArray(v.bookmarks)){bm=v.bookmarks;LS.set("bookmarks",bm)}LS.set("srs",srs);LS.set("logs",logs);render();$("#copied").textContent="백업을 불러왔어요."}catch(x){$("#copied").textContent="백업 파일을 읽지 못했어요."}});
+document.addEventListener("change",async e=>{if(e.target.id!=="restore"||!e.target.files[0])return;try{const v=JSON.parse(await e.target.files[0].text());if(v.srs&&v.srs.cards)srs=v.srs;if(v.logs)logs=v.logs;if(v.bmMeta)bmMeta=v.bmMeta;else if(Array.isArray(v.bookmarks)){v.bookmarks.forEach((k,i)=>{bmMeta[k]={on:true,t:Date.now()-i*1000}})}LS.set("bmMeta",bmMeta);rebuildBm();schedulePush();LS.set("srs",srs);LS.set("logs",logs);render();$("#copied").textContent="백업을 불러왔어요."}catch(x){$("#copied").textContent="백업 파일을 읽지 못했어요."}});
 addEventListener("hashchange",render);
 
 function makeDict(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return null;let r=null;const h={final(){},partial(){},state(){}};
@@ -255,6 +290,7 @@ if(dict){dict.onFinal(({text})=>{const t=document.getElementById(micTarget);if(!
 dict.onPartial(({text})=>{const p=$("#partial");if(p)p.textContent=text});
 dict.onState(({state})=>{micOn=state==="listening";document.querySelectorAll(".mic").forEach(x=>{x.classList.toggle("on",micOn);x.textContent=micOn?"■ 멈추기":"🎙 말하기"});if(!micOn){const p=$("#partial");if(p)p.textContent=""}})}
 render();
+syncNow(false);
 fetch("lessons.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(v=>{if(Array.isArray(v)&&v.length){const ok=v.filter(x=>x&&x.id&&x.korean&&Array.isArray(x.expressions));if(ok.length){lessons=ok.sort((a,b)=>String(a.id).localeCompare(String(b.id)));render()}}}).catch(()=>{});
 }
 </script>
